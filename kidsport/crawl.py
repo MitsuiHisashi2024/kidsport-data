@@ -72,7 +72,12 @@ class _TextExtractor(HTMLParser):
         if tag == "a":
             href = dict(attrs).get("href") or ""
             url = urljoin(self.base_url, href.strip())
-            self.href = url if urlsplit(url).scheme == "https" else None
+            parts = urlsplit(url)
+            # Cloudflare re-encrypts obfuscated email links on every page load; without
+            # this, unchanged pages look "changed" every day.
+            if parts.path.startswith("/cdn-cgi/l/email-protection"):
+                url = parts._replace(fragment="", query="").geturl()
+            self.href = url if parts.scheme == "https" else None
 
     def handle_endtag(self, tag):
         if tag in _SKIP_TAGS and self.skip_depth:

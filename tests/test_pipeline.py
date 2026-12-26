@@ -73,6 +73,13 @@ class HtmlToTextTests(unittest.TestCase):
     def test_removes_invisible_characters(self):
         self.assertEqual(crawl.html_to_text("<p>a‮b​c</p>", "https://club.ca/"), "abc")
 
+    def test_cloudflare_email_tokens_do_not_count_as_changes(self):
+        page = '<a href="/cdn-cgi/l/email-protection#{}">[email protected]</a>'
+        first = crawl.html_to_text(page.format("40292e31"), "https://club.ca/")
+        second = crawl.html_to_text(page.format("3b52554a"), "https://club.ca/")
+        self.assertEqual(first, second)
+        self.assertIn("https://club.ca/cdn-cgi/l/email-protection)", first)
+
 
 class FetcherTests(unittest.TestCase):
     def test_blocklisted_host_is_never_requested(self):
