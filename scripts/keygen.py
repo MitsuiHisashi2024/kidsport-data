@@ -1,8 +1,9 @@
 """Generate a feed signing key without ever displaying the private half.
 
-Usage (the private key goes straight into GitHub; it's never printed or saved):
+Usage (the private key goes straight into GitHub; it's never printed or saved).
+`set -o pipefail` stops gh from storing an empty secret if this script fails:
 
-    .venv/bin/python scripts/keygen.py k1 | gh secret set KIDSPORT_SIGNING_KEY --env production
+    set -o pipefail; .venv/bin/python scripts/keygen.py k2 | gh secret set KIDSPORT_SIGNING_KEY --env production
 
 The public key is written to keys/<key-id>.pub (commit it) and must be added
 to the apps' pinned key list.

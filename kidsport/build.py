@@ -130,7 +130,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.sign:
         key_b64, key_id = os.environ.get("KIDSPORT_SIGNING_KEY"), os.environ.get("KIDSPORT_KEY_ID")
         if not key_b64 or not key_id:
-            print("KIDSPORT_SIGNING_KEY and KIDSPORT_KEY_ID must be set to sign", file=sys.stderr)
+            print("KIDSPORT_SIGNING_KEY and KIDSPORT_KEY_ID must be set to sign. An empty secret usually "
+                  "means `keygen.py` refused to run (e.g. the key id already existed) while its output was "
+                  "piped into `gh secret set`. Generate a new key id.", file=sys.stderr)
             return 1
         envelope = signing.sign(payload, signing.private_key_from_b64(key_b64), key_id)
         (out / "activities.signed.json").write_bytes(envelope)
