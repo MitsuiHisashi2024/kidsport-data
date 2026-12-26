@@ -1,0 +1,8 @@
+# Coquitlam Cheetahs Track & Field Club
+id = "coquitlam-cheetahs"
+name = "Coquitlam Cheetahs Track & Field Club"
+mode = "manual"
+linkDomains = ["coquitlamcheetahs.org"]
+pages = [
+  "https://www.coquitlamcheetahs.org/"
+]

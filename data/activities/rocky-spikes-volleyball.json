@@ -1,0 +1,45 @@
+{
+  "_source": "rocky-spikes",
+  "id": "rocky-spikes-volleyball",
+  "name": "Youth Volleyball Classes 12U-17U",
+  "provider": {
+    "name": "Rocky Spikes Volleyball Club",
+    "type": "club",
+    "website": "https://rockyspikes.com/",
+    "phone": "778-683-8031",
+    "email": "info@rockyspikes.com"
+  },
+  "sport": "volleyball",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Pinetree Community Centre and local school gyms"
+  },
+  "eligibility": {
+    "minAge": 12,
+    "maxAge": 17,
+    "note": "Beginner-friendly classes grouped by age and level; competition is optional."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027"
+  },
+  "registration": {
+    "status": "waitlist",
+    "url": "https://rockyspikes.com/volleyball-classes-coquitlam/",
+    "note": "Join the waitlist by contacting the club; a registration form is sent when spots open."
+  },
+  "sourceURL": "https://rockyspikes.com/volleyball-classes-coquitlam/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "适合初学者，按年龄和水平分班；比赛自愿参加。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "联系俱乐部加入候补名单；有空位时会发送报名表。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "適合初學者，按年齡和程度分班；比賽自由參加。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "聯絡俱樂部加入候補名單；有空位時會寄出報名表。"
+    }
+  }
+}

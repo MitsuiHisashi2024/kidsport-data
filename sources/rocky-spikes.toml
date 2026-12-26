@@ -1,0 +1,8 @@
+# Rocky Spikes Volleyball Club
+id = "rocky-spikes"
+name = "Rocky Spikes Volleyball Club"
+mode = "manual"
+linkDomains = ["rockyspikes.com"]
+pages = [
+  "https://rockyspikes.com/volleyball-classes-coquitlam/"
+]
