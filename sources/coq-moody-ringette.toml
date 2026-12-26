@@ -1,0 +1,8 @@
+# Coquitlam Moody Ringette Association
+id = "coq-moody-ringette"
+name = "Coquitlam Moody Ringette Association"
+mode = "manual"  # registration runs on RAMP (never crawled); club page is monitored
+linkDomains = ["coqmoodyringette.com"]
+pages = [
+  "https://www.coqmoodyringette.com/registration"
+]

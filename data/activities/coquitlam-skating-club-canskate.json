@@ -18,51 +18,37 @@
   "eligibility": {
     "minAge": 4,
     "maxAge": 12,
-    "note": "Assessments available for younger children."
+    "note": "Children aged 3 can be assessed by the coaches."
   },
   "level": "beginner",
   "schedule": {
-    "season": "Fall 2026 (reference)",
-    "startDate": "2026-09-19",
-    "endDate": "2026-12-12",
-    "sessions": [
-      {
-        "weekday": "sat",
-        "start": "10:45",
-        "end": "11:30"
-      },
-      {
-        "weekday": "thu",
-        "start": "17:00",
-        "end": "17:45"
-      }
-    ]
+    "season": "Winter 2027"
   },
   "price": {
     "amount": 247,
     "currency": "CAD",
     "unit": "session",
-    "note": "Fall 2026: Sat $247, Thu $266. Bring own skates and CSA helmet."
+    "note": "Fall 2026 was Sat $247, Thu $266; check the registration page for winter fees. Bring own skates and CSA helmet."
   },
   "registration": {
-    "status": "unknown",
-    "url": "https://www.skatecoquitlam.com/programs",
-    "note": "Check site for Winter/Spring CanSkate."
+    "status": "open",
+    "url": "https://www.skatecoquitlam.com/learn-to-skate",
+    "note": "Winter CanSkate registration opened November 27."
   },
   "sourceURL": "https://www.skatecoquitlam.com/programs",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-26",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "年龄更小的孩子可参加能力评估。",
-      "schedule.season": "2026年秋季（参考）",
-      "price.note": "2026年秋季：周六$247，周四$266。需自备冰鞋和CSA认证头盔。",
-      "registration.note": "冬季/春季CanSkate课程请查看官网。"
+      "eligibility.note": "3岁的孩子可由教练评估后参加。",
+      "schedule.season": "2027年冬季",
+      "price.note": "2026年秋季为周六$247、周四$266；冬季费用请查看报名页面。需自备冰鞋和CSA认证头盔。",
+      "registration.note": "冬季CanSkate已于11月27日开放报名。"
     },
     "zh-Hant": {
-      "eligibility.note": "年紀較小的孩子可參加能力評估。",
-      "schedule.season": "2026年秋季（參考）",
-      "price.note": "2026年秋季：週六$247，週四$266。需自備冰鞋和CSA認證頭盔。",
-      "registration.note": "冬季／春季CanSkate課程請查看官網。"
+      "eligibility.note": "3歲的孩子可由教練評估後參加。",
+      "schedule.season": "2027年冬季",
+      "price.note": "2026年秋季為週六$247、週四$266；冬季費用請查看報名頁面。需自備冰鞋和CSA認證頭盔。",
+      "registration.note": "冬季CanSkate已於11月27日開放報名。"
     }
   }
 }

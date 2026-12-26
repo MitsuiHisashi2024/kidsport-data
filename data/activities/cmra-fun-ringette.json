@@ -1,0 +1,51 @@
+{
+  "_source": "coq-moody-ringette",
+  "id": "cmra-fun-ringette",
+  "name": "Ringette FUN 1, FUN 2 & U10",
+  "provider": {
+    "name": "Coquitlam Moody Ringette Association",
+    "type": "club",
+    "website": "https://www.coqmoodyringette.com/"
+  },
+  "sport": "ringette",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Poirier Sport & Leisure Complex / Planet Ice"
+  },
+  "eligibility": {
+    "maxAge": 9,
+    "divisions": ["FUN 1", "FUN 2", "U10"],
+    "note": "Beginner programs for players under 10. Older divisions U12 to 18+ also available."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27"
+  },
+  "price": {
+    "amount": 205,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "FUN 1 $205, FUN 2 $305, U10 $400-$500, plus Ringette BC fee ($135 FUN, $160 U10) and team fees."
+  },
+  "registration": {
+    "status": "waitlist",
+    "url": "https://www.coqmoodyringette.com/registration",
+    "note": "FUN registration closed December 1; late sign-ups go on a waitlist if spots open."
+  },
+  "sourceURL": "https://www.coqmoodyringette.com/registration",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "面向10岁以下的入门项目。也有U12至18+的较大年龄组别。",
+      "schedule.season": "2026–27赛季",
+      "price.note": "FUN 1 $205，FUN 2 $305，U10 $400–$500，另需缴纳Ringette BC会费（FUN $135，U10 $160）和球队费用。",
+      "registration.note": "FUN组别已于12月1日截止报名；之后报名会进入候补名单，有空位时安排。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "為10歲以下而設的入門課程。也有U12至18+的較大年齡組別。",
+      "schedule.season": "2026–27賽季",
+      "price.note": "FUN 1 $205，FUN 2 $305，U10 $400–$500，另需繳交Ringette BC會費（FUN $135，U10 $160）和球隊費用。",
+      "registration.note": "FUN組別已於12月1日截止報名；之後報名會列入候補名單，有空位時安排。"
+    }
+  }
+}

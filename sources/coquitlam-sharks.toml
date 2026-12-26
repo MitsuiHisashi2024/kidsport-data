@@ -1,0 +1,9 @@
+# Coquitlam Sharks Aquatics
+id = "coquitlam-sharks"
+name = "Coquitlam Sharks Aquatics"
+mode = "manual"
+linkDomains = ["coquitlamsharks.org"]
+pages = [
+  "https://www.coquitlamsharks.org/registration-schedule",
+  "https://www.coquitlamsharks.org/swimming-2"
+]

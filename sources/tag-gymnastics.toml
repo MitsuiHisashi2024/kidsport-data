@@ -1,0 +1,8 @@
+# TAG Gymnastics (Trampoline & Artistic Gymnastics)
+id = "tag-gymnastics"
+name = "TAG Gymnastics"
+mode = "manual"
+linkDomains = ["tagsports.ca"]
+pages = [
+  "https://www.tagsports.ca/recreational"
+]

@@ -1,0 +1,46 @@
+{
+  "_source": "tag-gymnastics",
+  "id": "tag-recreational-gymnastics",
+  "name": "Recreational Gymnastics",
+  "provider": {
+    "name": "TAG Gymnastics",
+    "type": "club",
+    "website": "https://www.tagsports.ca/",
+    "phone": "604-468-0121",
+    "email": "tagsports@telus.net"
+  },
+  "sport": "gymnastics",
+  "city": "portCoquitlam",
+  "venue": {
+    "name": "TAG Gymnastics",
+    "address": "1110-819 Seaborne Ave, Port Coquitlam"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 15,
+    "note": "Recreational trampoline and artistic gymnastics classes; competitive teams also offered."
+  },
+  "level": "beginner",
+  "schedule": {
+    "note": "Drop-in: preschool (ages 2-5) Fridays 11:30-12:30 ($8); ages 5-15 Fridays 7:30-9:00 pm ($10). Cash only, signed waiver required."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.tagsports.ca/recreational",
+    "note": "Class schedules and fees are posted each session; register online or email the form."
+  },
+  "sourceURL": "https://www.tagsports.ca/recreational",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "休闲蹦床和竞技体操课程；也有竞赛队。",
+      "schedule.note": "自由参加：学龄前（2–5岁）周五11:30–12:30（$8）；5–15岁周五晚7:30–9:00（$10）。仅收现金，需签免责书。",
+      "registration.note": "每期课程表和费用会在网站公布；可在线报名或通过邮件提交报名表。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "休閒彈床和競技體操課程；也有競賽隊。",
+      "schedule.note": "自由參加：學前（2–5歲）週五11:30–12:30（$8）；5–15歲週五晚上7:30–9:00（$10）。只收現金，需簽免責聲明。",
+      "registration.note": "每期課程表和費用會在網站公佈；可網上報名或以電子郵件提交報名表。"
+    }
+  }
+}

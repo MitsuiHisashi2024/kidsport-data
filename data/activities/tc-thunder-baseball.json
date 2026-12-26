@@ -1,0 +1,60 @@
+{
+  "_source": "tc-thunder",
+  "id": "tc-thunder-baseball",
+  "name": "Minor Baseball 5U-18U",
+  "provider": {
+    "name": "Tri-City Thunder Minor Baseball",
+    "type": "club",
+    "website": "https://www.tcthunder.ca/"
+  },
+  "sport": "baseball",
+  "city": "coquitlam",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 18,
+    "residency": "Coquitlam, Port Coquitlam, Port Moody, Anmore and Belcarra",
+    "divisionDetails": [
+      { "name": "5U Rally Cap", "birthYears": [2022, 2023], "fee": 125 },
+      { "name": "7U Mini Tadpole", "birthYears": [2020, 2021], "fee": 215 },
+      { "name": "9U Tadpole", "birthYears": [2018, 2019], "fee": 270 },
+      { "name": "11U Mosquito", "birthYears": [2016, 2017], "fee": 315 },
+      { "name": "13U PeeWee", "birthYears": [2014, 2015], "fee": 350 },
+      { "name": "15U Bantam", "birthYears": [2012, 2013], "fee": 375 },
+      { "name": "18U Midget", "birthYears": [2009, 2010, 2011], "fee": 390 }
+    ],
+    "note": "5U and 7U players are placed at the fields closest to home where possible."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027"
+  },
+  "price": {
+    "amount": 125,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird from $125 (5U) to $390 (18U); $20 more after the early bird deadline for 9U and up."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.tcthunder.ca/register",
+    "note": "Early bird pricing until February 1."
+  },
+  "sourceURL": "https://www.tcthunder.ca/register",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.residency": "Coquitlam、Port Coquitlam、Port Moody、Anmore和Belcarra居民",
+      "eligibility.note": "5U和7U球员会尽量安排在离家最近的球场。",
+      "schedule.season": "2027年春季",
+      "price.note": "早鸟价$125（5U）至$390（18U）；早鸟截止后，9U及以上组别加收$20。",
+      "registration.note": "2月1日前享早鸟价。"
+    },
+    "zh-Hant": {
+      "eligibility.residency": "Coquitlam、Port Coquitlam、Port Moody、Anmore和Belcarra居民",
+      "eligibility.note": "5U和7U球員會盡量安排在離家最近的球場。",
+      "schedule.season": "2027年春季",
+      "price.note": "早鳥價$125（5U）至$390（18U）；早鳥截止後，9U及以上組別加收$20。",
+      "registration.note": "2月1日前享早鳥價。"
+    }
+  }
+}

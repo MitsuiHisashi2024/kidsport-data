@@ -1,0 +1,42 @@
+{
+  "_source": "poco-lacrosse",
+  "id": "poco-box-lacrosse",
+  "name": "Box Lacrosse",
+  "provider": {
+    "name": "Port Coquitlam Minor Lacrosse Association",
+    "type": "club",
+    "website": "https://www.pocominorlacrosse.com/"
+  },
+  "sport": "lacrosse",
+  "city": "portCoquitlam",
+  "eligibility": {
+    "residency": "Port Coquitlam residents; proof of residency and age required",
+    "note": "New players U11 and up get $50 off."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2027 box season (spring)"
+  },
+  "registration": {
+    "status": "upcoming",
+    "opensOn": "2027-01-01",
+    "url": "https://www.pocominorlacrosse.com/",
+    "note": "Tri-Cities lacrosse associations don't release players, so register in your home city."
+  },
+  "sourceURL": "https://www.pocominorlacrosse.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.residency": "仅限Port Coquitlam居民，需提供居住证明和年龄证明",
+      "eligibility.note": "U11及以上的新球员可减$50。",
+      "schedule.season": "2027年室内长曲棍球赛季（春季）",
+      "registration.note": "三城各长曲棍球协会不放人跨区，请在自己居住的城市报名。"
+    },
+    "zh-Hant": {
+      "eligibility.residency": "僅限Port Coquitlam居民，需提供居住證明和年齡證明",
+      "eligibility.note": "U11及以上的新球員可減$50。",
+      "schedule.season": "2027年室內長曲棍球賽季（春季）",
+      "registration.note": "三城各長曲棍球協會不放人跨區，請在自己居住的城市報名。"
+    }
+  }
+}

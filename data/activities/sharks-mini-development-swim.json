@@ -1,0 +1,49 @@
+{
+  "_source": "coquitlam-sharks",
+  "id": "sharks-mini-development-swim",
+  "name": "Mini-Sharks & Development Swimming",
+  "provider": {
+    "name": "Coquitlam Sharks Aquatics",
+    "type": "club",
+    "website": "https://www.coquitlamsharks.org/",
+    "email": "info@coquitlamsharks.org"
+  },
+  "sport": "swimming",
+  "city": "coquitlam",
+  "venue": {
+    "name": "City Centre Aquatic Complex"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 12,
+    "divisions": ["Mini-Sharks (5-7)", "Development (6-12)"],
+    "note": "Tryout required. Mini-Sharks: swim 10 m and float on front and back. Development: swim one length and be comfortable in deep water."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Summer 2027 (May to early August)",
+    "note": "Mini-Sharks is 10 sessions over about a month; Development practises 4-5 times a week."
+  },
+  "registration": {
+    "status": "upcoming",
+    "opensOn": "2027-01-01",
+    "url": "https://www.coquitlamsharks.org/registration-schedule",
+    "note": "Summer tryout requests are accepted from January 1. Email the club to request a tryout."
+  },
+  "sourceURL": "https://www.coquitlamsharks.org/registration-schedule",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "需参加试训。Mini-Sharks：能游10米，能仰浮和俯浮。Development：能游完一个泳池长度，在深水区不害怕。",
+      "schedule.season": "2027年夏季（5月至8月初）",
+      "schedule.note": "Mini-Sharks约一个月共10节课；Development每周训练4–5次。",
+      "registration.note": "夏季试训申请从1月1日开始接受。请发邮件给俱乐部申请试训。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "需參加試訓。Mini-Sharks：能游10米，能仰浮和俯浮。Development：能游完一個泳池長度，在深水區不害怕。",
+      "schedule.season": "2027年夏季（5月至8月初）",
+      "schedule.note": "Mini-Sharks約一個月共10堂課；Development每週訓練4–5次。",
+      "registration.note": "夏季試訓申請由1月1日起接受。請以電子郵件聯絡俱樂部申請試訓。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Port Coquitlam Minor Lacrosse Association
+id = "poco-lacrosse"
+name = "Port Coquitlam Minor Lacrosse Association"
+mode = "manual"  # edited by hand; not crawled
+linkDomains = ["pocominorlacrosse.com"]
+pages = []
