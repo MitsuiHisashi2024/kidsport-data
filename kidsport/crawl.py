@@ -193,7 +193,23 @@ class Fetcher:
         status, body = self._raw_get(url, ("text/html", "text/plain", "application/xhtml+xml"))
         if status != 200:
             raise FetchError(f"{url}: HTTP {status}")
-        return html_to_text(body, url)
+        text = html_to_text(body, url)
+        if is_bot_check(text):
+            # Saving this would replace a good snapshot with a placeholder page.
+            raise FetchError(f"{url}: got a bot-check page instead of the content")
+        return text
+
+
+# Interstitials that sites (or their CDN) show to automated visitors.
+_BOT_CHECK = re.compile(
+    r"request is being verified|checking (?:if the site connection is secure|your browser)|just a moment\.\.\."
+    r"|verify (?:that )?you are (?:a )?human|enable javascript and cookies to continue|attention required",
+    re.IGNORECASE)
+
+
+def is_bot_check(text: str) -> bool:
+    """Short pages whose text is a known challenge message."""
+    return len(text) < 1500 and bool(_BOT_CHECK.search(text))
 
 
 # ---------------------------------------------------------------- snapshots

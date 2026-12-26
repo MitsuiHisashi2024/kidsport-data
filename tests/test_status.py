@@ -107,6 +107,18 @@ class ApplyTests(unittest.TestCase):
         self.assertIn("upcoming → open", text)
 
 
+class BotCheckTests(unittest.TestCase):
+    def test_challenge_pages_are_detected(self):
+        for text in ["Please wait while your request is being verified...",
+                     "Just a moment... Enable JavaScript and cookies to continue",
+                     "Attention Required! | Cloudflare"]:
+            self.assertTrue(crawl.is_bot_check(text), text)
+
+    def test_real_pages_are_not(self):
+        self.assertFalse(crawl.is_bot_check("Learn to Skate\nRegistration is now open"))
+        self.assertFalse(crawl.is_bot_check("Just a moment... " + "real content " * 200))
+
+
 class AddedLinesTests(unittest.TestCase):
     def test_only_new_lines(self):
         self.assertEqual(crawl.added_lines("a\nb\nc", "a\nRegistration is now open\nc\nd"),
