@@ -50,6 +50,9 @@
           },
           "region": {
             "$ref": "#/$defs/shortText"
+          },
+          "schoolDistrict": {
+            "$ref": "#/$defs/id"
           }
         }
       }
@@ -121,6 +124,38 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/activity"
+      }
+    },
+    "schoolBreaks": {
+      "description": "School holidays by district, so apps can offer camp weeks that match a family's school calendar.",
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "district",
+          "kind",
+          "startDate",
+          "endDate"
+        ],
+        "properties": {
+          "district": {
+            "$ref": "#/$defs/id"
+          },
+          "districtName": {
+            "$ref": "#/$defs/shortText"
+          },
+          "kind": {
+            "$ref": "#/$defs/id"
+          },
+          "startDate": {
+            "$ref": "#/$defs/date"
+          },
+          "endDate": {
+            "$ref": "#/$defs/date"
+          }
+        }
       }
     }
   },
@@ -412,6 +447,66 @@
               },
               "registration.note": {
                 "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "format": {
+          "description": "program (default: a season of weekly classes), camp (week-long day camps, see camp), dropIn (no registration, pay per visit). Open enum; clients treat unknown values as program.",
+          "type": "string"
+        },
+        "camp": {
+          "description": "Day camp details; only for format camp. Each week is booked separately.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "weeks"
+          ],
+          "properties": {
+            "dayLength": {
+              "description": "full, half or mixed",
+              "type": "string"
+            },
+            "dailyStart": {
+              "$ref": "#/$defs/time"
+            },
+            "dailyEnd": {
+              "$ref": "#/$defs/time"
+            },
+            "extendedCare": {
+              "description": "Before/after care is offered",
+              "type": "boolean"
+            },
+            "weeks": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 30,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "startDate",
+                  "endDate"
+                ],
+                "properties": {
+                  "startDate": {
+                    "$ref": "#/$defs/date"
+                  },
+                  "endDate": {
+                    "$ref": "#/$defs/date"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "price": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 20000
+                  },
+                  "note": {
+                    "$ref": "#/$defs/shortText"
+                  }
+                }
               }
             }
           }

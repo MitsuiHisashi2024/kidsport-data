@@ -22,6 +22,8 @@ SPORTS = {s["id"] for s in json.loads(SPORTS_FILE.read_text("utf-8"))["sports"]}
 STATUSES = {"open", "upcoming", "waitlist", "full", "closed", "unknown"}
 LEVELS = {"beginner", "all", "competitive"}
 PROVIDER_TYPES = {"club", "cityRec", "other"}
+FORMATS = {"program", "camp", "dropIn"}
+DAY_LENGTHS = {"full", "half", "mixed"}
 
 # Scraped text is plain text only. Anything that looks like markup or a script
 # URL is rejected rather than "cleaned", so a reviewer sees it.
@@ -84,6 +86,35 @@ def check_activity(record: dict, source: Source | None, city_ids: set[str], toda
         err(f"level '{record['level']}' is not one of {sorted(LEVELS)}")
     if record.get("provider", {}).get("type", "other") not in PROVIDER_TYPES:
         err(f"provider.type '{record['provider']['type']}' is unknown")
+    fmt = record.get("format", "program")
+    if fmt not in FORMATS:
+        err(f"format '{fmt}' is not one of {sorted(FORMATS)}")
+    camp = record.get("camp")
+    if fmt == "camp" and camp is None:
+        err("format camp needs a camp section with its weeks")
+    if camp is not None and fmt != "camp":
+        err("camp section is only allowed for format camp")
+    if camp is not None:
+        if camp.get("dayLength", "full") not in DAY_LENGTHS:
+            err(f"camp.dayLength '{camp['dayLength']}' is not one of {sorted(DAY_LENGTHS)}")
+        if "dailyStart" in camp and "dailyEnd" in camp and _minutes(camp["dailyEnd"]) <= _minutes(camp["dailyStart"]):
+            err("camp.dailyEnd is not after dailyStart")
+        previous_start = None
+        for week in camp.get("weeks", []):
+            try:
+                start, end = _date(week["startDate"]), _date(week["endDate"])
+            except ValueError as exc:
+                err(f"invalid camp week date: {exc}")
+                continue
+            if end < start:
+                err(f"camp week {week['startDate']} ends before it starts")
+            if (end - start).days > 13:
+                err(f"camp week {week['startDate']} is longer than two weeks; list each week separately")
+            if previous_start and start < previous_start:
+                err("camp weeks must be in date order")
+            previous_start = start
+            if week.get("status", "unknown") not in STATUSES:
+                err(f"camp week {week['startDate']} status '{week['status']}' is unknown")
     status = record.get("registration", {}).get("status", "unknown")
     if status not in STATUSES:
         err(f"registration.status '{status}' is unknown")

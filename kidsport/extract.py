@@ -86,13 +86,21 @@ def output_schema(city_ids: list[str]) -> dict:
         "price": _obj({"amount": _NUM, "currency": _STR, "unit": _STR, "note": _STR}),
         "registration": _obj({"status": {"enum": sorted(rules.STATUSES)}, "opensOn": _DATE, "url": _STR,
                               "note": _STR}, ["status"]),
+        "format": {"enum": sorted(rules.FORMATS)},
+        "camp": _obj({
+            "dayLength": {"enum": sorted(rules.DAY_LENGTHS)}, "dailyStart": _STR, "dailyEnd": _STR,
+            "extendedCare": {"type": "boolean"},
+            "weeks": {"type": "array", "items": _obj({
+                "startDate": _DATE, "endDate": _DATE, "status": {"enum": sorted(rules.STATUSES)},
+                "price": _NUM, "note": _STR}, ["startDate", "endDate"])},
+        }, ["weeks"]),
         "sourceURL": _STR,
     }, ["id", "name", "provider", "sport", "city", "registration", "sourceURL"])
     return _obj({"activities": {"type": "array", "items": activity}, "notes": _STR}, ["activities", "notes"])
 
 
 SYSTEM_PROMPT = """\
-You maintain a directory of youth sports programs (soccer, basketball, hockey, skating) \
+You maintain a directory of youth sports programs, day camps and drop-in sessions \
 for parents in Metro Vancouver, BC. You read a club's own web pages and list every \
 youth program they currently describe, as structured records.
 
@@ -116,6 +124,9 @@ opening is announced, "waitlist", "full", "closed", or "unknown".
 - `level`: "beginner" for learn-to-play programs, "competitive" for tryout/rep teams, \
 otherwise "all".
 - `city` must be the city where the program mainly runs, from the allowed list.
+- `format`: "camp" for day camps booked by the week (list every week in `camp.weeks` \
+with its own dates, status and price), "dropIn" for pay-per-visit sessions without \
+registration, otherwise "program".
 - Today is {today}. Leave out programs whose season has clearly ended.
 - If the pages describe no youth programs, return an empty list and explain in `notes`.
 """

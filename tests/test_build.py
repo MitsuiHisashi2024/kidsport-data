@@ -230,3 +230,42 @@ class KeygenTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def camp(**overrides):
+    weeks = [{"startDate": "2027-03-15", "endDate": "2027-03-19", "status": "open", "price": 285},
+             {"startDate": "2027-03-22", "endDate": "2027-03-25", "status": "full"}]
+    return record(format="camp", camp={"dayLength": "full", "dailyStart": "09:00", "dailyEnd": "15:00",
+                                       "weeks": weeks, **overrides})
+
+
+class CampRuleTests(unittest.TestCase):
+    def problems(self, rec):
+        return check_activity(rec, CLUB, {"coquitlam"}, TODAY)
+
+    def test_valid_camp_and_drop_in(self):
+        self.assertEqual(self.problems(camp()), [])
+        self.assertEqual(self.problems(record(format="dropIn")), [])
+
+    def test_format_and_camp_section_must_agree(self):
+        self.assertTrue(self.problems(record(format="camp")))
+        self.assertTrue(self.problems(record(camp={"weeks": []})))
+        self.assertTrue(self.problems(record(format="festival")))
+
+    def test_bad_weeks_are_rejected(self):
+        for weeks in ([{"startDate": "2027-03-19", "endDate": "2027-03-15"}],
+                      [{"startDate": "2027-07-05", "endDate": "2027-08-27"}],
+                      [{"startDate": "2027-03-22", "endDate": "2027-03-26"}, {"startDate": "2027-03-15", "endDate": "2027-03-19"}],
+                      [{"startDate": "2027-03-15", "endDate": "2027-03-19", "status": "maybe"}]):
+            with self.subTest(weeks=weeks):
+                self.assertTrue(self.problems(camp(weeks=weeks)))
+
+    def test_bad_hours_and_day_length(self):
+        self.assertTrue(self.problems(camp(dailyStart="15:00", dailyEnd="09:00")))
+        self.assertTrue(self.problems(camp(dayLength="overnight")))
+
+    def test_feed_carries_camps_and_school_breaks(self):
+        feed, _ = build_feed(TODAY, sources={"club": CLUB}, records=[(Path("club-u9.json"), camp())], now=1)
+        self.assertEqual(feed["activities"][0]["camp"]["weeks"][1]["status"], "full")
+        self.assertTrue(any(b["kind"] == "spring" and b["district"] == "sd43" for b in feed["schoolBreaks"]))
+        self.assertTrue(all("schoolDistrict" in c for c in feed["cities"]))

@@ -25,7 +25,7 @@ from zoneinfo import ZoneInfo
 import jsonschema
 
 from . import rules, signing
-from .paths import ACTIVITIES_DIR, CITIES_FILE, DIST_DIR, META_FILE, SCHEMA, SPORTS_FILE
+from .paths import ACTIVITIES_DIR, BREAKS_FILE, CITIES_FILE, DIST_DIR, META_FILE, SCHEMA, SPORTS_FILE
 from .sources import Source, load_sources
 
 VANCOUVER = ZoneInfo("America/Vancouver")
@@ -69,6 +69,9 @@ def freshness_warnings(records: list[tuple[Path, dict]], today: dt.date) -> list
         elif (today - dt.date.fromisoformat(verified)).days > STALE_DAYS:
             warnings.append(f"{rid}: last verified {verified}, over {STALE_DAYS} days ago")
         end = (record.get("schedule") or {}).get("endDate")
+        weeks = (record.get("camp") or {}).get("weeks") or []
+        if weeks:
+            end = max(w["endDate"] for w in weeks)
         if end and dt.date.fromisoformat(end) < today:
             warnings.append(f"{rid}: season ended {end} (apps hide it; update or remove the record)")
     return warnings
@@ -83,6 +86,8 @@ def build_feed(today: dt.date, previous: dict | None = None, allow_drop: frozens
     all_sports = json.loads(SPORTS_FILE.read_text("utf-8"))["sports"]
     meta = json.loads(META_FILE.read_text("utf-8"))
     city_ids = {c["id"] for c in cities}
+    districts = json.loads(BREAKS_FILE.read_text("utf-8"))["districts"] if BREAKS_FILE.exists() else []
+    district_ids = {d["id"] for d in districts}
 
     problems: list[str] = []
     activities, counts, seen = [], Counter(), set()
@@ -99,6 +104,15 @@ def build_feed(today: dt.date, previous: dict | None = None, allow_drop: frozens
         # Internal fields (prefixed "_") never leave the repo.
         activities.append({k: v for k, v in record.items() if not k.startswith("_")})
 
+    for city in cities:
+        if "schoolDistrict" in city and city["schoolDistrict"] not in district_ids:
+            problems.append(f"city {city['id']}: school district '{city['schoolDistrict']}' is not in {BREAKS_FILE.name}")
+    breaks = [{"district": d["id"], "districtName": d["name"], **b} for d in districts for b in d["breaks"]
+              if dt.date.fromisoformat(b["endDate"]) >= today]  # past holidays are no use to apps
+    for b in breaks:
+        if b["endDate"] < b["startDate"]:
+            problems.append(f"school break {b['district']} {b['kind']}: ends before it starts")
+
     problems += [p for p in anomaly_problems(counts, previous) if p.split(":")[0] not in allow_drop]
 
     previous_sequence = (previous or {}).get("sequence", 0)
@@ -111,6 +125,7 @@ def build_feed(today: dt.date, previous: dict | None = None, allow_drop: frozens
         "cities": cities,
         # Only sports with programs, so apps never offer an empty choice.
         "sports": [s for s in all_sports if any(a.get("sport") == s["id"] for a in activities)],
+        "schoolBreaks": breaks,
         "activities": sorted(activities, key=lambda a: a["id"]),
     }
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text("utf-8")))

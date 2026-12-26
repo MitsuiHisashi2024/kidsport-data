@@ -1,0 +1,22 @@
+{
+  "_note": "School holidays used to suggest camp weeks. Check each district's approved calendar every spring.",
+  "districts": [
+    {
+      "id": "sd43",
+      "name": "SD43 Coquitlam",
+      "source": "https://www.sd43.bc.ca/NewsEvents/AMYCalendar/Documents/2026-27%20School%20Calendar_Approved.pdf",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    }
+  ]
+}

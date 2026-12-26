@@ -3,17 +3,20 @@
     {
       "id": "coquitlam",
       "name": "Coquitlam",
-      "region": "Tri-Cities"
+      "region": "Tri-Cities",
+      "schoolDistrict": "sd43"
     },
     {
       "id": "portCoquitlam",
       "name": "Port Coquitlam",
-      "region": "Tri-Cities"
+      "region": "Tri-Cities",
+      "schoolDistrict": "sd43"
     },
     {
       "id": "portMoody",
       "name": "Port Moody",
-      "region": "Tri-Cities"
+      "region": "Tri-Cities",
+      "schoolDistrict": "sd43"
     }
   ]
 }
