@@ -41,4 +41,8 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
-        run: npx --yes wrangler@4.177.0 pages deploy dist --project-name "$PROJECT" --branch main
+        run: |
+          # First publish creates the Pages project; later runs find it exists.
+          npx --yes wrangler@4.177.0 pages project list | grep -qw "$PROJECT" ||
+            npx --yes wrangler@4.177.0 pages project create "$PROJECT" --production-branch main
+          npx --yes wrangler@4.177.0 pages deploy dist --project-name "$PROJECT" --branch main
