@@ -29,6 +29,10 @@
     "zh-Hans": {
       "schedule.season": "按季开课",
       "registration.note": "上课地点包括Moody Middle School和Heritage Woods Secondary。"
+    },
+    "zh-Hant": {
+      "schedule.season": "按季開課",
+      "registration.note": "上課地點包括Moody Middle School和Heritage Woods Secondary。"
     }
   }
 }

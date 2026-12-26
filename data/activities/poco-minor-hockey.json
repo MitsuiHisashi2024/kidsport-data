@@ -89,6 +89,12 @@
       "schedule.season": "2026–27赛季",
       "price.note": "$670（U7）至$1,065（U18）。7月1日前报名可享$50早鸟优惠。",
       "registration.note": "报名已于7月31日截止；已满组别不再接受报名，其他组别或可候补。新家庭请先发邮件联系注册负责人。"
+    },
+    "zh-Hant": {
+      "eligibility.residency": "僅限Port Coquitlam居民",
+      "schedule.season": "2026–27賽季",
+      "price.note": "$670（U7）至$1,065（U18）。7月1日前報名可享$50早鳥優惠。",
+      "registration.note": "報名已於7月31日截止；已額滿的組別不再接受報名，其他組別或可候補。新家庭請先以電子郵件聯絡註冊負責人。"
     }
   }
 }

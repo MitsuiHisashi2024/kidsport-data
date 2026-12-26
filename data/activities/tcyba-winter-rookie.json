@@ -28,6 +28,11 @@
       "eligibility.note": "无需篮球基础。",
       "schedule.season": "2027年冬季",
       "registration.note": "2027年1月3日领取装备。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "不需要籃球基礎。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "2027年1月3日領取裝備。"
     }
   }
 }

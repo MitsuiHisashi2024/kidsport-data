@@ -33,6 +33,11 @@
       "eligibility.note": "可选择家长陪同或不陪同的课程。",
       "schedule.season": "分期开课",
       "registration.note": "学习冰球和滑冰基本技能；每节课最后都有一场练习赛。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "可選擇家長陪同或不陪同的課程。",
+      "schedule.season": "分期開課",
+      "registration.note": "學習冰球和滑冰基本技巧；每堂課最後都有一場練習賽。"
     }
   }
 }

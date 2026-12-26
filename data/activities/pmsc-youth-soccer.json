@@ -41,6 +41,12 @@
       "schedule.season": "春季（秋冬季为9月至次年3月）",
       "schedule.note": "球队周中训练、周末比赛（男孩周六，女孩周日）。",
       "registration.note": "春季报名于1月中下旬开放，截止日期为2月28日。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "依BC Soccer規定按出生年份分組。新球員須提供出生日期證明。",
+      "schedule.season": "春季（秋冬季為9月至翌年3月）",
+      "schedule.note": "球隊平日練習、週末比賽（男孩週六，女孩週日）。",
+      "registration.note": "春季報名於1月中下旬開放，截止日期為2月28日。"
     }
   }
 }

@@ -32,6 +32,10 @@
     "zh-Hans": {
       "schedule.season": "秋季",
       "registration.note": "另设秋冬季Academy训练营，并为U8–U18提供免费的球员选拔训练。"
+    },
+    "zh-Hant": {
+      "schedule.season": "秋季",
+      "registration.note": "另設秋冬季Academy訓練營，並為U8–U18提供免費的球員選拔訓練。"
     }
   }
 }

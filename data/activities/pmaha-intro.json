@@ -37,6 +37,12 @@
       "schedule.season": "2026–27赛季",
       "price.note": "Intro to Hockey课程$770。",
       "registration.note": "所有新球员都会先进入候补名单；老球员及其兄弟姐妹优先。"
+    },
+    "zh-Hant": {
+      "eligibility.residency": "僅限Port Moody居民",
+      "schedule.season": "2026–27賽季",
+      "price.note": "Intro to Hockey課程$770。",
+      "registration.note": "所有新球員都會先列入候補名單；舊球員及其兄弟姊妹優先。"
     }
   }
 }

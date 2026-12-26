@@ -38,6 +38,10 @@
     "zh-Hans": {
       "schedule.season": "全年",
       "registration.note": "报名参加免费选拔；邀请通常会在24–48小时内通过电子邮件发出。"
+    },
+    "zh-Hant": {
+      "schedule.season": "全年",
+      "registration.note": "報名參加免費選拔；邀請通常會在24–48小時內以電子郵件寄出。"
     }
   }
 }

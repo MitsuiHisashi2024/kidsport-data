@@ -40,6 +40,11 @@
       "schedule.season": "2026–27赛季",
       "price.note": "$775/$825，另需预付$50球队费用；需交$100押金。",
       "registration.note": "通过TeamSnap在线报名；须先预注册；仅限信用卡支付。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2026–27賽季",
+      "price.note": "$775/$825，另需預付$50球隊費用；需繳交$100按金。",
+      "registration.note": "透過TeamSnap線上報名；須先預先登記；只接受信用卡付款。"
     }
   }
 }

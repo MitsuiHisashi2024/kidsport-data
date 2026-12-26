@@ -29,6 +29,10 @@
     "zh-Hans": {
       "schedule.season": "2027年冬季（1–3月，每周1次，共10次）",
       "registration.note": "训练内容包括步法、运球、投篮、终结和临场判断。面向三市（Tri-Cities）所有家庭。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年冬季（1–3月，每週1次，共10次）",
+      "registration.note": "訓練內容包括步法、運球、投籃、上籃終結和臨場判斷。歡迎三市（Tri-Cities）所有家庭參加。"
     }
   }
 }

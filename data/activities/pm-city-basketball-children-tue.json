@@ -46,6 +46,10 @@
     "zh-Hans": {
       "schedule.season": "2027年冬季",
       "registration.note": "另有周四班（1月14日至3月11日）。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年冬季",
+      "registration.note": "另有週四班（1月14日至3月11日）。"
     }
   }
 }

@@ -38,6 +38,10 @@
     "zh-Hans": {
       "schedule.season": "按季开课",
       "registration.note": "上课免费提供头盔；须佩戴CSA认证头盔（不可用自行车头盔）。"
+    },
+    "zh-Hant": {
+      "schedule.season": "按季開課",
+      "registration.note": "上課時免費提供頭盔；須佩戴CSA認證頭盔（不可使用單車頭盔）。"
     }
   }
 }

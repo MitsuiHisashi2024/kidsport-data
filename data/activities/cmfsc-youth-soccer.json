@@ -36,6 +36,10 @@
     "zh-Hans": {
       "schedule.season": "秋冬季",
       "registration.note": "秋冬联赛报名2月15日开放。仅限通过Power Up在线报名，支持Visa/Mastercard。"
+    },
+    "zh-Hant": {
+      "schedule.season": "秋冬季",
+      "registration.note": "秋冬聯賽報名於2月15日開放。只接受透過Power Up線上報名，可使用Visa/Mastercard付款。"
     }
   }
 }

@@ -36,6 +36,11 @@
       "eligibility.note": "设有幼儿、儿童和青少年级别；须完成一个级别后才能进入下一级。",
       "schedule.season": "春、夏、秋、冬季",
       "registration.note": "含冰鞋和头盔。公众滑冰时段可免费进行级别评估。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "設有幼兒、兒童和青少年級別；須完成一個級別才能升上下一級。",
+      "schedule.season": "春、夏、秋、冬季",
+      "registration.note": "包括冰鞋和頭盔。公眾滑冰時段可免費進行級別評估。"
     }
   }
 }

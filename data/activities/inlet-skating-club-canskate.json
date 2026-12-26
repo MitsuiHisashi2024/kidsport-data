@@ -31,6 +31,10 @@
     "zh-Hans": {
       "eligibility.note": "达到第6阶段（Stage 6）之前必须佩戴CSA认证头盔。",
       "schedule.season": "按季开课"
+    },
+    "zh-Hant": {
+      "eligibility.note": "達到第6階段（Stage 6）之前必須佩戴CSA認證頭盔。",
+      "schedule.season": "按季開課"
     }
   }
 }

@@ -41,6 +41,10 @@
     "zh-Hans": {
       "schedule.season": "2027年冬季",
       "registration.note": "请在Port Moody市政府网站报名。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年冬季",
+      "registration.note": "請在Port Moody市政府網站報名。"
     }
   }
 }

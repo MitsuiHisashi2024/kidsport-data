@@ -42,6 +42,9 @@
   "localized": {
     "zh-Hans": {
       "schedule.season": "2027年冬季（1–3月）"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年冬季（1–3月）"
     }
   }
 }
