@@ -1,0 +1,38 @@
+{
+  "_source": "port-moody-sc",
+  "id": "pmsc-youth-soccer",
+  "name": "Youth Soccer (Tykes to U18)",
+  "provider": {
+    "name": "Port Moody Soccer Club",
+    "type": "club",
+    "website": "https://portmoodysoccer.com/",
+    "email": "registrar@portmoodysoccer.com"
+  },
+  "sport": "soccer",
+  "city": "portMoody",
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 17,
+    "divisions": [
+      "Tykes U2/U3",
+      "Minis U4/U5",
+      "U6-U7",
+      "U8-U10",
+      "U11-U13",
+      "U14-U18"
+    ],
+    "note": "Grouped by birth year per BC Soccer rules. Proof of birthdate required for new players."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring (Fall/Winter runs Sep-Mar)",
+    "note": "Teams practice mid-week and play on weekends (boys Saturdays, girls Sundays)."
+  },
+  "registration": {
+    "status": "upcoming",
+    "url": "https://portmoodysoccer.com/registration/how-to-register/",
+    "note": "Spring season registration opens mid/late January, deadline February 28."
+  },
+  "sourceURL": "https://portmoodysoccer.com/registration/how-to-register/",
+  "lastVerified": "2026-12-24"
+}

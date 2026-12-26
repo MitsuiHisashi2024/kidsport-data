@@ -1,0 +1,34 @@
+{
+  "_source": "poco-rec",
+  "id": "poco-city-learn-to-skate",
+  "name": "Learn to Skate - Child Levels",
+  "provider": {
+    "name": "City of Port Coquitlam Recreation",
+    "type": "cityRec",
+    "website": "https://www.portcoquitlam.ca/recreation-parks/skating/skating-lessons-programs",
+    "phone": "604-927-7529",
+    "email": "skating@portcoquitlam.ca"
+  },
+  "sport": "skating",
+  "city": "portCoquitlam",
+  "venue": {
+    "name": "Port Coquitlam Community Centre",
+    "address": "2150 Wilson Ave, Port Coquitlam, BC"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 12,
+    "note": "Toddler, child and youth levels offered; complete one level before the next."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Spring, Summer, Fall, Winter"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://anc.ca.apm.activecommunities.com/cityofportcoquitlam/activity/search?onlineSiteId=0&activity_select_param=0&activity_keyword=learn%20to%20skate&viewMode=list",
+    "note": "Skates and helmets included. Free level assessment during public skate."
+  },
+  "sourceURL": "https://www.portcoquitlam.ca/recreation-parks/skating/skating-lessons-programs",
+  "lastVerified": "2026-12-24"
+}

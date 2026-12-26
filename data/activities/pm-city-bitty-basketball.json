@@ -1,0 +1,40 @@
+{
+  "_source": "port-moody-rec",
+  "id": "pm-city-bitty-basketball",
+  "name": "Bitty Basketball",
+  "provider": {
+    "name": "City of Port Moody Recreation",
+    "type": "cityRec",
+    "website": "https://www.portmoody.ca/"
+  },
+  "sport": "basketball",
+  "city": "portMoody",
+  "venue": {
+    "name": "Port Moody Recreation Complex",
+    "address": "300 Ioco Rd, Port Moody, BC"
+  },
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 5
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-02-20",
+    "endDate": "2027-03-13",
+    "sessions": [
+      {
+        "weekday": "sat",
+        "start": "10:30",
+        "end": "11:30"
+      }
+    ]
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.portmoody.ca/",
+    "note": "Register on the City of Port Moody website."
+  },
+  "sourceURL": "https://vankidscalendar.ca/port-moody/sports",
+  "lastVerified": "2026-12-24"
+}

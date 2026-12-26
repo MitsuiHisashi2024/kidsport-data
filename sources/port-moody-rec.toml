@@ -1,0 +1,9 @@
+# City of Port Moody Recreation
+id = "port-moody-rec"
+name = "City of Port Moody Recreation"
+mode = "manual"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["portmoody.ca"]  # official domains allowed for website / registration links
+referenceDomains = ["vankidscalendar.ca"]  # extra domains allowed only for sourceURL
+pages = [
+  "https://vankidscalendar.ca/port-moody/sports"
+]

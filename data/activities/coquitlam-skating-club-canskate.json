@@ -1,0 +1,54 @@
+{
+  "_source": "coquitlam-sc",
+  "id": "coquitlam-skating-club-canskate",
+  "name": "CanSkate (Stages 1-6)",
+  "provider": {
+    "name": "Coquitlam Skating Club",
+    "type": "club",
+    "website": "https://www.skatecoquitlam.com/",
+    "phone": "604-936-0707",
+    "email": "info@skatecoquitlam.com"
+  },
+  "sport": "skating",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Poirier Sport & Leisure Complex, Arena 3",
+    "address": "633 Poirier St, Coquitlam, BC"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 12,
+    "note": "Assessments available for younger children."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Fall 2026 (reference)",
+    "startDate": "2026-09-19",
+    "endDate": "2026-12-12",
+    "sessions": [
+      {
+        "weekday": "sat",
+        "start": "10:45",
+        "end": "11:30"
+      },
+      {
+        "weekday": "thu",
+        "start": "17:00",
+        "end": "17:45"
+      }
+    ]
+  },
+  "price": {
+    "amount": 247,
+    "currency": "CAD",
+    "unit": "session",
+    "note": "Fall 2026: Sat $247, Thu $266. Bring own skates and CSA helmet."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.skatecoquitlam.com/programs",
+    "note": "Check site for Winter/Spring CanSkate."
+  },
+  "sourceURL": "https://www.skatecoquitlam.com/programs",
+  "lastVerified": "2026-12-24"
+}

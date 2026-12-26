@@ -1,0 +1,34 @@
+{
+  "_source": "pmaha",
+  "id": "pmaha-intro",
+  "name": "Intro to Hockey & Minor Hockey",
+  "provider": {
+    "name": "Port Moody Amateur Hockey Association",
+    "type": "club",
+    "website": "https://pmaha.com/"
+  },
+  "sport": "hockey",
+  "city": "portMoody",
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 18,
+    "residency": "Port Moody residents"
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27"
+  },
+  "price": {
+    "amount": 770,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Intro to Hockey $770."
+  },
+  "registration": {
+    "status": "waitlist",
+    "url": "https://pmaha.com/registration/",
+    "note": "All new players are waitlisted; priority to returning players and siblings."
+  },
+  "sourceURL": "https://pmaha.com/registration/registration-fees/",
+  "lastVerified": "2026-12-24"
+}

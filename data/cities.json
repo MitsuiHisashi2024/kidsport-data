@@ -1,0 +1,19 @@
+{
+  "cities": [
+    {
+      "id": "coquitlam",
+      "name": "Coquitlam",
+      "region": "Tri-Cities"
+    },
+    {
+      "id": "portCoquitlam",
+      "name": "Port Coquitlam",
+      "region": "Tri-Cities"
+    },
+    {
+      "id": "portMoody",
+      "name": "Port Moody",
+      "region": "Tri-Cities"
+    }
+  ]
+}

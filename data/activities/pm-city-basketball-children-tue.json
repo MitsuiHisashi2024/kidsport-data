@@ -1,0 +1,45 @@
+{
+  "_source": "port-moody-rec",
+  "id": "pm-city-basketball-children-tue",
+  "name": "Basketball for Children (Tuesdays)",
+  "provider": {
+    "name": "City of Port Moody Recreation",
+    "type": "cityRec",
+    "website": "https://www.portmoody.ca/"
+  },
+  "sport": "basketball",
+  "city": "portMoody",
+  "venue": {
+    "name": "Port Moody Recreation Complex",
+    "address": "300 Ioco Rd, Port Moody, BC"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 7
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-12",
+    "endDate": "2027-03-09",
+    "sessions": [
+      {
+        "weekday": "tue",
+        "start": "16:45",
+        "end": "17:45"
+      }
+    ]
+  },
+  "price": {
+    "amount": 86.4,
+    "currency": "CAD",
+    "unit": "session"
+  },
+  "registration": {
+    "status": "full",
+    "url": "https://www.portmoody.ca/",
+    "note": "A Thursday session (Jan 14 - Mar 11) is also listed."
+  },
+  "sourceURL": "https://vankidscalendar.ca/port-moody/sports",
+  "lastVerified": "2026-12-24"
+}

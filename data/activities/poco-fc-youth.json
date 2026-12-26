@@ -1,0 +1,31 @@
+{
+  "_source": "poco-fc",
+  "id": "poco-fc-youth",
+  "name": "Fall Soccer U4-U18 & Player ID Sessions",
+  "provider": {
+    "name": "Port Coquitlam FC",
+    "type": "club",
+    "website": "https://www.pocosoccer.com/",
+    "email": "info@pocosoccer.com"
+  },
+  "sport": "soccer",
+  "city": "portCoquitlam",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 17,
+    "divisions": [
+      "U4-U18"
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Fall"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.pocosoccer.com/fall-programs",
+    "note": "Also runs a Fall/Winter Academy and free Player Identification Sessions for U8-U18."
+  },
+  "sourceURL": "https://www.pocosoccer.com/fall-programs",
+  "lastVerified": "2026-12-24"
+}

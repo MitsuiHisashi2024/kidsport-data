@@ -1,0 +1,8 @@
+# Tri-City Youth Basketball Association
+id = "tcyba"
+name = "Tri-City Youth Basketball Association"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["tcyba.org"]  # official domains allowed for website / registration links
+pages = [
+  "https://www.tcyba.org/"
+]

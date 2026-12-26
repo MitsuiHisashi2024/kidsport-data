@@ -1,0 +1,8 @@
+# Coquitlam Metro-Ford Soccer Club
+id = "cmfsc"
+name = "Coquitlam Metro-Ford Soccer Club"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["cmfsc.ca"]  # official domains allowed for website / registration links
+pages = [
+  "https://cmfsc.ca/registration"
+]

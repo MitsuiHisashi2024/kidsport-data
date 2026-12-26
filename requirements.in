@@ -1,0 +1,3 @@
+jsonschema>=4.23
+cryptography>=44
+anthropic>=0.60

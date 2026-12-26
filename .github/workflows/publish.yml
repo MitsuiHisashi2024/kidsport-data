@@ -1,0 +1,44 @@
+# On merge to main: test, build, sign, verify, deploy to Cloudflare Pages.
+# The only workflow with the signing key (environment "production",
+# restricted to the main branch).
+name: Publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: production
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - run: pip install --require-hashes -r requirements.txt
+      - run: python -m unittest discover -s tests -t .
+      - name: Build and sign
+        env:
+          SITE_HOST: ${{ vars.KIDSPORT_SITE_HOST }}
+          KIDSPORT_SIGNING_KEY: ${{ secrets.KIDSPORT_SIGNING_KEY }}
+          KIDSPORT_KEY_ID: ${{ vars.KIDSPORT_KEY_ID }}
+        run: |
+          curl -fsS --max-time 20 "https://${SITE_HOST}/v1/manifest.json" -o previous-manifest.json || rm -f previous-manifest.json
+          python -m kidsport.build --previous-manifest previous-manifest.json --sign
+          python scripts/verify.py dist/v1/activities.signed.json
+          rm dist/v1/activities.json   # apps only ever get the signed envelope
+          cp site/_headers dist/_headers
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+        run: npx --yes wrangler@4.177.0 pages deploy dist --project-name "$PROJECT" --branch main

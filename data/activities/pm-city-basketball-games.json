@@ -1,0 +1,42 @@
+{
+  "_source": "port-moody-rec",
+  "id": "pm-city-basketball-games",
+  "name": "Basketball and Games (After School)",
+  "provider": {
+    "name": "City of Port Moody Recreation",
+    "type": "cityRec",
+    "website": "https://www.portmoody.ca/"
+  },
+  "sport": "basketball",
+  "city": "portMoody",
+  "venue": {
+    "name": "Heritage Mountain Elementary (Mon) / Moody Elementary (Wed)",
+    "address": "Port Moody, BC"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 11
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027 (Jan-Mar)",
+    "sessions": [
+      {
+        "weekday": "mon",
+        "start": "14:55",
+        "end": "16:55"
+      },
+      {
+        "weekday": "wed",
+        "start": "14:55",
+        "end": "16:55"
+      }
+    ]
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.portmoody.ca/"
+  },
+  "sourceURL": "https://vankidscalendar.ca/port-moody/sports",
+  "lastVerified": "2026-12-24"
+}

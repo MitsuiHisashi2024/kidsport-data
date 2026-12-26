@@ -1,0 +1,8 @@
+# City of Port Coquitlam Recreation
+id = "poco-rec"
+name = "City of Port Coquitlam Recreation"
+mode = "manual"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["portcoquitlam.ca", "anc.ca.apm.activecommunities.com/cityofportcoquitlam/"]  # official domains allowed for website / registration links
+pages = [
+  "https://www.portcoquitlam.ca/recreation-parks/skating/skating-lessons-programs"
+]

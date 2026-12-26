@@ -1,0 +1,30 @@
+{
+  "_source": "inlet-sc",
+  "id": "inlet-skating-club-canskate",
+  "name": "CanSkate Learn to Skate",
+  "provider": {
+    "name": "Inlet Skating Club",
+    "type": "club",
+    "website": "https://www.inletskatingclub.com/",
+    "email": "inletskatingclub@gmail.com"
+  },
+  "sport": "skating",
+  "city": "portMoody",
+  "venue": {
+    "name": "Port Moody Recreation Complex Arena",
+    "address": "300 Ioco Rd, Port Moody, BC"
+  },
+  "eligibility": {
+    "note": "CSA-approved helmet mandatory until Stage 6."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Seasonal"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.inletskatingclub.com/canskate-1"
+  },
+  "sourceURL": "https://www.inletskatingclub.com/canskate-1",
+  "lastVerified": "2026-12-24"
+}

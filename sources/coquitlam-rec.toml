@@ -1,0 +1,8 @@
+# City of Coquitlam Recreation
+id = "coquitlam-rec"
+name = "City of Coquitlam Recreation"
+mode = "manual"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["coquitlam.ca"]  # official domains allowed for website / registration links
+pages = [
+  "https://www.coquitlam.ca/1101/Skating"
+]

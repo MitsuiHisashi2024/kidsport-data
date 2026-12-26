@@ -1,0 +1,8 @@
+# Coquitlam FC
+id = "coquitlam-fc"
+name = "Coquitlam FC"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["coquitlamfc.com"]  # official domains allowed for website / registration links
+pages = [
+  "https://coquitlamfc.com/registrations/"
+]

@@ -1,0 +1,69 @@
+# Daily: crawl club pages, extract changes with Claude, open a PR for review.
+# Holds the Anthropic key (environment "crawl") but never the signing key.
+name: Daily crawl
+on:
+  schedule:
+    - cron: "17 13 * * *" # ~5-6am Vancouver
+  workflow_dispatch:
+permissions:
+  contents: write       # push the data/refresh-* branch
+  pull-requests: write  # open the review PR
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: crawl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - run: pip install --require-hashes -r requirements.txt
+      - name: Skip while a refresh PR is awaiting review
+        id: pending
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh pr list --state open --json headRefName --jq '[.[] | select(.headRefName | startswith("data/refresh-"))] | length')
+          echo "open=$open" >> "$GITHUB_OUTPUT"
+          if [ "$open" != "0" ]; then echo "::notice::A data refresh PR is still open; review it first."; fi
+      - name: Crawl
+        if: steps.pending.outputs.open == '0'
+        run: python -m kidsport.crawl
+      - name: Extract with Claude
+        if: steps.pending.outputs.open == '0'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          KIDSPORT_EXTRACT_MODEL: ${{ vars.KIDSPORT_EXTRACT_MODEL }}
+        run: python -m kidsport.extract
+      - name: Validate against the published feed
+        if: steps.pending.outputs.open == '0'
+        env:
+          SITE_HOST: ${{ vars.KIDSPORT_SITE_HOST }}
+        run: |
+          curl -fsS --max-time 20 "https://${SITE_HOST}/v1/manifest.json" -o previous-manifest.json || rm -f previous-manifest.json
+          {
+            echo; echo "### Build check"; echo '```'
+            python -m kidsport.build --previous-manifest previous-manifest.json 2>&1 && echo "OK" || echo "BUILD FAILED - fix before merging"
+            echo '```'
+          } >> candidates/summary.md
+      - name: Open pull request
+        if: steps.pending.outputs.open == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain -- data snapshots)" ]; then
+            echo "No changes."; exit 0
+          fi
+          branch="data/refresh-$(date -u +%Y-%m-%d)-${GITHUB_RUN_ID}"
+          git config user.name "kidsport-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -- data snapshots
+          git commit -m "Data refresh $(date -u +%Y-%m-%d)"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Data refresh $(date -u +%Y-%m-%d)" --body-file candidates/summary.md

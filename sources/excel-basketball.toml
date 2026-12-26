@@ -1,0 +1,10 @@
+# Excel Basketball
+id = "excel-basketball"
+name = "Excel Basketball"
+mode = "manual"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["excelbasketball.com"]  # official domains allowed for website / registration links
+# The site is a client-rendered app: its HTML has no program text, so it can't
+# be change-monitored without running a browser (deliberately not supported).
+# Check https://excelbasketball.com/youth/league by hand each season.
+pages = []
+notes = "Client-rendered site; verify manually each season."

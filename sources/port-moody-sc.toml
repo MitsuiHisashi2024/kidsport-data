@@ -1,0 +1,8 @@
+# Port Moody Soccer Club
+id = "port-moody-sc"
+name = "Port Moody Soccer Club"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["portmoodysoccer.com"]  # official domains allowed for website / registration links
+pages = [
+  "https://portmoodysoccer.com/registration/how-to-register/"
+]

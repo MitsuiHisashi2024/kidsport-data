@@ -1,0 +1,28 @@
+{
+  "_source": "excel-basketball",
+  "id": "excel-basketball",
+  "name": "Jr. Excel & EYBL 3x3",
+  "provider": {
+    "name": "Excel Basketball",
+    "type": "club",
+    "website": "https://excelbasketball.com/"
+  },
+  "sport": "basketball",
+  "city": "portCoquitlam",
+  "eligibility": {
+    "grades": "3-7",
+    "minAge": 8,
+    "maxAge": 13
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Seasonal"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://excelbasketball.com/youth/league",
+    "note": "Locations include Moody Middle School and Heritage Woods Secondary."
+  },
+  "sourceURL": "https://excelbasketball.com/youth/league",
+  "lastVerified": "2026-12-24"
+}

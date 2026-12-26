@@ -1,0 +1,8 @@
+# Port Coquitlam Minor Hockey
+id = "poco-mha"
+name = "Port Coquitlam Minor Hockey"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["pocominorhockey.com"]  # official domains allowed for website / registration links
+pages = [
+  "https://www.pocominorhockey.com/registration/"
+]

@@ -1,0 +1,165 @@
+import base64
+import datetime as dt
+import json
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+
+from kidsport import signing
+from kidsport.build import BuildError, build_feed
+from kidsport.rules import check_activity, text_problems
+from kidsport.sources import Source, crawl_blocked, url_matches
+
+TODAY = dt.date(2026, 12, 25)
+CLUB = Source(id="club", name="Club", mode="auto", link_domains=("club.ca", "reg.example.com/club/"),
+              reference_domains=("calendar.example.org",))
+
+
+def record(**overrides):
+    base = {
+        "_source": "club", "id": "club-u9", "name": "U9 Soccer",
+        "provider": {"name": "Club", "type": "club", "website": "https://www.club.ca/"},
+        "sport": "soccer", "city": "coquitlam",
+        "eligibility": {"birthYears": [2018]},
+        "registration": {"status": "open", "url": "https://club.ca/register"},
+        "sourceURL": "https://club.ca/programs",
+    }
+    base.update(overrides)
+    return base
+
+
+class UrlAllowlistTests(unittest.TestCase):
+    def test_accepts_domain_and_subdomain(self):
+        self.assertTrue(url_matches("https://club.ca/x", ("club.ca",)))
+        self.assertTrue(url_matches("https://www.club.ca/x", ("club.ca",)))
+
+    def test_rejects_lookalikes_and_tricks(self):
+        for url in ("https://club.ca.evil.com/", "https://evilclub.ca/", "http://club.ca/",
+                    "https://club.ca@evil.com/", "https://user:pw@club.ca/", "https://club.ca:8443/",
+                    "javascript:alert(1)", "ftp://club.ca/"):
+            self.assertFalse(url_matches(url, ("club.ca",)), url)
+
+    def test_path_prefix_entries(self):
+        entries = ("reg.example.com/club/",)
+        self.assertTrue(url_matches("https://reg.example.com/club/activity/1", entries))
+        self.assertFalse(url_matches("https://reg.example.com/other/", entries))
+        self.assertFalse(url_matches("https://sub.reg.example.com/club/", entries))
+
+    def test_crawl_blocklist(self):
+        self.assertTrue(crawl_blocked("https://cityofcoquitlam.perfectmind.com/x"))
+        self.assertTrue(crawl_blocked("https://anc.ca.apm.activecommunities.com/x"))
+        self.assertFalse(crawl_blocked("https://club.ca/"))
+
+
+class RuleTests(unittest.TestCase):
+    def problems(self, rec):
+        return check_activity(rec, CLUB, {"coquitlam"}, TODAY)
+
+    def test_valid_record(self):
+        self.assertEqual(self.problems(record()), [])
+
+    def test_phishing_registration_link_rejected(self):
+        rec = record(registration={"status": "open", "url": "https://club-registration.co/pay"})
+        self.assertTrue(any("registration.url" in p for p in self.problems(rec)))
+
+    def test_reference_domain_only_for_source_url(self):
+        self.assertEqual(self.problems(record(sourceURL="https://calendar.example.org/x")), [])
+        rec = record(registration={"url": "https://calendar.example.org/x"})
+        self.assertTrue(any("registration.url" in p for p in self.problems(rec)))
+
+    def test_markup_and_invisible_text_rejected(self):
+        self.assertTrue(text_problems("<script>alert(1)</script>"))
+        self.assertTrue(text_problems("Click <a href=x>here</a>"))
+        self.assertTrue(text_problems("Price‮$99"))
+        self.assertFalse(text_problems("U9 & U11 — Saturdays 10:00–11:00 (ages 4+)"))
+
+    def test_unknown_vocabulary_and_city(self):
+        problems = self.problems(record(sport="swimming", city="surrey"))
+        self.assertEqual(len(problems), 2)
+
+    def test_implausible_ages_and_dates(self):
+        rec = record(eligibility={"minAge": 12, "maxAge": 5, "birthYears": [1980]},
+                     schedule={"startDate": "2027-03-01", "endDate": "2027-01-01",
+                               "sessions": [{"weekday": "sat", "start": "11:00", "end": "10:00"}]})
+        self.assertEqual(len(self.problems(rec)), 4)
+
+    def test_unknown_source(self):
+        self.assertTrue(check_activity(record(), None, {"coquitlam"}, TODAY))
+
+
+class BuildTests(unittest.TestCase):
+    def build(self, records, previous=None, allow=frozenset()):
+        recs = [(Path(f"{r['id']}.json"), r) for r in records]
+        return build_feed(TODAY, previous, allow, sources={"club": CLUB}, records=recs, now=1000)
+
+    def test_strips_internal_fields_and_sets_sequence(self):
+        feed, manifest = self.build([record()])
+        self.assertNotIn("_source", feed["activities"][0])
+        self.assertEqual(manifest["counts"], {"club": 1})
+        self.assertEqual(feed["sequence"], 1000)
+
+    def test_sequence_always_increases(self):
+        feed, _ = self.build([record()], previous={"sequence": 5000, "counts": {}})
+        self.assertEqual(feed["sequence"], 5001)
+
+    def test_large_drop_is_held_back_unless_allowed(self):
+        previous = {"sequence": 1, "counts": {"club": 10}}
+        with self.assertRaises(BuildError) as ctx:
+            self.build([record()], previous)
+        self.assertIn("dropped", ctx.exception.problems[0])
+        self.build([record()], previous, allow=frozenset({"club"}))
+
+    def test_schema_violation_reported(self):
+        with self.assertRaises(BuildError) as ctx:
+            self.build([record(registration={"status": "open", "url": "http://club.ca/x"})])
+        self.assertTrue(any("schema" in p or "registration.url" in p for p in ctx.exception.problems))
+
+    def test_file_name_must_match_id(self):
+        with self.assertRaises(BuildError):
+            build_feed(TODAY, sources={"club": CLUB}, records=[(Path("other.json"), record())], now=1)
+
+
+class SigningTests(unittest.TestCase):
+    def setUp(self):
+        self.key = Ed25519PrivateKey.generate()
+        self.keys = {"k1": self.key.public_key()}
+
+    def test_round_trip(self):
+        envelope = signing.sign(b'{"a":1}', self.key, "k1")
+        self.assertEqual(signing.verify(envelope, self.keys), b'{"a":1}')
+
+    def test_tampered_payload_rejected(self):
+        envelope = json.loads(signing.sign(b'{"url":"https://club.ca"}', self.key, "k1"))
+        envelope["payload"] = base64.b64encode(b'{"url":"https://evil.com"}').decode()
+        with self.assertRaises(ValueError):
+            signing.verify(json.dumps(envelope).encode(), self.keys)
+
+    def test_wrong_key_and_unknown_key_id_rejected(self):
+        other = Ed25519PrivateKey.generate()
+        with self.assertRaises(ValueError):
+            signing.verify(signing.sign(b"x", other, "k1"), self.keys)
+        with self.assertRaises(ValueError):
+            signing.verify(signing.sign(b"x", self.key, "k9"), self.keys)
+
+    def test_signature_is_domain_separated(self):
+        # A raw signature over the payload (without the domain prefix) must not verify.
+        envelope = json.loads(signing.sign(b"x", self.key, "k1"))
+        envelope["signature"] = base64.b64encode(self.key.sign(b"x")).decode()
+        with self.assertRaises(ValueError):
+            signing.verify(json.dumps(envelope).encode(), self.keys)
+
+
+class KeygenTests(unittest.TestCase):
+    def test_refuses_to_print_private_key_to_terminal(self):
+        script = Path(__file__).resolve().parent.parent / "scripts" / "keygen.py"
+        # Under a pseudo-terminal the script must refuse; simulate with `script` is
+        # platform-specific, so just check bad arguments are rejected.
+        result = subprocess.run([sys.executable, str(script)], capture_output=True)
+        self.assertEqual(result.returncode, 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

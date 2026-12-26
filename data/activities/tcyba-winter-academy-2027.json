@@ -1,0 +1,28 @@
+{
+  "_source": "tcyba",
+  "id": "tcyba-winter-academy-2027",
+  "name": "Winter 2027 Skills Academy",
+  "provider": {
+    "name": "Tri-City Youth Basketball Association",
+    "type": "club",
+    "website": "https://www.tcyba.org/"
+  },
+  "sport": "basketball",
+  "city": "coquitlam",
+  "eligibility": {
+    "grades": "3-9",
+    "minAge": 8,
+    "maxAge": 15
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027 (Jan-Mar, 10 weekly sessions)"
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.tcyba.org/post/copy-of-winter-2027-academy-registration-now-open",
+    "note": "Footwork, ball handling, shooting, finishing, decision-making. Serves all Tri-Cities."
+  },
+  "sourceURL": "https://www.tcyba.org/",
+  "lastVerified": "2026-12-24"
+}

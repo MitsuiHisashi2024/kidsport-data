@@ -1,0 +1,31 @@
+{
+  "_source": "poco-rec",
+  "id": "poco-city-hockey-lessons",
+  "name": "Hockey Lessons (Learn to Play)",
+  "provider": {
+    "name": "City of Port Coquitlam Recreation",
+    "type": "cityRec",
+    "website": "https://www.portcoquitlam.ca/recreation-parks/skating/skating-lessons-programs",
+    "phone": "604-927-7529"
+  },
+  "sport": "hockey",
+  "city": "portCoquitlam",
+  "venue": {
+    "name": "Port Coquitlam Community Centre",
+    "address": "2150 Wilson Ave, Port Coquitlam, BC"
+  },
+  "eligibility": {
+    "note": "Options with or without parent participation."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Seasonal sets"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://anc.ca.apm.activecommunities.com/cityofportcoquitlam/activity/search?onlineSiteId=0&activity_select_param=0&activity_keyword=learn%20hockey&viewMode=list",
+    "note": "Fundamental hockey and skating skills; each session ends with a scrimmage."
+  },
+  "sourceURL": "https://www.portcoquitlam.ca/recreation-parks/skating/skating-lessons-programs",
+  "lastVerified": "2026-12-24"
+}

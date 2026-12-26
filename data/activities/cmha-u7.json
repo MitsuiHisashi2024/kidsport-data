@@ -1,0 +1,38 @@
+{
+  "_source": "coquitlam-mha",
+  "id": "cmha-u7",
+  "name": "U7 Minor Hockey",
+  "provider": {
+    "name": "Coquitlam Minor Hockey Association",
+    "type": "club",
+    "website": "https://coquitlamminorhockey.org/",
+    "email": "u7@coqmha.org"
+  },
+  "sport": "hockey",
+  "city": "coquitlam",
+  "eligibility": {
+    "birthYears": [
+      2019,
+      2020
+    ],
+    "minAge": 5,
+    "maxAge": 7
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27"
+  },
+  "price": {
+    "amount": 775,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "$775 / $825 plus $50 team fee prepayment; $100 deposit required."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://coquitlamminorhockey.org/",
+    "note": "Online via TeamSnap; pre-registration required; credit card only."
+  },
+  "sourceURL": "https://coquitlamminorhockey.org/registration_updates/",
+  "lastVerified": "2026-12-24"
+}

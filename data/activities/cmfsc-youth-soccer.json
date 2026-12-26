@@ -1,0 +1,35 @@
+{
+  "_source": "cmfsc",
+  "id": "cmfsc-youth-soccer",
+  "name": "Youth Soccer (Initiation to U18)",
+  "provider": {
+    "name": "Coquitlam Metro-Ford Soccer Club",
+    "type": "club",
+    "website": "https://cmfsc.ca/"
+  },
+  "sport": "soccer",
+  "city": "coquitlam",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 17,
+    "divisions": [
+      "Initiation U4-U7",
+      "U8-U10",
+      "U11-U12",
+      "U13",
+      "Divisional & BCSPL U14-U18"
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Fall/Winter"
+  },
+  "registration": {
+    "status": "upcoming",
+    "opensOn": "2027-02-15",
+    "url": "https://cmfsc.ca/registration",
+    "note": "Fall/Winter League registration opens February 15. Online only via Power Up; Visa/Mastercard."
+  },
+  "sourceURL": "https://cmfsc.ca/registration",
+  "lastVerified": "2026-12-24"
+}

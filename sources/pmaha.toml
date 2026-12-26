@@ -1,0 +1,8 @@
+# Port Moody Amateur Hockey Association
+id = "pmaha"
+name = "Port Moody Amateur Hockey Association"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["pmaha.com"]  # official domains allowed for website / registration links
+pages = [
+  "https://pmaha.com/registration/registration-fees/"
+]

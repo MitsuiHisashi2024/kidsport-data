@@ -1,0 +1,37 @@
+{
+  "_source": "coquitlam-fc",
+  "id": "coquitlam-fc-youth",
+  "name": "Youth Soccer & Free Evaluations",
+  "provider": {
+    "name": "Coquitlam FC",
+    "type": "club",
+    "website": "https://coquitlamfc.com/",
+    "phone": "+1-778-554-5225"
+  },
+  "sport": "soccer",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Coquitlam FC",
+    "address": "2525 Como Lake Ave, Coquitlam, BC"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 17,
+    "divisions": [
+      "Mini-Soccer U5-U7",
+      "8v8 U11-U13",
+      "11v11 U14-U17"
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Year-round"
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://coquitlamfc.com/tryout-now/",
+    "note": "Sign up for a free tryout; invite usually arrives by email within 24-48 hours."
+  },
+  "sourceURL": "https://coquitlamfc.com/registrations/",
+  "lastVerified": "2026-12-24"
+}

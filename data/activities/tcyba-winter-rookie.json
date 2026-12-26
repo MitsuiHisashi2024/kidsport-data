@@ -1,0 +1,26 @@
+{
+  "_source": "tcyba",
+  "id": "tcyba-winter-rookie",
+  "name": "Winter Rookie Program",
+  "provider": {
+    "name": "Tri-City Youth Basketball Association",
+    "type": "club",
+    "website": "https://www.tcyba.org/"
+  },
+  "sport": "basketball",
+  "city": "coquitlam",
+  "eligibility": {
+    "note": "No previous basketball experience necessary."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027"
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.tcyba.org/rookie-team-info",
+    "note": "Equipment pickup Jan 3, 2027."
+  },
+  "sourceURL": "https://www.tcyba.org/",
+  "lastVerified": "2026-12-24"
+}

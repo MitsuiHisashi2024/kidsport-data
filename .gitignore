@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+# Build output and per-run working files (the PR body is generated from candidates/)
+dist/
+candidates/
+# Secrets must never be committed (the signing key lives only in GitHub "production")
+*.key
+*.pem
+.env
+.env.*
+.DS_Store

@@ -1,0 +1,37 @@
+{
+  "_source": "coquitlam-rec",
+  "id": "coquitlam-city-learn-to-skate",
+  "name": "Learn to Skate - Preschool & School Age",
+  "provider": {
+    "name": "City of Coquitlam Recreation",
+    "type": "cityRec",
+    "website": "https://www.coquitlam.ca/1101/Skating",
+    "phone": "604-927-6027"
+  },
+  "sport": "skating",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Poirier Sport & Leisure Complex",
+    "address": "633 Poirier St, Coquitlam, BC"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 12,
+    "divisions": [
+      "Adult & Child 2.5-4",
+      "Preschool 3-5 (Levels 1-6)",
+      "School Age 6-12 (Levels 1-6)"
+    ]
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Seasonal"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.coquitlam.ca/registration",
+    "note": "Free helmets for lessons; CSA-approved helmet required (no bike helmets)."
+  },
+  "sourceURL": "https://www.coquitlam.ca/1101/Skating",
+  "lastVerified": "2026-12-24"
+}

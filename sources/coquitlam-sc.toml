@@ -1,0 +1,8 @@
+# Coquitlam Skating Club
+id = "coquitlam-sc"
+name = "Coquitlam Skating Club"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["skatecoquitlam.com"]  # official domains allowed for website / registration links
+pages = [
+  "https://www.skatecoquitlam.com/programs"
+]

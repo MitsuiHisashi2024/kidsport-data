@@ -1,0 +1,8 @@
+# Inlet Skating Club
+id = "inlet-sc"
+name = "Inlet Skating Club"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["inletskatingclub.com"]  # official domains allowed for website / registration links
+pages = [
+  "https://www.inletskatingclub.com/canskate-1"
+]

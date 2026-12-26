@@ -1,0 +1,9 @@
+# Port Coquitlam FC (site moved to Wix in 2026; old /programs-2/ URLs are gone)
+id = "poco-fc"
+name = "Port Coquitlam FC"
+mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
+linkDomains = ["pocosoccer.com"]  # official domains allowed for website / registration links
+pages = [
+  "https://www.pocosoccer.com/programs",
+  "https://www.pocosoccer.com/fall-programs"
+]
