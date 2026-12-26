@@ -82,5 +82,13 @@
     "note": "Deadline was July 31; full divisions closed, others may wait-list. New families email the registrar first."
   },
   "sourceURL": "https://www.pocominorhockey.com/registration/",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.residency": "仅限Port Coquitlam居民",
+      "schedule.season": "2026–27赛季",
+      "price.note": "$670（U7）至$1,065（U18）。7月1日前报名可享$50早鸟优惠。",
+      "registration.note": "报名已于7月31日截止；已满组别不再接受报名，其他组别或可候补。新家庭请先发邮件联系注册负责人。"
+    }
+  }
 }

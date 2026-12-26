@@ -22,5 +22,12 @@
     "note": "Equipment pickup Jan 3, 2027."
   },
   "sourceURL": "https://www.tcyba.org/",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "无需篮球基础。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "2027年1月3日领取装备。"
+    }
+  }
 }

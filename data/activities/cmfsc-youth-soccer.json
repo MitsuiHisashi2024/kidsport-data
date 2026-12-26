@@ -31,5 +31,11 @@
     "note": "Fall/Winter League registration opens February 15. Online only via Power Up; Visa/Mastercard."
   },
   "sourceURL": "https://cmfsc.ca/registration",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "秋冬季",
+      "registration.note": "秋冬联赛报名2月15日开放。仅限通过Power Up在线报名，支持Visa/Mastercard。"
+    }
+  }
 }

@@ -24,5 +24,11 @@
     "note": "Footwork, ball handling, shooting, finishing, decision-making. Serves all Tri-Cities."
   },
   "sourceURL": "https://www.tcyba.org/",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年冬季（1–3月，每周1次，共10次）",
+      "registration.note": "训练内容包括步法、运球、投篮、终结和临场判断。面向三市（Tri-Cities）所有家庭。"
+    }
+  }
 }

@@ -30,5 +30,12 @@
     "note": "Skates and helmets included. Free level assessment during public skate."
   },
   "sourceURL": "https://www.portcoquitlam.ca/recreation-parks/skating/skating-lessons-programs",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "设有幼儿、儿童和青少年级别；须完成一个级别后才能进入下一级。",
+      "schedule.season": "春、夏、秋、冬季",
+      "registration.note": "含冰鞋和头盔。公众滑冰时段可免费进行级别评估。"
+    }
+  }
 }

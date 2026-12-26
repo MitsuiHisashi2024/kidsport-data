@@ -123,6 +123,34 @@ class BuildTests(unittest.TestCase):
 
 
 
+
+class LocalizedTextTests(unittest.TestCase):
+    def build(self, rec):
+        return build_feed(TODAY, sources={"club": CLUB}, records=[(Path(f"{rec['id']}.json"), rec)], now=1)
+
+    def test_valid_translation(self):
+        rec = record(registration={"status": "open", "note": "Opens Feb 15."},
+                     localized={"zh-Hans": {"registration.note": "2月15日开放报名。"}})
+        feed, _ = self.build(rec)
+        self.assertEqual(feed["activities"][0]["localized"]["zh-Hans"]["registration.note"], "2月15日开放报名。")
+
+    def test_translation_needs_base_value(self):
+        rec = record(localized={"zh-Hans": {"price.note": "免费"}})
+        with self.assertRaises(BuildError) as ctx:
+            self.build(rec)
+        self.assertTrue(any("no base value" in p for p in ctx.exception.problems))
+
+    def test_names_and_links_cannot_be_translated(self):
+        rec = record(localized={"zh-Hans": {"registration.url": "https://evil.com"}})
+        with self.assertRaises(BuildError):
+            self.build(rec)
+
+    def test_markup_in_translation_rejected(self):
+        rec = record(registration={"status": "open", "note": "x"},
+                     localized={"zh-Hans": {"registration.note": "<script>x</script>"}})
+        with self.assertRaises(BuildError):
+            self.build(rec)
+
 class FreshnessTests(unittest.TestCase):
     def test_flags_stale_unverified_and_ended(self):
         from kidsport.build import freshness_warnings

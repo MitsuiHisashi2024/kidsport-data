@@ -34,5 +34,13 @@
     "note": "Spring season registration opens mid/late January, deadline February 28."
   },
   "sourceURL": "https://portmoodysoccer.com/registration/how-to-register/",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "按BC Soccer规定以出生年份分组。新球员须提供出生日期证明。",
+      "schedule.season": "春季（秋冬季为9月至次年3月）",
+      "schedule.note": "球队周中训练、周末比赛（男孩周六，女孩周日）。",
+      "registration.note": "春季报名于1月中下旬开放，截止日期为2月28日。"
+    }
+  }
 }

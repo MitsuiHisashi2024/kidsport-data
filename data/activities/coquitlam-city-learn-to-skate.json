@@ -33,5 +33,11 @@
     "note": "Free helmets for lessons; CSA-approved helmet required (no bike helmets)."
   },
   "sourceURL": "https://www.coquitlam.ca/1101/Skating",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "按季开课",
+      "registration.note": "上课免费提供头盔；须佩戴CSA认证头盔（不可用自行车头盔）。"
+    }
+  }
 }

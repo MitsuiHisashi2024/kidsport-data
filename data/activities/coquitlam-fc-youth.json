@@ -33,5 +33,11 @@
     "note": "Sign up for a free tryout; invite usually arrives by email within 24-48 hours."
   },
   "sourceURL": "https://coquitlamfc.com/registrations/",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "全年",
+      "registration.note": "报名参加免费选拔；邀请通常会在24–48小时内通过电子邮件发出。"
+    }
+  }
 }

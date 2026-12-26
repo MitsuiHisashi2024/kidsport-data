@@ -41,5 +41,11 @@
     "note": "A Thursday session (Jan 14 - Mar 11) is also listed."
   },
   "sourceURL": "https://vankidscalendar.ca/port-moody/sports",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年冬季",
+      "registration.note": "另有周四班（1月14日至3月11日）。"
+    }
+  }
 }

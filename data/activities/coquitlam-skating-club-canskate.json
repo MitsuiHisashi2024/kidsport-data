@@ -50,5 +50,13 @@
     "note": "Check site for Winter/Spring CanSkate."
   },
   "sourceURL": "https://www.skatecoquitlam.com/programs",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "年龄更小的孩子可参加能力评估。",
+      "schedule.season": "2026年秋季（参考）",
+      "price.note": "2026年秋季：周六$247，周四$266。需自备冰鞋和CSA认证头盔。",
+      "registration.note": "冬季/春季CanSkate课程请查看官网。"
+    }
+  }
 }

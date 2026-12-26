@@ -30,5 +30,13 @@
     "note": "All new players are waitlisted; priority to returning players and siblings."
   },
   "sourceURL": "https://pmaha.com/registration/registration-fees/",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.residency": "仅限Port Moody居民",
+      "schedule.season": "2026–27赛季",
+      "price.note": "Intro to Hockey课程$770。",
+      "registration.note": "所有新球员都会先进入候补名单；老球员及其兄弟姐妹优先。"
+    }
+  }
 }

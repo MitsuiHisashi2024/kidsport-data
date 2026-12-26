@@ -26,5 +26,11 @@
     "url": "https://www.inletskatingclub.com/canskate-1"
   },
   "sourceURL": "https://www.inletskatingclub.com/canskate-1",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "达到第6阶段（Stage 6）之前必须佩戴CSA认证头盔。",
+      "schedule.season": "按季开课"
+    }
+  }
 }

@@ -96,6 +96,13 @@ def check_activity(record: dict, source: Source | None, city_ids: set[str], toda
         for problem in text_problems(text):
             err(f"{path} {problem}")
 
+    # A translation must have an English original to fall back to.
+    for language, texts in (record.get("localized") or {}).items():
+        for path in texts:
+            section, _, key = path.partition(".")
+            if (record.get(section) or {}).get(key) is None:
+                err(f"localized.{language}.{path} has no base value to translate")
+
     # Ages and birth years must be plausible for youth sport.
     e = record.get("eligibility", {})
     if "minAge" in e and "maxAge" in e and e["minAge"] > e["maxAge"]:

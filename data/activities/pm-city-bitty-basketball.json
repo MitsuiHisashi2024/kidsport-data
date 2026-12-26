@@ -36,5 +36,11 @@
     "note": "Register on the City of Port Moody website."
   },
   "sourceURL": "https://vankidscalendar.ca/port-moody/sports",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年冬季",
+      "registration.note": "请在Port Moody市政府网站报名。"
+    }
+  }
 }

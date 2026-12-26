@@ -34,5 +34,12 @@
     "note": "Online via TeamSnap; pre-registration required; credit card only."
   },
   "sourceURL": "https://coquitlamminorhockey.org/registration_updates/",
-  "lastVerified": "2026-12-24"
+  "lastVerified": "2026-12-24",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2026–27赛季",
+      "price.note": "$885/$935，另需预付$50球队费用；需交$100押金。",
+      "registration.note": "通过TeamSnap在线报名；须先预注册；仅限信用卡支付。"
+    }
+  }
 }
