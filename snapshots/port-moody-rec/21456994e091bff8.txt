@@ -16,7 +16,7 @@ Joining the city's waitlist is the only queue that exists; this site is not it, 
 Programs
 Badminton for Children
 Ages 5 yrs–7 yrs · Port Moody Recreation Complex · Fri · Jan 15 – Mar 12, 2027 · 1 class
-Register on Port Moody's site — Badminton for Children, Fri (https://cityofportmoody.perfectmind.com/Contacts/BookMe4LandingPages/CoursesLandingPage?widgetId=15f6af07-39c5-473e-b053-96653f77a406&courseId=ce3cfcad-1b7c-40f8-931f-9b178a34fdbc)
+Waitlist on Port Moody's site — Badminton for Children, Fri (https://cityofportmoody.perfectmind.com/Contacts/BookMe4LandingPages/CoursesLandingPage?widgetId=15f6af07-39c5-473e-b053-96653f77a406&courseId=ce3cfcad-1b7c-40f8-931f-9b178a34fdbc)
 Basketball and Games
 Ages 6 yrs–11 yrs · Moody Elementary School · Wed · Jan 13 – Mar 10, 2027 · 1 class
 Waitlist on Port Moody's site — Basketball and Games, Wed (https://cityofportmoody.perfectmind.com/Contacts/BookMe4LandingPages/CoursesLandingPage?widgetId=15f6af07-39c5-473e-b053-96653f77a406&courseId=4c09e428-75ef-4959-9363-c9142249db22)
@@ -79,9 +79,9 @@ Camps23 (https://vankidscalendar.ca/port-moody/camps)
 Dance13 (https://vankidscalendar.ca/port-moody/dance)
 Learning & STEM12 (https://vankidscalendar.ca/port-moody/learning-and-stem)
 Sports in other cities
-Vancouver302 (https://vankidscalendar.ca/vancouver/sports)
+Vancouver303 (https://vankidscalendar.ca/vancouver/sports)
 Township of Langley224 (https://vankidscalendar.ca/langley-township/sports)
-Richmond128 (https://vankidscalendar.ca/richmond/sports)
+Richmond129 (https://vankidscalendar.ca/richmond/sports)
 Coquitlam105 (https://vankidscalendar.ca/coquitlam/sports)
 Surrey94 (https://vankidscalendar.ca/surrey/sports)
 Burnaby91 (https://vankidscalendar.ca/burnaby/sports)
