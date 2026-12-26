@@ -1,0 +1,289 @@
+{
+  "sports": [
+    {
+      "id": "multiSport",
+      "name": "Multi-Sport for Little Kids",
+      "group": "starter",
+      "symbol": "figure.play",
+      "color": "teal",
+      "localized": {
+        "zh-Hans": {
+          "name": "综合运动启蒙"
+        },
+        "zh-Hant": {
+          "name": "綜合運動啟蒙"
+        }
+      }
+    },
+    {
+      "id": "soccer",
+      "name": "Soccer",
+      "group": "team",
+      "symbol": "soccerball",
+      "color": "green",
+      "localized": {
+        "zh-Hans": {
+          "name": "足球"
+        },
+        "zh-Hant": {
+          "name": "足球"
+        }
+      }
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "group": "team",
+      "symbol": "basketball.fill",
+      "color": "orange",
+      "localized": {
+        "zh-Hans": {
+          "name": "篮球"
+        },
+        "zh-Hant": {
+          "name": "籃球"
+        }
+      }
+    },
+    {
+      "id": "baseball",
+      "name": "Baseball",
+      "group": "team",
+      "symbol": "baseball.fill",
+      "color": "red",
+      "localized": {
+        "zh-Hans": {
+          "name": "棒球"
+        },
+        "zh-Hant": {
+          "name": "棒球"
+        }
+      }
+    },
+    {
+      "id": "volleyball",
+      "name": "Volleyball",
+      "group": "team",
+      "symbol": "volleyball.fill",
+      "color": "yellow",
+      "localized": {
+        "zh-Hans": {
+          "name": "排球"
+        },
+        "zh-Hant": {
+          "name": "排球"
+        }
+      }
+    },
+    {
+      "id": "lacrosse",
+      "name": "Lacrosse",
+      "group": "team",
+      "symbol": "figure.lacrosse",
+      "color": "indigo",
+      "localized": {
+        "zh-Hans": {
+          "name": "长曲棍球"
+        },
+        "zh-Hant": {
+          "name": "長曲棍球"
+        }
+      }
+    },
+    {
+      "id": "fieldHockey",
+      "name": "Field Hockey",
+      "group": "team",
+      "symbol": "figure.field.hockey",
+      "color": "mint",
+      "localized": {
+        "zh-Hans": {
+          "name": "草地曲棍球"
+        },
+        "zh-Hant": {
+          "name": "草地曲棍球"
+        }
+      }
+    },
+    {
+      "id": "hockey",
+      "name": "Hockey",
+      "group": "iceAndSnow",
+      "symbol": "figure.ice.hockey",
+      "color": "blue",
+      "localized": {
+        "zh-Hans": {
+          "name": "冰球"
+        },
+        "zh-Hant": {
+          "name": "冰球"
+        }
+      }
+    },
+    {
+      "id": "skating",
+      "name": "Skating",
+      "group": "iceAndSnow",
+      "symbol": "figure.ice.skating",
+      "color": "purple",
+      "localized": {
+        "zh-Hans": {
+          "name": "滑冰"
+        },
+        "zh-Hant": {
+          "name": "滑冰"
+        }
+      }
+    },
+    {
+      "id": "ringette",
+      "name": "Ringette",
+      "group": "iceAndSnow",
+      "symbol": "figure.ice.hockey",
+      "color": "pink",
+      "localized": {
+        "zh-Hans": {
+          "name": "Ringette"
+        },
+        "zh-Hant": {
+          "name": "Ringette"
+        }
+      }
+    },
+    {
+      "id": "skiing",
+      "name": "Skiing & Snowboarding",
+      "group": "iceAndSnow",
+      "symbol": "figure.skiing.downhill",
+      "color": "cyan",
+      "localized": {
+        "zh-Hans": {
+          "name": "滑雪和单板"
+        },
+        "zh-Hant": {
+          "name": "滑雪和單板"
+        }
+      }
+    },
+    {
+      "id": "badminton",
+      "name": "Badminton",
+      "group": "racket",
+      "symbol": "figure.badminton",
+      "color": "teal",
+      "localized": {
+        "zh-Hans": {
+          "name": "羽毛球"
+        },
+        "zh-Hant": {
+          "name": "羽毛球"
+        }
+      }
+    },
+    {
+      "id": "tennis",
+      "name": "Tennis",
+      "group": "racket",
+      "symbol": "tennisball.fill",
+      "color": "yellow",
+      "localized": {
+        "zh-Hans": {
+          "name": "网球"
+        },
+        "zh-Hant": {
+          "name": "網球"
+        }
+      }
+    },
+    {
+      "id": "tableTennis",
+      "name": "Table Tennis",
+      "group": "racket",
+      "symbol": "figure.table.tennis",
+      "color": "red",
+      "localized": {
+        "zh-Hans": {
+          "name": "乒乓球"
+        },
+        "zh-Hant": {
+          "name": "乒乓球"
+        }
+      }
+    },
+    {
+      "id": "swimming",
+      "name": "Swimming",
+      "group": "individual",
+      "symbol": "figure.pool.swim",
+      "color": "blue",
+      "localized": {
+        "zh-Hans": {
+          "name": "游泳"
+        },
+        "zh-Hant": {
+          "name": "游泳"
+        }
+      }
+    },
+    {
+      "id": "gymnastics",
+      "name": "Gymnastics",
+      "group": "individual",
+      "symbol": "figure.gymnastics",
+      "color": "pink",
+      "localized": {
+        "zh-Hans": {
+          "name": "体操"
+        },
+        "zh-Hant": {
+          "name": "體操"
+        }
+      }
+    },
+    {
+      "id": "martialArts",
+      "name": "Martial Arts",
+      "group": "individual",
+      "symbol": "figure.martial.arts",
+      "color": "brown",
+      "localized": {
+        "zh-Hans": {
+          "name": "武术"
+        },
+        "zh-Hant": {
+          "name": "武術"
+        }
+      }
+    },
+    {
+      "id": "climbing",
+      "name": "Climbing",
+      "group": "individual",
+      "symbol": "figure.climbing",
+      "color": "orange",
+      "localized": {
+        "zh-Hans": {
+          "name": "攀岩"
+        },
+        "zh-Hant": {
+          "name": "攀岩"
+        }
+      }
+    },
+    {
+      "id": "athletics",
+      "name": "Track & Field",
+      "group": "individual",
+      "symbol": "figure.run",
+      "color": "green",
+      "localized": {
+        "zh-Hans": {
+          "name": "田径"
+        },
+        "zh-Hant": {
+          "name": "田徑"
+        }
+      }
+    }
+  ]
+}

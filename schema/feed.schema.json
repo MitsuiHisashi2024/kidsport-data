@@ -54,6 +54,69 @@
         }
       }
     },
+    "sports": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "$ref": "#/$defs/shortText"
+          },
+          "group": {
+            "$ref": "#/$defs/id"
+          },
+          "symbol": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(\\.[a-z0-9]+)*$",
+            "maxLength": 60
+          },
+          "color": {
+            "enum": [
+              "green",
+              "orange",
+              "blue",
+              "purple",
+              "red",
+              "yellow",
+              "mint",
+              "indigo",
+              "teal",
+              "cyan",
+              "pink",
+              "brown"
+            ]
+          },
+          "localized": {
+            "type": "object",
+            "maxProperties": 5,
+            "propertyNames": {
+              "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+            },
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "$ref": "#/$defs/shortText"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "activities": {
       "type": "array",
       "items": {

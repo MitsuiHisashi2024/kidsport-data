@@ -11,9 +11,14 @@ import re
 import unicodedata
 from typing import Any, Iterator
 
+import json
+
+from .paths import SPORTS_FILE
 from .sources import Source
 
-SPORTS = {"soccer", "basketball", "hockey", "skating"}
+# Sports are data (data/sports.json), so adding one needs no code change here
+# and no app update: clients read the list from the feed.
+SPORTS = {s["id"] for s in json.loads(SPORTS_FILE.read_text("utf-8"))["sports"]}
 STATUSES = {"open", "upcoming", "waitlist", "full", "closed", "unknown"}
 LEVELS = {"beginner", "all", "competitive"}
 PROVIDER_TYPES = {"club", "cityRec", "other"}
@@ -72,7 +77,7 @@ def check_activity(record: dict, source: Source | None, city_ids: set[str], toda
 
     # Known vocabularies (clients tolerate unknown values; our data shouldn't have them).
     if record.get("sport") not in SPORTS:
-        err(f"sport '{record.get('sport')}' is not one of {sorted(SPORTS)}")
+        err(f"sport '{record.get('sport')}' is not in data/sports.json")
     if record.get("city") not in city_ids:
         err(f"city '{record.get('city')}' is not in data/cities.json")
     if "level" in record and record["level"] not in LEVELS:

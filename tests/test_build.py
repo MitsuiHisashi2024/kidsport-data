@@ -77,7 +77,7 @@ class RuleTests(unittest.TestCase):
         self.assertFalse(text_problems("U9 & U11 — Saturdays 10:00–11:00 (ages 4+)"))
 
     def test_unknown_vocabulary_and_city(self):
-        problems = self.problems(record(sport="swimming", city="surrey"))
+        problems = self.problems(record(sport="quidditch", city="surrey"))
         self.assertEqual(len(problems), 2)
 
     def test_implausible_ages_and_dates(self):
@@ -160,6 +160,34 @@ class FreshnessTests(unittest.TestCase):
                 (Path("d.json"), record(id="d", lastVerified="2026-12-01", schedule={"endDate": "2026-12-12"}))]
         warnings = freshness_warnings(recs, TODAY)
         self.assertEqual([w.split(":")[0] for w in warnings], ["b", "c", "d"])
+
+class SportListTests(unittest.TestCase):
+    def build(self, *sports):
+        recs = [(Path(f"a{i}.json"), record(id=f"a{i}", sport=s)) for i, s in enumerate(sports)]
+        return build_feed(TODAY, sources={"club": CLUB}, records=recs, now=1)[0]
+
+    def test_feed_lists_only_sports_with_programs_in_file_order(self):
+        feed = self.build("skating", "soccer", "soccer")
+        self.assertEqual([s["id"] for s in feed["sports"]], ["soccer", "skating"])
+
+    def test_sport_entries_carry_translated_names(self):
+        soccer = self.build("soccer")["sports"][0]
+        self.assertEqual(soccer["localized"]["zh-Hans"]["name"], "足球")
+        self.assertEqual(soccer["localized"]["zh-Hant"]["name"], "足球")
+
+    def test_unknown_sport_is_rejected(self):
+        problems = check_activity(record(sport="quidditch"), CLUB, {"coquitlam"}, TODAY)
+        self.assertTrue(any("sports.json" in p for p in problems))
+
+    def test_sports_file_is_complete(self):
+        sports = json.loads((Path(__file__).parent.parent / "data" / "sports.json").read_text("utf-8"))["sports"]
+        ids = [s["id"] for s in sports]
+        self.assertEqual(len(ids), len(set(ids)))
+        for sport in sports:
+            for key in ("group", "symbol", "color"):
+                self.assertIn(key, sport, sport["id"])
+            self.assertEqual(set(sport["localized"]), {"zh-Hans", "zh-Hant"}, sport["id"])
+
 
 class SigningTests(unittest.TestCase):
     def setUp(self):

@@ -25,7 +25,7 @@ from zoneinfo import ZoneInfo
 import jsonschema
 
 from . import rules, signing
-from .paths import ACTIVITIES_DIR, CITIES_FILE, DIST_DIR, META_FILE, SCHEMA
+from .paths import ACTIVITIES_DIR, CITIES_FILE, DIST_DIR, META_FILE, SCHEMA, SPORTS_FILE
 from .sources import Source, load_sources
 
 VANCOUVER = ZoneInfo("America/Vancouver")
@@ -80,6 +80,7 @@ def build_feed(today: dt.date, previous: dict | None = None, allow_drop: frozens
     sources = load_sources() if sources is None else sources
     records = load_records() if records is None else records
     cities = json.loads(CITIES_FILE.read_text("utf-8"))["cities"]
+    all_sports = json.loads(SPORTS_FILE.read_text("utf-8"))["sports"]
     meta = json.loads(META_FILE.read_text("utf-8"))
     city_ids = {c["id"] for c in cities}
 
@@ -108,6 +109,8 @@ def build_feed(today: dt.date, previous: dict | None = None, allow_drop: frozens
         "generatedOn": today.isoformat(),
         **{k: meta[k] for k in ("region", "disclaimer") if k in meta},
         "cities": cities,
+        # Only sports with programs, so apps never offer an empty choice.
+        "sports": [s for s in all_sports if any(a.get("sport") == s["id"] for a in activities)],
         "activities": sorted(activities, key=lambda a: a["id"]),
     }
     validator = jsonschema.Draft202012Validator(json.loads(SCHEMA.read_text("utf-8")))
