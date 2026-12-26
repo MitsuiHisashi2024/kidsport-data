@@ -122,6 +122,17 @@ class BuildTests(unittest.TestCase):
             build_feed(TODAY, sources={"club": CLUB}, records=[(Path("other.json"), record())], now=1)
 
 
+
+class FreshnessTests(unittest.TestCase):
+    def test_flags_stale_unverified_and_ended(self):
+        from kidsport.build import freshness_warnings
+        recs = [(Path("a.json"), record(id="a", lastVerified="2026-12-01")),
+                (Path("b.json"), record(id="b", lastVerified="2026-08-01")),
+                (Path("c.json"), record(id="c")),
+                (Path("d.json"), record(id="d", lastVerified="2026-12-01", schedule={"endDate": "2026-12-12"}))]
+        warnings = freshness_warnings(recs, TODAY)
+        self.assertEqual([w.split(":")[0] for w in warnings], ["b", "c", "d"])
+
 class SigningTests(unittest.TestCase):
     def setUp(self):
         self.key = Ed25519PrivateKey.generate()

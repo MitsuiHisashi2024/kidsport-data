@@ -32,6 +32,8 @@ VANCOUVER = ZoneInfo("America/Vancouver")
 # A source that loses more than this share of its programs in one build is held
 # back: that usually means a site redesign broke extraction, not real closures.
 MAX_DROP = 0.30
+# Records not re-checked for this long are flagged (not blocked) for review.
+STALE_DAYS = 90
 
 
 class BuildError(Exception):
@@ -54,6 +56,22 @@ def anomaly_problems(counts: Counter, previous: dict | None) -> list[str]:
             problems.append(f"{source_id}: programs dropped from {before} to {after} "
                             f"(>{int(MAX_DROP * 100)}%). Confirm with --allow-drop {source_id}")
     return problems
+
+
+def freshness_warnings(records: list[tuple[Path, dict]], today: dt.date) -> list[str]:
+    """Non-blocking reminders: data that is probably out of date."""
+    warnings = []
+    for _, record in records:
+        rid = record.get("id", "?")
+        verified = record.get("lastVerified")
+        if verified is None:
+            warnings.append(f"{rid}: never verified (no lastVerified)")
+        elif (today - dt.date.fromisoformat(verified)).days > STALE_DAYS:
+            warnings.append(f"{rid}: last verified {verified}, over {STALE_DAYS} days ago")
+        end = (record.get("schedule") or {}).get("endDate")
+        if end and dt.date.fromisoformat(end) < today:
+            warnings.append(f"{rid}: season ended {end} (apps hide it; update or remove the record)")
+    return warnings
 
 
 def build_feed(today: dt.date, previous: dict | None = None, allow_drop: frozenset[str] = frozenset(),
@@ -121,6 +139,9 @@ def main(argv: list[str] | None = None) -> int:
         for problem in exc.problems:
             print(f"  - {problem}", file=sys.stderr)
         return 1
+
+    for warning in freshness_warnings(load_records(), today):
+        print(f"  ⚠ {warning}")
 
     out = DIST_DIR / "v1"
     out.mkdir(parents=True, exist_ok=True)
