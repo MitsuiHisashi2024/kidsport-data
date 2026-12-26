@@ -331,10 +331,10 @@ def main(argv: list[str] | None = None) -> int:
     model = os.environ.get("KIDSPORT_EXTRACT_MODEL", DEFAULT_MODEL)
 
     results: list[SourceResult] = []
-    if changed_ids and not os.environ.get("ANTHROPIC_API_KEY"):
+    if not os.environ.get("ANTHROPIC_API_KEY"):
         # Monitor-only mode (no API key): list the changed pages for a person
         # to update by hand; the snapshot diff in the PR shows what changed.
-        model = "none (monitor only)"
+        model = "none (monitor only; registration status uses keyword rules)"
         manual_changed += [c for c in report["changed"] if c["mode"] == "auto"]
         changed_ids = []
     if changed_ids:

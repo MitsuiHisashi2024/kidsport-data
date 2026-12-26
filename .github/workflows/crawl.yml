@@ -39,6 +39,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           KIDSPORT_EXTRACT_MODEL: ${{ vars.KIDSPORT_EXTRACT_MODEL }}
         run: python -m kidsport.extract
+      - name: Update registration status (keyword rules, free)
+        if: steps.pending.outputs.open == '0'
+        env:
+          # Only whether AI extraction ran; the key itself stays out of this step.
+          KIDSPORT_AI_EXTRACTION: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+        run: python -m kidsport.status
       - name: Validate against the published feed
         if: steps.pending.outputs.open == '0'
         env:

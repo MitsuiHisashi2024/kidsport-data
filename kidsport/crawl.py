@@ -227,8 +227,22 @@ def crawl(sources: dict[str, Source], fetcher: Fetcher, today: dt.date) -> dict:
                 continue
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, "utf-8")
-            report["changed"].append({**entry, "new": previous is None})
+            report["changed"].append({**entry, "new": previous is None,
+                                      "added": added_lines(previous or "", text)})
     return report
+
+
+MAX_ADDED_LINES = 200
+
+
+def added_lines(previous: str, current: str) -> list[str]:
+    """Lines that are new on the page (for kidsport.status). Capped, since a
+    redesigned page would otherwise list everything."""
+    import difflib
+    diff = difflib.unified_diff(previous.splitlines(), current.splitlines(), lineterm="", n=0)
+    lines = [line[1:].strip()[:500] for line in diff
+             if line.startswith("+") and not line.startswith("+++") and line[1:].strip()]
+    return lines[:MAX_ADDED_LINES]
 
 
 def main(argv: list[str] | None = None) -> int:

@@ -1,8 +1,6 @@
 # Tri-City Thunder Minor Baseball
 id = "tc-thunder"
 name = "Tri-City Thunder Minor Baseball"
-mode = "manual"  # registration runs on TeamSnap (never crawled); club pages are monitored
+mode = "manual"  # page text is rendered by JavaScript; edited by hand
 linkDomains = ["tcthunder.ca"]
-pages = [
-  "https://www.tcthunder.ca/register"
-]
+pages = []
