@@ -1,0 +1,40 @@
+{
+  "_source": "tennis-for-life",
+  "id": "tennis-for-life-junior",
+  "name": "Junior Developmental Tennis",
+  "provider": { "name": "Tennis For Life", "type": "club", "website": "https://tennisforlife.ca/", "phone": "604-939-0028", "email": "letsplay@tennisforlife.ca" },
+  "sport": "tennis",
+  "city": "coquitlam",
+  "venue": { "name": "The Tennis Centre", "address": "1650 Foster Ave, Coquitlam" },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 17,
+    "note": "Levels by age and ball type (Tennis Canada). New players, except beginners, take a free assessment first."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027 (12 weeks, January to March)",
+    "note": "Terms run all year: fall, winter, spring and summer."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://tennisforlife.ca/junior-programs/",
+    "note": "Check the junior programs page for class times and fees."
+  },
+  "sourceURL": "https://tennisforlife.ca/junior-programs/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "按年龄和用球类型分级（Tennis Canada标准）。除初学者外，新学员需先参加免费评估。",
+      "schedule.season": "2027年冬季（1月至3月，共12周）",
+      "schedule.note": "全年开课：秋季、冬季、春季和夏季。",
+      "registration.note": "上课时间和费用请查看青少年课程页面。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "按年齡和用球類型分級（Tennis Canada標準）。除初學者外，新學員需先參加免費評估。",
+      "schedule.season": "2027年冬季（1月至3月，共12週）",
+      "schedule.note": "全年開課：秋季、冬季、春季和夏季。",
+      "registration.note": "上課時間和費用請查看青少年課程頁面。"
+    }
+  }
+}

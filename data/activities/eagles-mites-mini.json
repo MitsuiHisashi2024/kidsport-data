@@ -1,0 +1,52 @@
+{
+  "_source": "tc-eagles",
+  "id": "eagles-mites-mini",
+  "name": "Mites & Mini Field Hockey (U10)",
+  "provider": { "name": "Tri-City Eagles Field Hockey Club", "type": "club", "website": "https://tcfieldhockey.com/" },
+  "sport": "fieldHockey",
+  "city": "coquitlam",
+  "venue": { "name": "Cunnings Field (Town Centre Park)" },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 9,
+    "divisionDetails": [
+      { "name": "Mites (5-7)", "birthYears": [2019, 2020, 2021] },
+      { "name": "Mini (8-9)", "birthYears": [2017, 2018] }
+    ],
+    "note": "Boys and girls. Four-year-olds may join after talking with the club."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Spring 2027 (late March to end of June)",
+    "note": "One practice a week, Monday to Thursday 6-7 pm; games Saturday mornings."
+  },
+  "price": {
+    "amount": 155,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird $155 until February 15, then $205. Plus $38 Field Hockey BC fee; optional stick package $130."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://tcfieldhockey.com/mites-mini-program",
+    "note": "Final deadline March 31."
+  },
+  "sourceURL": "https://tcfieldhockey.com/mites-mini-program",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "男女均可。4岁孩子与俱乐部沟通后也可能参加。",
+      "schedule.season": "2027年春季（3月下旬至6月底）",
+      "schedule.note": "每周训练一次，周一至周四晚6–7点；周六上午比赛。",
+      "price.note": "2月15日前早鸟价$155，之后$205。另需Field Hockey BC会费$38；球棍套装$130（可选）。",
+      "registration.note": "最终截止日期为3月31日。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "男女均可。4歲孩子與俱樂部溝通後也可能參加。",
+      "schedule.season": "2027年春季（3月下旬至6月底）",
+      "schedule.note": "每週練習一次，週一至週四晚上6–7點；週六上午比賽。",
+      "price.note": "2月15日前早鳥價$155，之後$205。另需Field Hockey BC會費$38；球棍套裝$130（可選）。",
+      "registration.note": "最後截止日期為3月31日。"
+    }
+  }
+}

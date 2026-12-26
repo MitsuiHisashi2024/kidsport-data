@@ -1,0 +1,8 @@
+# Climb Base5
+id = "climb-base5"
+name = "Climb Base5"
+mode = "manual"
+linkDomains = ["climbbase5.com"]
+pages = [
+  "https://climbbase5.com/program/"
+]

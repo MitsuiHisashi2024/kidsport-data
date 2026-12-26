@@ -1,0 +1,8 @@
+# The Hive Climbing & Fitness
+id = "hive-climbing"
+name = "The Hive Climbing & Fitness"
+mode = "manual"
+linkDomains = ["hiveclimbing.com"]
+pages = [
+  "https://www.hiveclimbing.com/youth"
+]

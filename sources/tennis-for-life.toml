@@ -1,0 +1,8 @@
+# Tennis For Life
+id = "tennis-for-life"
+name = "Tennis For Life"
+mode = "manual"
+linkDomains = ["tennisforlife.ca"]
+pages = [
+  "https://tennisforlife.ca/junior-programs/"
+]

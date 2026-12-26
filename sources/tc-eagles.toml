@@ -1,0 +1,8 @@
+# Tri-City Eagles Field Hockey Club
+id = "tc-eagles"
+name = "Tri-City Eagles Field Hockey Club"
+mode = "manual"
+linkDomains = ["tcfieldhockey.com"]
+pages = [
+  "https://tcfieldhockey.com/junior-program/", "https://tcfieldhockey.com/mites-mini-program"
+]

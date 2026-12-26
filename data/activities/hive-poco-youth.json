@@ -1,0 +1,38 @@
+{
+  "_source": "hive-climbing",
+  "id": "hive-poco-youth",
+  "name": "Youth Bouldering Programs",
+  "provider": { "name": "The Hive Climbing & Fitness", "type": "club", "website": "https://www.hiveclimbing.com/", "phone": "604-461-0104", "email": "poco@hiveclimbing.com" },
+  "sport": "climbing",
+  "city": "portCoquitlam",
+  "venue": { "name": "The Hive Port Coquitlam", "address": "145-815 Village Dr, Port Coquitlam" },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 12,
+    "divisionDetails": [
+      { "name": "Minis (4-5)", "fee": 295 },
+      { "name": "Juniors (6-8)", "fee": 375 },
+      { "name": "Inters (9-12)", "fee": 400 }
+    ],
+    "note": "Recreational bouldering classes; competitive teams up to age 18. Family Intro to Bouldering on weekends."
+  },
+  "level": "beginner",
+  "price": { "amount": 295, "currency": "CAD", "unit": "session" },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.hiveclimbing.com/youth",
+    "note": "Check the youth page for current session dates and booking."
+  },
+  "sourceURL": "https://www.hiveclimbing.com/youth",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "休闲抱石课程；竞赛队可到18岁。周末有家庭抱石入门课。",
+      "registration.note": "当期上课日期和预约请查看青少年课程页面。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "休閒抱石課程；競賽隊可到18歲。週末有家庭抱石入門課。",
+      "registration.note": "當期上課日期和預約請查看青少年課程頁面。"
+    }
+  }
+}

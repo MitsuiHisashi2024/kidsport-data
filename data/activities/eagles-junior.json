@@ -1,0 +1,53 @@
+{
+  "_source": "tc-eagles",
+  "id": "eagles-junior",
+  "name": "Junior Field Hockey U11-U18",
+  "provider": { "name": "Tri-City Eagles Field Hockey Club", "type": "club", "website": "https://tcfieldhockey.com/" },
+  "sport": "fieldHockey",
+  "city": "coquitlam",
+  "venue": { "name": "Cunnings Field (Town Centre Park)" },
+  "eligibility": {
+    "minAge": 10,
+    "maxAge": 17,
+    "divisionDetails": [
+      { "name": "Girls U11-U12", "birthYears": [2015, 2016] },
+      { "name": "Girls U13-U18", "birthYears": [2009, 2010, 2011, 2012, 2013, 2014] },
+      { "name": "Boys U12-U14", "birthYears": [2013, 2014, 2015, 2016] }
+    ],
+    "note": "Girls 10-17 and boys 10-13. Teams are assigned in March."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "One practice a week, Monday to Thursday evening; games on Saturday or Sunday depending on age."
+  },
+  "price": {
+    "amount": 215,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird $215 until February 1, then $265. Plus Field Hockey BC fee ($38 U11-U12, $72 U13-U18)."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://tcfieldhockey.com/junior-program/",
+    "note": "Final deadline March 31."
+  },
+  "sourceURL": "https://tcfieldhockey.com/junior-program/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "女孩10–17岁，男孩10–13岁。3月分队。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "每周一个晚上训练（周一至周四）；按年龄在周六或周日比赛。",
+      "price.note": "2月1日前早鸟价$215，之后$265。另需Field Hockey BC会费（U11–U12 $38，U13–U18 $72）。",
+      "registration.note": "最终截止日期为3月31日。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "女孩10–17歲，男孩10–13歲。3月分隊。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "每週一個晚上練習（週一至週四）；按年齡在週六或週日比賽。",
+      "price.note": "2月1日前早鳥價$215，之後$265。另需Field Hockey BC會費（U11–U12 $38，U13–U18 $72）。",
+      "registration.note": "最後截止日期為3月31日。"
+    }
+  }
+}

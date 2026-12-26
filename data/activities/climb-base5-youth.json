@@ -1,0 +1,43 @@
+{
+  "_source": "climb-base5",
+  "id": "climb-base5-youth",
+  "name": "Youth Climbing Classes",
+  "provider": { "name": "Climb Base5", "type": "club", "website": "https://climbbase5.com/", "phone": "604-526-2402", "email": "registration.coquitlam@climbbase5.com" },
+  "sport": "climbing",
+  "city": "coquitlam",
+  "venue": { "name": "Climb Base5 Coquitlam", "address": "98 Brigantine Dr, Coquitlam" },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 16,
+    "divisionDetails": [
+      { "name": "Geckos (6-8)", "fee": 220 },
+      { "name": "Spiders (9-12, 10 weeks)", "fee": 460 },
+      { "name": "Climb Club (11-16)", "fee": 475 }
+    ],
+    "note": "No climbing experience needed. Squirrels (7-9) is for kids who have done Geckos twice."
+  },
+  "level": "beginner",
+  "schedule": { "season": "Winter 2027" },
+  "price": { "amount": 220, "currency": "CAD", "unit": "session", "note": "Prices plus tax." },
+  "registration": {
+    "status": "open",
+    "url": "https://climbbase5.com/program/",
+    "note": "Register online for each class; class days and times are shown when booking."
+  },
+  "sourceURL": "https://climbbase5.com/program/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "无需攀岩经验。Squirrels（7–9岁）适合上过两次Geckos的孩子。",
+      "schedule.season": "2027年冬季",
+      "price.note": "价格另加税。",
+      "registration.note": "每个课程在线单独报名；预约时会显示上课日期和时间。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "不需要攀石經驗。Squirrels（7–9歲）適合上過兩次Geckos的孩子。",
+      "schedule.season": "2027年冬季",
+      "price.note": "價格另加稅。",
+      "registration.note": "每個課程需在網上分別報名；預約時會顯示上課日期和時間。"
+    }
+  }
+}
