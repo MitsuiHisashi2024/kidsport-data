@@ -1,0 +1,57 @@
+{
+  "_source": "wuyi-taekwondo",
+  "id": "wuyi-kids-taekwondo",
+  "name": "Kids Taekwondo (Ages 4-13)",
+  "provider": {
+    "name": "Wu-Yi Taekwondo Academy",
+    "type": "club",
+    "website": "https://wuyi-taekwondo.com/",
+    "phone": "778-561-0618"
+  },
+  "sport": "martialArts",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Wu-Yi Taekwondo Coquitlam",
+    "address": "931 Brunette Ave B, Coquitlam"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 13,
+    "divisions": [
+      "Preschool (4-5)",
+      "Kids (6-9)",
+      "Pre-Teens (10-13)"
+    ],
+    "note": "Family classes for parents too."
+  },
+  "level": "beginner",
+  "schedule": {
+    "note": "Year-round. Open Tuesday to Friday 3:30-9:00 pm and Saturday 10-5; ask for your child's class times."
+  },
+  "price": {
+    "amount": 27,
+    "currency": "CAD",
+    "note": "$27 for a 2-week trial; free uniform when you enrol."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://wuyi-taekwondo.com/kids-martial-arts-coquitlam/",
+    "note": "Book a 2-week trial online or by phone."
+  },
+  "sourceURL": "https://wuyi-taekwondo.com/kids-martial-arts-coquitlam/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "也有家长可参加的亲子班。",
+      "schedule.note": "全年开课。周二至周五下午3:30–晚9:00、周六10:00–17:00营业；具体上课时间请咨询。",
+      "price.note": "两周体验课$27；正式报名送道服。",
+      "registration.note": "可在线或电话预约两周体验课。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "也有家長可參加的親子班。",
+      "schedule.note": "全年開課。週二至週五下午3:30–晚上9:00、週六10:00–17:00營業；確實上課時間請查詢。",
+      "price.note": "兩週體驗課$27；正式報名送道服。",
+      "registration.note": "可在網上或致電預約兩週體驗課。"
+    }
+  }
+}

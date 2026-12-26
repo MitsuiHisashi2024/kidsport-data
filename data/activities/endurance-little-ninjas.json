@@ -1,0 +1,49 @@
+{
+  "_source": "endurance-tkd",
+  "id": "endurance-little-ninjas",
+  "name": "Little Ninjas & Tigers Taekwondo",
+  "provider": { "name": "Endurance Taekwondo", "type": "club", "website": "https://www.endurancetaekwondo.com/", "phone": "604-936-9929" },
+  "sport": "martialArts",
+  "city": "portCoquitlam",
+  "venue": { "name": "Endurance Taekwondo Port Coquitlam", "address": "1175-955 Seaborne Ave, Port Coquitlam" },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 7,
+    "divisions": ["Little Ninjas (4-5)", "Tigers (5-7)"],
+    "note": "No sparring at these levels. Youth classes for ages 7-13 also available."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027 (from January 2)",
+    "sessions": [
+      { "weekday": "fri", "start": "16:00", "end": "16:40" },
+      { "weekday": "sat", "start": "09:45", "end": "10:25" },
+      { "weekday": "mon", "start": "16:00", "end": "16:45" },
+      { "weekday": "tue", "start": "16:00", "end": "16:45" },
+      { "weekday": "wed", "start": "16:00", "end": "16:45" },
+      { "weekday": "thu", "start": "16:00", "end": "16:45" }
+    ],
+    "note": "Little Ninjas: Friday and Saturday. Tigers: Monday to Thursday."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.endurancetaekwondo.com/port-coquitlam/",
+    "note": "First class is free (Saturday afternoons, ages 4-13)."
+  },
+  "sourceURL": "https://www.endurancetaekwondo.com/port-coquitlam/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "这两个级别不进行对练。另有7–13岁的少儿班。",
+      "schedule.season": "2027年冬季（1月2日起）",
+      "schedule.note": "Little Ninjas：周五和周六。Tigers：周一至周四。",
+      "registration.note": "首节课免费（周六下午，4–13岁）。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "這兩個級別不進行對練。另有7–13歲的少年班。",
+      "schedule.season": "2027年冬季（1月2日起）",
+      "schedule.note": "Little Ninjas：週五和週六。Tigers：週一至週四。",
+      "registration.note": "第一堂課免費（週六下午，4–13歲）。"
+    }
+  }
+}

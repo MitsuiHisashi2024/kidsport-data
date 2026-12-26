@@ -1,0 +1,35 @@
+{
+  "_source": "sportball-vancouver",
+  "id": "sportball-multisport",
+  "name": "Sportball Multi-Sport",
+  "provider": { "name": "Sportball Vancouver", "type": "club", "website": "https://sportball.com/location/sportball-vancouver/", "phone": "604-688-3157" },
+  "sport": "multiSport",
+  "city": "portMoody",
+  "eligibility": {
+    "minAge": 1,
+    "maxAge": 6,
+    "divisions": ["Parent & Child", "Ages 4-6", "Ages 5 and up"],
+    "note": "Kids try soccer, baseball, basketball, hockey, volleyball, golf, tennis and more. Classes also run in Port Coquitlam."
+  },
+  "level": "beginner",
+  "schedule": { "note": "Weekly classes in sessions of about 5-10 weeks; check the class finder for current times and venues." },
+  "registration": {
+    "status": "unknown",
+    "url": "https://sportball.com/location/sportball-vancouver/",
+    "note": "Free trial class available."
+  },
+  "sourceURL": "https://sportball.com/location/sportball-vancouver/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "孩子可以体验足球、棒球、篮球、冰球、排球、高尔夫、网球等多种运动。Port Coquitlam也有课程。",
+      "schedule.note": "每周一节，每期约5–10周；当期时间和地点请在课程查找页面查看。",
+      "registration.note": "可预约免费体验课。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "孩子可以體驗足球、棒球、籃球、冰球、排球、高爾夫球、網球等多種運動。Port Coquitlam也有課程。",
+      "schedule.note": "每週一堂，每期約5–10週；當期時間和地點請在課程搜尋頁面查看。",
+      "registration.note": "可預約免費體驗課。"
+    }
+  }
+}

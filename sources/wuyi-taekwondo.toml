@@ -1,0 +1,8 @@
+# Wu-Yi Taekwondo Academy
+id = "wuyi-taekwondo"
+name = "Wu-Yi Taekwondo Academy"
+mode = "manual"
+linkDomains = ["wuyi-taekwondo.com"]
+pages = [
+  "https://wuyi-taekwondo.com/kids-martial-arts-coquitlam/"
+]

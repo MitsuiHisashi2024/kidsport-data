@@ -1,0 +1,8 @@
+# Endurance Taekwondo
+id = "endurance-tkd"
+name = "Endurance Taekwondo"
+mode = "manual"
+linkDomains = ["endurancetaekwondo.com"]
+pages = [
+  "https://www.endurancetaekwondo.com/port-coquitlam/"
+]

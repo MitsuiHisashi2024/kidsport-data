@@ -1,0 +1,8 @@
+# Sportball Vancouver
+id = "sportball-vancouver"
+name = "Sportball Vancouver"
+mode = "manual"
+linkDomains = ["sportball.com"]
+pages = [
+  "https://sportball.com/location/sportball-vancouver/"
+]
