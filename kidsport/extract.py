@@ -307,7 +307,7 @@ def summary(report: dict, results: list[SourceResult], manual_changed: list[dict
             lines.append("- page changed, programs unchanged")
         lines.append("")
     if manual_changed:
-        lines += ["### Manual sources changed (edit data/activities by hand)"]
+        lines += ["### Pages changed that need a manual update (see the snapshots/ diff)"]
         lines += [f"- `{c['source']}`: {c['url']}" for c in manual_changed]
         lines.append("")
     if report.get("errors"):
@@ -331,6 +331,12 @@ def main(argv: list[str] | None = None) -> int:
     model = os.environ.get("KIDSPORT_EXTRACT_MODEL", DEFAULT_MODEL)
 
     results: list[SourceResult] = []
+    if changed_ids and not os.environ.get("ANTHROPIC_API_KEY"):
+        # Monitor-only mode (no API key): list the changed pages for a person
+        # to update by hand; the snapshot diff in the PR shows what changed.
+        model = "none (monitor only)"
+        manual_changed += [c for c in report["changed"] if c["mode"] == "auto"]
+        changed_ids = []
     if changed_ids:
         import anthropic  # only needed when there is work to do
         client = anthropic.Anthropic()

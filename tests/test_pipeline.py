@@ -233,5 +233,20 @@ class ExtractTests(unittest.TestCase):
         self.assertIn("`@everyone <img src=x> 'code' line`", text)
 
 
+
+class MonitorOnlyTests(unittest.TestCase):
+    def test_without_api_key_changed_pages_are_listed_for_manual_update(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cand = Path(tmp)
+            report = {"date": "2026-12-25", "errors": [], "unchanged": [],
+                      "changed": [{"source": "cmfsc", "mode": "auto", "url": "https://cmfsc.ca/registration"}]}
+            (cand / "changes.json").write_text(json.dumps(report))
+            with mock.patch.object(extract, "CANDIDATES_DIR", cand), mock.patch.dict("os.environ", {}, clear=True):
+                self.assertEqual(extract.main([]), 0)
+            text = (cand / "summary.md").read_text()
+            self.assertIn("monitor only", text)
+            self.assertIn("https://cmfsc.ca/registration", text)
+
+
 if __name__ == "__main__":
     unittest.main()
