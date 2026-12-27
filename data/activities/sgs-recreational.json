@@ -1,0 +1,44 @@
+{
+  "_source": "surrey-gym",
+  "id": "sgs-recreational",
+  "name": "Recreational Gymnastics - Preschool & School Age",
+  "provider": {
+    "name": "Surrey Gymnastic Society",
+    "type": "club",
+    "website": "https://www.surreygym.com/",
+    "phone": "604-594-1555",
+    "email": "rec@surreygym.com"
+  },
+  "sport": "gymnastics",
+  "city": "surrey",
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 17,
+    "note": "Preschool and school-age recreational classes, plus Xcel and drop-in."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-21"
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.surreygym.com/",
+    "note": "Register online, by phone, or at the office (weekdays 4-7pm)."
+  },
+  "sourceURL": "https://www.surreygym.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "学前和学龄康乐班，另有Xcel和自由参加课程。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "可网上、电话或到办公室报名（工作日16:00–19:00）。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "學前和學齡康樂班，另有Xcel和自由參加課程。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "可網上、電話或到辦公室報名（平日16:00–19:00）。"
+    }
+  }
+}

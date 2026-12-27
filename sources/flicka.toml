@@ -1,0 +1,6 @@
+# Flicka Gymnastics Club
+id = "flicka"
+name = "Flicka Gymnastics Club"
+mode = "manual"
+linkDomains = ["flickagymclub.com"]
+pages = ["https://www.flickagymclub.com/"]

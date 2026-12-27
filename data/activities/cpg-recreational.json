@@ -1,0 +1,56 @@
+{
+  "_source": "celestina-popa",
+  "id": "cpg-recreational",
+  "name": "Kindergym & Recreational Gymnastics",
+  "provider": {
+    "name": "Celestina Popa Gymnastics",
+    "type": "club",
+    "website": "https://celestinapopagymnastics.com/",
+    "phone": "604-459-4458"
+  },
+  "sport": "gymnastics",
+  "city": "mapleRidge",
+  "venue": {
+    "name": "Celestina Popa Gymnastics",
+    "address": "Unit A, 20120 115A Ave, Maple Ridge, BC"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 13,
+    "note": "Kindergym for preschoolers and recreational classes for school-age kids."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-13",
+    "note": "Weekly classes Monday to Thursday and Saturday; closed Family Day (February 15)."
+  },
+  "price": {
+    "currency": "CAD",
+    "note": "Plus the yearly Gymnastics BC membership (about $45) and club fee."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://celestinapopagymnastics.com/",
+    "note": "Winter registration is still open."
+  },
+  "sourceURL": "https://celestinapopagymnastics.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "学前Kindergym和学龄康乐班。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "每周一至周四及周六上课；家庭日（2月15日）休息。",
+      "price.note": "另付每年Gymnastics BC会员费（约$45）和俱乐部费用。",
+      "registration.note": "冬季课程仍在报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "學前Kindergym和學齡康樂班。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "每週一至週四及週六上課；家庭日（2月15日）休息。",
+      "price.note": "另付每年Gymnastics BC會員費（約$45）和球會費用。",
+      "registration.note": "冬季課程仍在報名。"
+    }
+  }
+}

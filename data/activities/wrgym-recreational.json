@@ -1,0 +1,49 @@
+{
+  "_source": "wrgym",
+  "id": "wrgym-recreational",
+  "name": "Gymnastics for All & Preschool Gym",
+  "provider": {
+    "name": "White Rock Gymnastics Athletics Society",
+    "type": "club",
+    "website": "https://www.whiterockgym.org/"
+  },
+  "sport": "gymnastics",
+  "city": "surrey",
+  "venue": {
+    "name": "WRGYM Ocean Side & Mountain View (South Surrey)"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 17,
+    "note": "Active Start, Gymnastics for All, preschool and adapted programs at two South Surrey gyms (Ocean Side and Mountain View)."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season",
+    "note": "Classes run continuously; join or drop any month with two weeks' notice."
+  },
+  "price": {
+    "currency": "CAD",
+    "note": "Yearly tuition split into monthly payments, plus a $55 yearly membership fee."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.whiterockgym.org/"
+  },
+  "sourceURL": "https://www.whiterockgym.org/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "Active Start、全民体操、学前和适应性课程，在南素里两个场馆（Ocean Side和Mountain View）上课。",
+      "schedule.season": "2026–27赛季",
+      "schedule.note": "课程全年连续进行；可随时加入，退课需提前两周通知。",
+      "price.note": "按年计算学费，分月付款；另付每年$55会员费。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "Active Start、全民體操、學前和適應性課程，在南素里兩個場館（Ocean Side和Mountain View）上課。",
+      "schedule.season": "2026–27球季",
+      "schedule.note": "課程全年連續進行；可隨時加入，退課需提前兩週通知。",
+      "price.note": "按年計算學費，分月付款；另付每年$55會員費。"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_source": "flicka",
+  "id": "flicka-recreational",
+  "name": "Recreational Gymnastics - Preschool & School Age",
+  "provider": {
+    "name": "Flicka Gymnastics Club",
+    "type": "club",
+    "website": "https://www.flickagymclub.com/",
+    "phone": "604-985-7918",
+    "email": "office@flickagymclub.com"
+  },
+  "sport": "gymnastics",
+  "city": "northVancouverCity",
+  "venue": {
+    "name": "Flicka Gymnastics",
+    "address": "240 E 23rd St, North Vancouver, BC"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 17,
+    "note": "Preschool, school-age and teen classes; autism-friendly class available."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027"
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.flickagymclub.com/",
+    "note": "Winter class registration is live."
+  },
+  "sourceURL": "https://www.flickagymclub.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "学前、学龄和青少年课程；另有自闭症友好班。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "冬季课程已开放报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "學前、學齡和青少年課程；另有自閉症友善班。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "冬季課程已開放報名。"
+    }
+  }
+}

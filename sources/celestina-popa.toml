@@ -1,0 +1,6 @@
+# Celestina Popa Gymnastics
+id = "celestina-popa"
+name = "Celestina Popa Gymnastics"
+mode = "manual"
+linkDomains = ["celestinapopagymnastics.com"]
+pages = ["https://celestinapopagymnastics.com/"]

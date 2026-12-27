@@ -1,0 +1,6 @@
+# White Rock Gymnastics Athletics Society
+id = "wrgym"
+name = "White Rock Gymnastics Athletics Society"
+mode = "manual"
+linkDomains = ["whiterockgym.org"]
+pages = ["https://www.whiterockgym.org/"]

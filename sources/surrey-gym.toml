@@ -1,0 +1,6 @@
+# Surrey Gymnastic Society
+id = "surrey-gym"
+name = "Surrey Gymnastic Society"
+mode = "manual"
+linkDomains = ["surreygym.com"]
+pages = ["https://www.surreygym.com/"]

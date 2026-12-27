@@ -1,0 +1,48 @@
+{
+  "_source": "rmsc",
+  "id": "rmsc-titans-swim-school",
+  "name": "Titans Swim School (Pre-Competitive)",
+  "provider": {
+    "name": "Ridge Meadows Swim Club (Titans)",
+    "type": "club",
+    "website": "https://www.rmsctitans.com/"
+  },
+  "sport": "swimming",
+  "city": "mapleRidge",
+  "venue": {
+    "name": "Maple Ridge Leisure Centre"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 11,
+    "note": "Pre-competitive. Ages 5-11 as of March 2, 2027. Placement after a free assessment."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-14",
+    "note": "10-week winter set."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.rmsctitans.com/pages/new-swimmer",
+    "note": "Book a free assessment at Maple Ridge Leisure Centre first."
+  },
+  "sourceURL": "https://www.rmsctitans.com/pages/new-swimmer",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "竞技前培训。以2027年3月2日计5–11岁。免费评估后分组。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季10周课程。",
+      "registration.note": "请先在Maple Ridge Leisure Centre预约免费评估。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "競技前培訓。以2027年3月2日計5–11歲。免費評估後分組。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季10週課程。",
+      "registration.note": "請先在Maple Ridge Leisure Centre預約免費評估。"
+    }
+  }
+}

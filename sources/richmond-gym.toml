@@ -1,0 +1,6 @@
+# Richmond Gymnastics Association
+id = "richmond-gym"
+name = "Richmond Gymnastics Association"
+mode = "manual"
+linkDomains = ["richmondgymnastics.com"]
+pages = ["https://www.richmondgymnastics.com/"]

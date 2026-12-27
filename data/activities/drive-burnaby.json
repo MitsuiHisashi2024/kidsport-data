@@ -1,0 +1,57 @@
+{
+  "_source": "drive-basketball",
+  "id": "drive-burnaby",
+  "name": "Training Academy & DBL League (Burnaby)",
+  "provider": {
+    "name": "DRIVE Basketball",
+    "type": "club",
+    "website": "https://drivebasketball.com/",
+    "phone": "604-670-4340"
+  },
+  "sport": "basketball",
+  "city": "burnaby",
+  "venue": {
+    "name": "Burnaby North & Burnaby Central Secondary"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 16,
+    "grades": "K to Grade 10",
+    "note": "Training Academy for K-8 (all levels); DBL league for Grades 2-10 with some experience."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-09",
+    "endDate": "2027-03-14",
+    "note": "1-3 sessions a week depending on program. Spring season April to June; spring registration opens mid-March."
+  },
+  "price": {
+    "amount": 255,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Training Academy from $255 a season plus tax; 15% off for a second or third child."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://drivebasketball.com/schedules/"
+  },
+  "sourceURL": "https://drivebasketball.com/schedules/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.grades": "幼儿园至10年级",
+      "eligibility.note": "Training Academy适合幼儿园至8年级（所有水平）；DBL联赛适合有一定基础的2–10年级学生。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "视项目每周1–3节。春季4月至6月；春季报名3月中开放。",
+      "price.note": "Training Academy每季$255起（另加税）；第二、三个孩子各减15%。"
+    },
+    "zh-Hant": {
+      "eligibility.grades": "幼稚園至10年級",
+      "eligibility.note": "Training Academy適合幼稚園至8年級（所有水平）；DBL聯賽適合有一定基礎的2–10年級學生。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "視項目每週1–3節。春季4月至6月；春季報名3月中開放。",
+      "price.note": "Training Academy每季$255起（另加稅）；第二、三個孩子各減15%。"
+    }
+  }
+}

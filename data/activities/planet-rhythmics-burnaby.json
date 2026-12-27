@@ -1,0 +1,55 @@
+{
+  "_source": "planet-rhythmics",
+  "id": "planet-rhythmics-burnaby",
+  "name": "Recreational Rhythmic Gymnastics",
+  "provider": {
+    "name": "Club Planet Rhythmics",
+    "type": "club",
+    "website": "https://planetvan.ca/"
+  },
+  "sport": "gymnastics",
+  "city": "burnaby",
+  "venue": {
+    "name": "Planet Studio Burnaby",
+    "address": "202a-3430 Brighton Ave, Burnaby, BC"
+  },
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 18,
+    "note": "Chiclets (3-4), iGym 1 (4-6), iGym 2 (6-7), Boys (5-8), Flexible Like Us (9-18)."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27 season",
+    "note": "One or two classes a week; book a free trial first. The Burnaby studio opens January 1; boys' class and 9-18 flexibility class are here."
+  },
+  "price": {
+    "amount": 115,
+    "currency": "CAD",
+    "unit": "month",
+    "note": "From $115 a month (one class a week); two classes a week from $155."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://planetvan.ca/",
+    "note": "Spots available in recreational classes."
+  },
+  "sourceURL": "https://planetvan.ca/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "Chiclets（3–4岁）、iGym 1（4–6岁）、iGym 2（6–7岁）、男孩班（5–8岁）、Flexible Like Us（9–18岁）。",
+      "schedule.season": "2026–27赛季",
+      "schedule.note": "每周一至两节；可先预约免费试课。本拿比场馆1月1日启用；男孩班和9–18岁柔韧班在此上课。",
+      "price.note": "每月$115起（每周一节）；每周两节$155起。",
+      "registration.note": "康乐班仍有名额。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "Chiclets（3–4歲）、iGym 1（4–6歲）、iGym 2（6–7歲）、男孩班（5–8歲）、Flexible Like Us（9–18歲）。",
+      "schedule.season": "2026–27球季",
+      "schedule.note": "每週一至兩節；可先預約免費試堂。本拿比場館1月1日啟用；男孩班和9–18歲柔韌班在此上課。",
+      "price.note": "每月$115起（每週一節）；每週兩節$155起。",
+      "registration.note": "康樂班仍有名額。"
+    }
+  }
+}

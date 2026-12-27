@@ -1,0 +1,6 @@
+# DRIVE Basketball
+id = "drive-basketball"
+name = "DRIVE Basketball"
+mode = "manual"
+linkDomains = ["drivebasketball.com"]
+pages = ["https://drivebasketball.com/schedules/"]

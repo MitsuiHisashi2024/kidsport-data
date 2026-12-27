@@ -1,0 +1,46 @@
+{
+  "_source": "lgf",
+  "id": "lgf-recreational",
+  "name": "Recreational Gymnastics - Active Start & School Age",
+  "provider": {
+    "name": "Langley Gymnastics Foundation",
+    "type": "club",
+    "website": "https://www.langleygymnastics.ca/",
+    "phone": "604-455-8845",
+    "email": "info@langleygymnastics.ca"
+  },
+  "sport": "gymnastics",
+  "city": "langleyTownship",
+  "venue": {
+    "name": "Langley Events Centre",
+    "address": "180-7888 200 St, Langley, BC"
+  },
+  "eligibility": {
+    "minAge": 1,
+    "maxAge": 15,
+    "note": "Active Start (0-4), School Age Co-ed (5-6), School Age Girls and Boys (6.5+); drop-in for ages 0-5."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27 season"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.langleygymnastics.ca/programs/",
+    "note": "Accepts KidSport, Jumpstart and other funding."
+  },
+  "sourceURL": "https://www.langleygymnastics.ca/programs/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "Active Start（0–4岁）、学龄混合班（5–6岁）、学龄女子和男子班（6.5岁以上）；0–5岁有自由参加时段。",
+      "schedule.season": "2026–27赛季",
+      "registration.note": "接受KidSport、Jumpstart等资助。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "Active Start（0–4歲）、學齡混合班（5–6歲）、學齡女子和男子班（6.5歲以上）；0–5歲有自由參加時段。",
+      "schedule.season": "2026–27球季",
+      "registration.note": "接受KidSport、Jumpstart等資助。"
+    }
+  }
+}

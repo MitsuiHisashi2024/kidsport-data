@@ -1,0 +1,6 @@
+# Olympians Swimming
+id = "olympians"
+name = "Olympians Swimming"
+mode = "manual"
+linkDomains = ["olympiansbc.com"]
+pages = ["https://www.olympiansbc.com/program-info/2026-27-new-swimmer-assessment"]

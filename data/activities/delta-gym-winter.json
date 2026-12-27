@@ -1,0 +1,45 @@
+{
+  "_source": "delta-gym",
+  "id": "delta-gym-winter",
+  "name": "Recreational Gymnastics (Winter Session)",
+  "provider": {
+    "name": "Delta Gymnastics",
+    "type": "club",
+    "website": "https://deltagymnastics.com/",
+    "phone": "604-943-0460",
+    "email": "registration@deltagymnastics.com"
+  },
+  "sport": "gymnastics",
+  "city": "delta",
+  "venue": {
+    "name": "Delta Gymnastics",
+    "address": "4680 Clarence Taylor Cres, Delta, BC"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 17,
+    "note": "Developmental (recreational) programs for preschool and school-age kids; camps and drop-in too."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-12"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://deltagymnastics.com/"
+  },
+  "sourceURL": "https://deltagymnastics.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "面向学前和学龄儿童的发展（康乐）课程；另有营地和自由参加时段。",
+      "schedule.season": "2027年冬季"
+    },
+    "zh-Hant": {
+      "eligibility.note": "面向學前和學齡兒童的發展（康樂）課程；另有營地和自由參加時段。",
+      "schedule.season": "2027年冬季"
+    }
+  }
+}

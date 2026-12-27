@@ -1,0 +1,6 @@
+# Langley Gymnastics Foundation
+id = "lgf"
+name = "Langley Gymnastics Foundation"
+mode = "manual"
+linkDomains = ["langleygymnastics.ca"]
+pages = ["https://www.langleygymnastics.ca/programs/"]

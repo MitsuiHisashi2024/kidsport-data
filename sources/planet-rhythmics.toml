@@ -1,0 +1,6 @@
+# Club Planet Rhythmics
+id = "planet-rhythmics"
+name = "Club Planet Rhythmics"
+mode = "manual"
+linkDomains = ["planetvan.ca"]
+pages = ["https://planetvan.ca/"]

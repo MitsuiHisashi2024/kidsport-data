@@ -1,0 +1,6 @@
+# Ridge Meadows Swim Club
+id = "rmsc"
+name = "Ridge Meadows Swim Club"
+mode = "manual"
+linkDomains = ["rmsctitans.com"]
+pages = ["https://www.rmsctitans.com/pages/new-swimmer"]

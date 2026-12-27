@@ -1,0 +1,6 @@
+# Delta Gymnastics
+id = "delta-gym"
+name = "Delta Gymnastics"
+mode = "manual"
+linkDomains = ["deltagymnastics.com"]
+pages = ["https://deltagymnastics.com/"]

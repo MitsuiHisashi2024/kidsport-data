@@ -1,0 +1,45 @@
+{
+  "_source": "richmond-gym",
+  "id": "rga-gymnastics-for-all",
+  "name": "Gymnastics for All (Recreational)",
+  "provider": {
+    "name": "Richmond Gymnastics Association",
+    "type": "club",
+    "website": "https://www.richmondgymnastics.com/",
+    "phone": "604-278-3614"
+  },
+  "sport": "gymnastics",
+  "city": "richmond",
+  "venue": {
+    "name": "Richmond Gymnastics",
+    "address": "140-7400 River Rd, Richmond, BC"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 17,
+    "note": "Recreational classes by age; competitive teams by invitation."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Spring 2027"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.richmondgymnastics.com/",
+    "note": "Spring 2027 session is listed for registration; check the schedule for open classes."
+  },
+  "sourceURL": "https://www.richmondgymnastics.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "按年龄分班的康乐课程；竞技队需受邀加入。",
+      "schedule.season": "2027年春季",
+      "registration.note": "2027年春季课程已列出可报名；请查看课表了解余位。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "按年齡分班的康樂課程；競技隊需受邀加入。",
+      "schedule.season": "2027年春季",
+      "registration.note": "2027年春季課程已列出可報名；請查看課表了解餘額。"
+    }
+  }
+}

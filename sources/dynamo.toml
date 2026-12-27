@@ -1,0 +1,6 @@
+# Dynamo Swim Club
+id = "dynamo"
+name = "Dynamo Swim Club"
+mode = "manual"
+linkDomains = ["dynamoswimclub.net"]
+pages = ["https://dynamoswimclub.net/"]
