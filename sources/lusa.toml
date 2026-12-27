@@ -1,0 +1,6 @@
+# Langley United Soccer Association
+id = "lusa"
+name = "Langley United Soccer Association"
+mode = "manual"
+linkDomains = ["lusa.ca"]
+pages = ["https://lusa.ca/pages/grassroots", "https://lusa.ca/pages/active-start-u4-u5"]

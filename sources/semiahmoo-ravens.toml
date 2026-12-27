@@ -1,0 +1,6 @@
+# Semiahmoo Minor Hockey (Ravens)
+id = "semiahmoo-ravens"
+name = "Semiahmoo Minor Hockey (Ravens)"
+mode = "manual"
+linkDomains = ["semiahmooravens.ca"]
+pages = ["https://semiahmooravens.ca/register-to-play/"]

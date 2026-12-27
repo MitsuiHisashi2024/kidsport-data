@@ -1,0 +1,87 @@
+{
+  "_source": "lusa",
+  "id": "lusa-grassroots-spring",
+  "name": "Grassroots Spring Soccer U6-U10",
+  "provider": {
+    "name": "Langley United Soccer Association",
+    "type": "club",
+    "website": "https://lusa.ca/",
+    "email": "info@lusa.ca"
+  },
+  "sport": "soccer",
+  "city": "langleyTownship",
+  "venue": {
+    "name": "Smith Athletic Park",
+    "address": "7540 208A St, Langley, BC"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 10,
+    "divisionDetails": [
+      {
+        "name": "U6",
+        "birthYears": [
+          2021
+        ],
+        "fee": 300
+      },
+      {
+        "name": "U7",
+        "birthYears": [
+          2020
+        ],
+        "fee": 300
+      },
+      {
+        "name": "U8",
+        "birthYears": [
+          2019
+        ],
+        "fee": 325
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2018
+        ],
+        "fee": 325
+      },
+      {
+        "name": "U10",
+        "birthYears": [
+          2017
+        ],
+        "fee": 325
+      }
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "April 10/11 to June 12/13, no games Victoria Day weekend. U6-U7: one practice and one in-house game a week. U8-U10: two practices and a weekend game."
+  },
+  "price": {
+    "amount": 300,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird until January 31 ($25 more in February, full price from March 1). Includes a $20 admin fee. Third child $50 off."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://lusa.ca/pages/grassroots"
+  },
+  "sourceURL": "https://lusa.ca/pages/grassroots",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "4月10/11日至6月12/13日，维多利亚日周末停赛。U6–U7：每周一次训练和一场内部比赛。U8–U10：每周两次训练和一场周末比赛。",
+      "price.note": "1月31日前早鸟价（2月贵$25，3月1日起原价）。含$20行政费。第三个孩子减$50。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "4月10/11日至6月12/13日，維多利亞日週末停賽。U6–U7：每週一次練習和一場內部比賽。U8–U10：每週兩次練習和一場週末比賽。",
+      "price.note": "1月31日前早鳥價（2月貴$25，3月1日起原價）。含$20行政費。第三個孩子減$50。"
+    }
+  }
+}

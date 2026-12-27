@@ -1,0 +1,49 @@
+{
+  "_source": "susc",
+  "id": "susc-spring-soccer",
+  "name": "Spring Soccer 2027",
+  "provider": {
+    "name": "Surrey United Soccer Club",
+    "type": "club",
+    "website": "https://www.surreyunitedsoccer.com/"
+  },
+  "sport": "soccer",
+  "city": "surrey",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 17,
+    "note": "U6-U7 play an in-house league (3v3 and 4v4, no goalkeeper); U8-U18 play in the Cascadia Spring League."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "April to June. At least one weekday practice plus a weekend game (girls usually Sunday, boys Saturday). Practice times come out mid to late March."
+  },
+  "price": {
+    "currency": "CAD",
+    "note": "Early bird price and payment plan until December 31, 2026; price goes up January 1. A late fee applies after March 1."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.surreyunitedsoccer.com/spring-soccer",
+    "note": "Registration closes March 1, 2027, or earlier if full."
+  },
+  "sourceURL": "https://www.surreyunitedsoccer.com/spring-soccer",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "U6–U7参加俱乐部内部联赛（3对3和4对4，无守门员）；U8–U18参加Cascadia春季联赛。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "4月至6月。每周至少一次工作日训练和一场周末比赛（女孩通常周日，男孩周六）。训练时间3月中下旬公布。",
+      "price.note": "2026年12月31日前享早鸟价和分期付款；1月1日起涨价。3月1日后报名需付迟交费。",
+      "registration.note": "2027年3月1日截止报名，满额提前截止。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "U6–U7參加球會內部聯賽（3對3和4對4，無守門員）；U8–U18參加Cascadia春季聯賽。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "4月至6月。每週至少一次平日練習和一場週末比賽（女孩通常週日，男孩週六）。練習時間3月中下旬公佈。",
+      "price.note": "2026年12月31日前享早鳥價和分期付款；1月1日起漲價。3月1日後報名需付遲交費。",
+      "registration.note": "2027年3月1日截止報名，滿額提前截止。"
+    }
+  }
+}

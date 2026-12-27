@@ -1,0 +1,6 @@
+# White Rock Recreation
+id = "whiterock-rec"
+name = "White Rock Recreation"
+mode = "manual"
+linkDomains = ["whiterockcity.ca"]
+pages = ["https://www.whiterockcity.ca/835/Ice-Arena"]

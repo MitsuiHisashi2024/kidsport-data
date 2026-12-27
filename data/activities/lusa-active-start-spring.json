@@ -1,0 +1,55 @@
+{
+  "_source": "lusa",
+  "id": "lusa-active-start-spring",
+  "name": "Active Start Soccer U3-U5",
+  "provider": {
+    "name": "Langley United Soccer Association",
+    "type": "club",
+    "website": "https://lusa.ca/",
+    "email": "info@lusa.ca"
+  },
+  "sport": "soccer",
+  "city": "langleyTownship",
+  "venue": {
+    "name": "Smith Athletic Park",
+    "address": "7540 208A St, Langley, BC"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 5,
+    "birthYears": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "Weekly session, April 11 to June 6 (no session Victoria Day weekend). Exact times are posted two weeks before the start."
+  },
+  "price": {
+    "amount": 145,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird until January 31; $170 in February, $185 from March 1. Includes a $20 admin fee."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://lusa.ca/pages/active-start-u4-u5"
+  },
+  "sourceURL": "https://lusa.ca/pages/active-start-u4-u5",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每周一节，4月11日至6月6日（维多利亚日周末停课）。具体时间开课前两周公布。",
+      "price.note": "1月31日前早鸟价；2月$170，3月1日起$185。含$20行政费。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每週一節，4月11日至6月6日（維多利亞日週末停課）。具體時間開課前兩週公佈。",
+      "price.note": "1月31日前早鳥價；2月$170，3月1日起$185。含$20行政費。"
+    }
+  }
+}

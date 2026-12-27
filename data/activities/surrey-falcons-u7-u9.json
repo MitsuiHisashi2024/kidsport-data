@@ -1,0 +1,66 @@
+{
+  "_source": "surrey-falcons",
+  "id": "surrey-falcons-u7-u9",
+  "name": "Girls Hockey U7 & U9",
+  "provider": {
+    "name": "Surrey Female Hockey Association (Falcons)",
+    "type": "club",
+    "website": "https://www.surreyfalcons.ca/"
+  },
+  "sport": "hockey",
+  "city": "surrey",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 9,
+    "divisionDetails": [
+      {
+        "name": "U7",
+        "birthYears": [
+          2020,
+          2021
+        ],
+        "fee": 500
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2018,
+          2019
+        ],
+        "fee": 700
+      }
+    ],
+    "note": "Girls only."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season"
+  },
+  "price": {
+    "amount": 500,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Team fees are extra. The club also runs free Come Try Hockey events."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.surreyfalcons.ca/registration-2026/",
+    "note": "Next season's registration opens in June."
+  },
+  "sourceURL": "https://www.surreyfalcons.ca/fees-2026/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "仅限女孩。",
+      "schedule.season": "2026–27赛季",
+      "price.note": "球队费用另计。俱乐部也举办免费的冰球体验活动。",
+      "registration.note": "下赛季于6月开放报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "只限女孩。",
+      "schedule.season": "2026–27球季",
+      "price.note": "球隊費用另計。球會也舉辦免費的冰球體驗活動。",
+      "registration.note": "下球季於6月開放報名。"
+    }
+  }
+}

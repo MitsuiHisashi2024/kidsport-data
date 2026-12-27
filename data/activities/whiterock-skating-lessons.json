@@ -1,0 +1,44 @@
+{
+  "_source": "whiterock-rec",
+  "id": "whiterock-skating-lessons",
+  "name": "Skating Lessons - Preschool & School Age",
+  "provider": {
+    "name": "White Rock Recreation",
+    "type": "cityRec",
+    "website": "https://www.whiterockcity.ca/835/Ice-Arena",
+    "phone": "604-541-2199"
+  },
+  "sport": "skating",
+  "city": "whiteRock",
+  "venue": {
+    "name": "Centennial Arena"
+  },
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 17,
+    "note": "12 colour levels: 5 preschool, 6 school age; teens 13+ can join any level."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "October to March"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.whiterockcity.ca/770/Program-Registration---WhiteRockREG",
+    "note": "CSA-approved helmet required; skate and helmet rental included. Call to check the right level."
+  },
+  "sourceURL": "https://www.whiterockcity.ca/835/Ice-Arena",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "共12个颜色级别：学前5级、学龄6级；13岁以上青少年可加入任何级别。",
+      "schedule.season": "10月至3月",
+      "registration.note": "须戴CSA认证头盔；含冰鞋和头盔租借。可致电确认适合的级别。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "共12個顏色級別：學前5級、學齡6級；13歲以上青少年可加入任何級別。",
+      "schedule.season": "10月至3月",
+      "registration.note": "須戴CSA認證頭盔；含冰鞋和頭盔借用。可致電確認適合的級別。"
+    }
+  }
+}

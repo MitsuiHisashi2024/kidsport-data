@@ -1,0 +1,6 @@
+# Surrey Female Hockey Association
+id = "surrey-falcons"
+name = "Surrey Female Hockey Association"
+mode = "manual"
+linkDomains = ["surreyfalcons.ca"]
+pages = ["https://www.surreyfalcons.ca/fees-2026/"]

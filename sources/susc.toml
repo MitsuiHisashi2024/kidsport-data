@@ -1,0 +1,6 @@
+# Surrey United Soccer Club
+id = "susc"
+name = "Surrey United Soccer Club"
+mode = "manual"
+linkDomains = ["surreyunitedsoccer.com"]
+pages = ["https://www.surreyunitedsoccer.com/spring-soccer"]

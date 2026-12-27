@@ -1,0 +1,70 @@
+{
+  "_source": "semiahmoo-ravens",
+  "id": "semiahmoo-ravens-u7-u9",
+  "name": "U7 & U9 Hockey",
+  "provider": {
+    "name": "Semiahmoo Minor Hockey (Ravens)",
+    "type": "club",
+    "website": "https://semiahmooravens.ca/",
+    "email": "info@semiahmooravens.ca"
+  },
+  "sport": "hockey",
+  "city": "surrey",
+  "venue": {
+    "name": "South Surrey Arena"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 9,
+    "divisionDetails": [
+      {
+        "name": "U7",
+        "birthYears": [
+          2020,
+          2021
+        ],
+        "fee": 910
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2018,
+          2019
+        ],
+        "fee": 1130
+      }
+    ],
+    "note": "Serves South Surrey and White Rock."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season"
+  },
+  "price": {
+    "amount": 910,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Association fee only; team fees are extra."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://semiahmooravens.ca/register-to-play/",
+    "note": "New players register by email from May 15 until divisions fill. Ask the office about spaces this season."
+  },
+  "sourceURL": "https://semiahmooravens.ca/register-to-play/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "服务南素里和白石。",
+      "schedule.season": "2026–27赛季",
+      "price.note": "仅含协会费用；球队费用另计。",
+      "registration.note": "新球员从5月15日起通过电邮报名，额满即止。本赛季余位请向办公室咨询。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "服務南素里和白石。",
+      "schedule.season": "2026–27球季",
+      "price.note": "僅含協會費用；球隊費用另計。",
+      "registration.note": "新球員從5月15日起透過電郵報名，額滿即止。本球季餘額請向辦公室查詢。"
+    }
+  }
+}
