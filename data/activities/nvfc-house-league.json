@@ -1,0 +1,104 @@
+{
+  "_source": "nvfc",
+  "id": "nvfc-house-league",
+  "name": "House League Soccer (U5-U18)",
+  "provider": {
+    "name": "North Vancouver FC",
+    "type": "club",
+    "website": "https://nvfc.ca/"
+  },
+  "sport": "soccer",
+  "city": "northVancouverDistrict",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 17,
+    "divisionDetails": [
+      {
+        "name": "U5 KickStart",
+        "birthYears": [
+          2022,
+          2023
+        ],
+        "fee": 300
+      },
+      {
+        "name": "U6-U7 First Kix",
+        "birthYears": [
+          2020,
+          2021
+        ],
+        "fee": 300
+      },
+      {
+        "name": "U8",
+        "birthYears": [
+          2019
+        ],
+        "fee": 300
+      },
+      {
+        "name": "U9-U10",
+        "birthYears": [
+          2017,
+          2018
+        ],
+        "fee": 300
+      },
+      {
+        "name": "U11-U12",
+        "birthYears": [
+          2015,
+          2016
+        ],
+        "fee": 300
+      },
+      {
+        "name": "U13-U18",
+        "birthYears": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "fee": 300
+      }
+    ],
+    "note": "Serves the City and District of North Vancouver."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 (September to February/March)",
+    "note": "Games at North Vancouver fields such as Kirkstone, William Griffin, Brooksbank and Sutherland."
+  },
+  "price": {
+    "amount": 300,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird $285 until April 15."
+  },
+  "registration": {
+    "status": "full",
+    "url": "https://nvfc.ca/registration/",
+    "note": "All 2026-27 house teams and wait lists are full. 2027-28 registration opens in March 2027."
+  },
+  "sourceURL": "https://nvfc.ca/registration/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "服务North Vancouver市和区。",
+      "schedule.season": "2026–27（9月至2月/3月）",
+      "schedule.note": "比赛在Kirkstone、William Griffin、Brooksbank、Sutherland等North Vancouver球场。",
+      "price.note": "4月15日前早鸟价$285。",
+      "registration.note": "2026–27所有康乐队和候补名单均已满。2027–28赛季2027年3月开放报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "服務North Vancouver市和區。",
+      "schedule.season": "2026–27（9月至2月/3月）",
+      "schedule.note": "比賽在Kirkstone、William Griffin、Brooksbank、Sutherland等North Vancouver球場。",
+      "price.note": "4月15日前早鳥價$285。",
+      "registration.note": "2026–27所有康樂隊和候補名單均已滿。2027–28賽季2027年3月開放報名。"
+    }
+  }
+}

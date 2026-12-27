@@ -1,0 +1,6 @@
+# North Vancouver FC
+id = "nvfc"
+name = "North Vancouver FC"
+mode = "manual"
+linkDomains = ["nvfc.ca"]
+pages = ["https://nvfc.ca/registration/"]

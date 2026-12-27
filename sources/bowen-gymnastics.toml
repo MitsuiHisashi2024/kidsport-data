@@ -1,0 +1,6 @@
+# Bowen Island Gymnastics Club
+id = "bowen-gymnastics"
+name = "Bowen Island Gymnastics Club"
+mode = "manual"
+linkDomains = ["bowengymnastics.com"]
+pages = ["https://bowengymnastics.com/product-category/programs/"]

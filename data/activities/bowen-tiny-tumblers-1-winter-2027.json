@@ -1,0 +1,57 @@
+{
+  "_source": "bowen-gymnastics",
+  "id": "bowen-tiny-tumblers-1-winter-2027",
+  "name": "Tiny Tumblers 1",
+  "provider": {
+    "name": "Bowen Island Gymnastics Club",
+    "type": "club",
+    "website": "https://bowengymnastics.com/"
+  },
+  "sport": "gymnastics",
+  "city": "bowenIsland",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 5,
+    "note": "Ages 3.5 to 5. Kids take part on their own (not a parent-participation class)."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-09",
+    "endDate": "2027-03-06",
+    "sessions": [
+      {
+        "weekday": "sat",
+        "start": "10:15",
+        "end": "11:00"
+      }
+    ],
+    "note": "8 weeks."
+  },
+  "price": {
+    "amount": 135,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Plus the $100 annual recreational membership (Sept 2026 to Aug 2027), paid at registration."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://bowengymnastics.com/product/tiny-tumblers-1-winter-2027/"
+  },
+  "sourceURL": "https://bowengymnastics.com/product/tiny-tumblers-1-winter-2027/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "3岁半至5岁。孩子独立上课，家长不陪同。",
+      "schedule.season": "2027冬季",
+      "schedule.note": "共8周。",
+      "price.note": "另需在报名时缴纳$100年度康乐会员费（2026年9月至2027年8月）。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "3歲半至5歲。孩子獨立上課，家長不陪同。",
+      "schedule.season": "2027冬季",
+      "schedule.note": "共8週。",
+      "price.note": "另需在報名時繳納$100年度康樂會員費（2026年9月至2027年8月）。"
+    }
+  }
+}
