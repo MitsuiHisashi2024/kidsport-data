@@ -1,0 +1,6 @@
+# North Shore Basketball Academy
+id = "nsba"
+name = "North Shore Basketball Academy"
+mode = "manual"
+linkDomains = ["northshorebasketballacademy.com"]
+pages = ["https://www.northshorebasketballacademy.com/development"]

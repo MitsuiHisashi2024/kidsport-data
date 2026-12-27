@@ -1,0 +1,6 @@
+# North Vancouver Recreation & Culture
+id = "nvrc"
+name = "North Vancouver Recreation & Culture"
+mode = "manual"
+linkDomains = ["nvrc.ca"]
+pages = ["https://www.nvrc.ca/programs-memberships/find-program/skate-1-6-12yrs-3"]

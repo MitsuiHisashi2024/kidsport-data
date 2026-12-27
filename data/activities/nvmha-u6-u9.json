@@ -1,0 +1,54 @@
+{
+  "_source": "nvmha",
+  "id": "nvmha-u6-u9",
+  "name": "U6 Mini-Storm, U7 & U9 Hockey",
+  "provider": {
+    "name": "North Vancouver Minor Hockey Association",
+    "type": "club",
+    "website": "https://nvmha.com/"
+  },
+  "sport": "hockey",
+  "city": "northVancouverCity",
+  "venue": {
+    "name": "Harry Jerome, Ice Sports North Shore & Karen Magnussen arenas"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 9,
+    "note": "U6 Mini-Storm is the starter division; U7 and U9 follow Hockey Canada age groups."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season",
+    "note": "Usually two ice sessions a week: one weekday practice and one weekend game. Ice times are set when players are placed on teams."
+  },
+  "price": {
+    "amount": 685,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "U6 Mini-Storm $685; U7 and U9 $915. $50 less if paid before June 15, $50 more after August 1. Team costs extra."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://nvmha.com/registration/new-player-registration/",
+    "note": "U6 Mini-Storm added a session and still has spaces. Ask the association about U7 and U9."
+  },
+  "sourceURL": "https://nvmha.com/registration/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "U6 Mini-Storm是入门组别；U7和U9按加拿大冰球协会年龄分组。",
+      "schedule.season": "2026–27赛季",
+      "schedule.note": "通常每周两次冰上活动：一次工作日训练和一次周末比赛。分队后确定冰时。",
+      "price.note": "U6 Mini-Storm $685；U7和U9 $915。6月15日前付款便宜$50，8月1日后贵$50。球队费用另计。",
+      "registration.note": "U6 Mini-Storm已加开一个时段，仍有空位。U7和U9请向协会咨询。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "U6 Mini-Storm是入門組別；U7和U9按加拿大冰球協會年齡分組。",
+      "schedule.season": "2026–27球季",
+      "schedule.note": "通常每週兩次冰上活動：一次平日練習和一次週末比賽。分隊後確定冰時。",
+      "price.note": "U6 Mini-Storm $685；U7和U9 $915。6月15日前付款便宜$50，8月1日後貴$50。球隊費用另計。",
+      "registration.note": "U6 Mini-Storm已加開一個時段，仍有空位。U7和U9請向協會查詢。"
+    }
+  }
+}

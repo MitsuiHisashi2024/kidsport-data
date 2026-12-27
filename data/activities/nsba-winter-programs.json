@@ -1,0 +1,48 @@
+{
+  "_source": "nsba",
+  "id": "nsba-winter-programs",
+  "name": "Youth Basketball Programs",
+  "provider": {
+    "name": "North Shore Basketball Academy",
+    "type": "club",
+    "website": "https://www.northshorebasketballacademy.com/",
+    "phone": "778-322-3529",
+    "email": "info@northshorebasketballacademy.com"
+  },
+  "sport": "basketball",
+  "city": "northVancouverDistrict",
+  "venue": {
+    "name": "North Vancouver schools (Highlands, Cleveland, Holy Trinity, St Pius and more)"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 16,
+    "grades": "Pre-K to Grade 10",
+    "note": "PlayBright Academy Pre-K-Gr 1, Jr. Ballers K-3, Girls Development Gr 4-7, Lions League Gr 4-10. No tryouts."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027"
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.northshorebasketballacademy.com/development",
+    "note": "Programs fill up; no refunds once a program starts."
+  },
+  "sourceURL": "https://www.northshorebasketballacademy.com/development",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.grades": "学前班至10年级",
+      "eligibility.note": "PlayBright Academy学前班–1年级，Jr. Ballers幼儿园–3年级，女生发展班4–7年级，Lions League 4–10年级。无需选拔。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "名额容易满；课程开始后不退款。"
+    },
+    "zh-Hant": {
+      "eligibility.grades": "學前班至10年級",
+      "eligibility.note": "PlayBright Academy學前班–1年級，Jr. Ballers幼稚園–3年級，女生發展班4–7年級，Lions League 4–10年級。無需選拔。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "名額容易滿；課程開始後不退款。"
+    }
+  }
+}

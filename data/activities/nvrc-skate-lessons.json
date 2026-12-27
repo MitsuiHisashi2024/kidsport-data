@@ -1,0 +1,53 @@
+{
+  "_source": "nvrc",
+  "id": "nvrc-skate-lessons",
+  "name": "Skate Lessons (3-6 & 6-12 yrs)",
+  "provider": {
+    "name": "North Vancouver Recreation & Culture",
+    "type": "cityRec",
+    "website": "https://www.nvrc.ca/"
+  },
+  "sport": "skating",
+  "city": "northVancouverDistrict",
+  "venue": {
+    "name": "Karen Magnussen Rec Centre & Canlan Sports"
+  },
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 12,
+    "note": "Numbered Skate levels in two streams: ages 3-6 and 6-12. Register in the right level; free assessments at public skates."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "note": "Winter sets run about 8 weeks (e.g. Sundays January 17 to March 7)."
+  },
+  "price": {
+    "amount": 61,
+    "currency": "CAD",
+    "note": "About $61-$130 per 8-week set, depending on level and rink."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.nvrc.ca/programs-memberships/find-program",
+    "note": "Helmets required (free helmet rental at Karen Magnussen); skate rental extra."
+  },
+  "sourceURL": "https://www.nvrc.ca/programs-memberships/find-program/skate-1-6-12yrs-3",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "按数字级别分两个年龄组：3–6岁和6–12岁。请报对级别；公众滑冰时段可免费评估。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季每期约8周（例如1月17日至3月7日的每个周日）。",
+      "price.note": "每期8周约$61–$130，视级别和冰场而定。",
+      "registration.note": "须戴头盔（Karen Magnussen免费租借头盔）；冰鞋租借另付。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "按數字級別分兩個年齡組：3–6歲和6–12歲。請報對級別；公眾滑冰時段可免費評估。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季每期約8週（例如1月17日至3月7日的每個週日）。",
+      "price.note": "每期8週約$61–$130，視級別和冰場而定。",
+      "registration.note": "須戴頭盔（Karen Magnussen免費借用頭盔）；冰鞋租借另付。"
+    }
+  }
+}

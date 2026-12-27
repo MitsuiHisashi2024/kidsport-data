@@ -1,0 +1,6 @@
+# West Vancouver FC
+id = "wvfc"
+name = "West Vancouver FC"
+mode = "manual"
+linkDomains = ["westvanfc.com"]
+pages = ["https://www.westvanfc.com/camps"]

@@ -1,0 +1,6 @@
+# North Vancouver Minor Hockey Association
+id = "nvmha"
+name = "North Vancouver Minor Hockey Association"
+mode = "manual"
+linkDomains = ["nvmha.com"]
+pages = ["https://nvmha.com/registration/"]

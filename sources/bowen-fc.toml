@@ -1,0 +1,6 @@
+# Bowen Island Football Club
+id = "bowen-fc"
+name = "Bowen Island Football Club"
+mode = "manual"
+linkDomains = ["bowenfc.com"]
+pages = ["https://www.bowenfc.com/youth"]

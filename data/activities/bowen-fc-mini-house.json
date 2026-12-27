@@ -1,0 +1,43 @@
+{
+  "_source": "bowen-fc",
+  "id": "bowen-fc-mini-house",
+  "name": "Mini House Soccer U5-U8",
+  "provider": {
+    "name": "Bowen Island Football Club",
+    "type": "club",
+    "website": "https://www.bowenfc.com/"
+  },
+  "sport": "soccer",
+  "city": "bowenIsland",
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 8,
+    "note": "U5-U8. Youth league teams for U8-U13 play on and off island ($330 a season)."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "8-week program in spring and fall; Saturday sessions plus a weekday practice for older groups."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.bowenfc.com/registration",
+    "note": "Spring dates and fees not posted yet."
+  },
+  "sourceURL": "https://www.bowenfc.com/youth",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "U5–U8。U8–U13青少年联赛队伍在岛内外比赛（每季$330）。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "春季和秋季各8周；周六上课，较大组别另有一次工作日训练。",
+      "registration.note": "春季日期和费用尚未公布。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "U5–U8。U8–U13青少年聯賽隊伍在島內外比賽（每季$330）。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "春季和秋季各8週；週六上課，較大組別另有一次平日練習。",
+      "registration.note": "春季日期和費用尚未公佈。"
+    }
+  }
+}

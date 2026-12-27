@@ -1,0 +1,72 @@
+{
+  "_source": "wvfc",
+  "id": "wvfc-spring-break-camp",
+  "name": "Spring Break Soccer Camp",
+  "format": "camp",
+  "provider": {
+    "name": "West Vancouver FC",
+    "type": "club",
+    "website": "https://www.westvanfc.com/"
+  },
+  "sport": "soccer",
+  "city": "westVancouver",
+  "venue": {
+    "name": "Ambleside Park, D turf"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 14,
+    "note": "Half-day mornings for U5-U12 (9am-noon); full day 9am-3pm for U7-U12; afternoon camp 1-3pm for U12-U14."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "price": {
+    "amount": 180,
+    "currency": "CAD",
+    "unit": "week",
+    "note": "Morning camp $225 (5 days) / $180 (4 days); full day $400 / $320; U12-U14 afternoons $150 / $120. Single days can be bought too."
+  },
+  "camp": {
+    "dayLength": "mixed",
+    "dailyStart": "09:00",
+    "dailyEnd": "15:00",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "upcoming",
+        "price": 225
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "upcoming",
+        "price": 180
+      }
+    ]
+  },
+  "registration": {
+    "status": "upcoming",
+    "opensOn": "2027-01-01",
+    "url": "https://www.westvanfc.com/camps",
+    "note": "No camp on Good Friday. A goalkeeping camp for U10-U16 runs March 22-25."
+  },
+  "sourceURL": "https://www.westvanfc.com/camps",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "U5–U12上午半天营（9:00–12:00）；U7–U12全天营9:00–15:00；U12–U14下午营13:00–15:00。",
+      "schedule.season": "2027年春假",
+      "price.note": "上午营$225（5天）/ $180（4天）；全天营$400 / $320；U12–U14下午营$150 / $120。也可按天报名。",
+      "registration.note": "耶稣受难日不开营。3月22–25日另有U10–U16守门员营。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "U5–U12上午半天營（9:00–12:00）；U7–U12全天營9:00–15:00；U12–U14下午營13:00–15:00。",
+      "schedule.season": "2027年春假",
+      "price.note": "上午營$225（5天）/ $180（4天）；全天營$400 / $320；U12–U14下午營$150 / $120。也可按天報名。",
+      "registration.note": "耶穌受難日不開營。3月22–25日另有U10–U16守門員營。"
+    }
+  }
+}
