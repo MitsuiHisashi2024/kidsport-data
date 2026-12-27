@@ -1,5 +1,5 @@
 {
-  "_note": "School holidays used to suggest camp weeks. Check each district's approved calendar every spring.",
+  "_note": "School holidays used to suggest camp weeks. Summer end dates are Labour Day (schools reopen after it). Check each district's approved calendar every spring.",
   "districts": [
     {
       "id": "sd43",
@@ -14,6 +14,176 @@
         {
           "kind": "summer",
           "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd39",
+      "name": "SD39 Vancouver",
+      "source": "https://media.vsb.bc.ca/media/Default/medialib/compact-vsb-calendar-2026-2027-final.20df0087560.pdf",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd41",
+      "name": "SD41 Burnaby",
+      "source": "https://burnabyschools.ca/wp-content/uploads/2026/04/School-Calendar-26-27-to-28-29-1.pdf",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd40",
+      "name": "SD40 New Westminster",
+      "source": "https://newwestschools.ca/about-new-west-schools/district-calendar/",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-12",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd44",
+      "name": "SD44 North Vancouver",
+      "source": "https://www.sd44.ca/district/calendar/",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd45",
+      "name": "SD45 West Vancouver",
+      "source": "https://westvancouverschools.ca/annual-school-calendars/",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd38",
+      "name": "SD38 Richmond",
+      "source": "https://sd38.bc.ca/app/uploads/2026/06/School-Calendar-Collated-Pro-D-Days-2026-2027.pdf",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-12",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd37",
+      "name": "SD37 Delta",
+      "source": "https://www.deltasd.bc.ca/district/district-calendar/",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-30"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd36",
+      "name": "SD36 Surrey",
+      "source": "https://media.surreyschools.ca/media/Default/medialib/proposed-2026-2027-school-calendar.936052187199.pdf",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-25",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd35",
+      "name": "SD35 Langley",
+      "source": "https://media.sd35.bc.ca/media/Default/medialib/school-calendar-middle-2026-2027-approved-2026apr28.cea6a921327.pdf",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-30",
+          "endDate": "2027-09-06"
+        }
+      ]
+    },
+    {
+      "id": "sd42",
+      "name": "SD42 Maple Ridge-Pitt Meadows",
+      "source": "https://www.sd42.ca/assets/media/2026-27-District-School-Calendar.pdf",
+      "breaks": [
+        {
+          "kind": "spring",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-29"
+        },
+        {
+          "kind": "summer",
+          "startDate": "2027-06-25",
           "endDate": "2027-09-06"
         }
       ]

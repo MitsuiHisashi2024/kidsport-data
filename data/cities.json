@@ -17,6 +17,108 @@
       "name": "Port Moody",
       "region": "Tri-Cities",
       "schoolDistrict": "sd43"
+    },
+    {
+      "id": "anmore",
+      "name": "Anmore",
+      "region": "Tri-Cities",
+      "schoolDistrict": "sd43"
+    },
+    {
+      "id": "belcarra",
+      "name": "Belcarra",
+      "region": "Tri-Cities",
+      "schoolDistrict": "sd43"
+    },
+    {
+      "id": "vancouver",
+      "name": "Vancouver",
+      "region": "Vancouver",
+      "schoolDistrict": "sd39"
+    },
+    {
+      "id": "burnaby",
+      "name": "Burnaby",
+      "region": "Burnaby & New Westminster",
+      "schoolDistrict": "sd41"
+    },
+    {
+      "id": "newWestminster",
+      "name": "New Westminster",
+      "region": "Burnaby & New Westminster",
+      "schoolDistrict": "sd40"
+    },
+    {
+      "id": "northVancouverCity",
+      "name": "North Vancouver (City)",
+      "region": "North Shore",
+      "schoolDistrict": "sd44"
+    },
+    {
+      "id": "northVancouverDistrict",
+      "name": "North Vancouver (District)",
+      "region": "North Shore",
+      "schoolDistrict": "sd44"
+    },
+    {
+      "id": "westVancouver",
+      "name": "West Vancouver",
+      "region": "North Shore",
+      "schoolDistrict": "sd45"
+    },
+    {
+      "id": "bowenIsland",
+      "name": "Bowen Island",
+      "region": "North Shore",
+      "schoolDistrict": "sd45"
+    },
+    {
+      "id": "richmond",
+      "name": "Richmond",
+      "region": "Richmond & Delta",
+      "schoolDistrict": "sd38"
+    },
+    {
+      "id": "delta",
+      "name": "Delta",
+      "region": "Richmond & Delta",
+      "schoolDistrict": "sd37"
+    },
+    {
+      "id": "surrey",
+      "name": "Surrey",
+      "region": "Surrey, White Rock & Langley",
+      "schoolDistrict": "sd36"
+    },
+    {
+      "id": "whiteRock",
+      "name": "White Rock",
+      "region": "Surrey, White Rock & Langley",
+      "schoolDistrict": "sd36"
+    },
+    {
+      "id": "langleyCity",
+      "name": "Langley (City)",
+      "region": "Surrey, White Rock & Langley",
+      "schoolDistrict": "sd35"
+    },
+    {
+      "id": "langleyTownship",
+      "name": "Langley (Township)",
+      "region": "Surrey, White Rock & Langley",
+      "schoolDistrict": "sd35"
+    },
+    {
+      "id": "mapleRidge",
+      "name": "Maple Ridge",
+      "region": "Maple Ridge & Pitt Meadows",
+      "schoolDistrict": "sd42"
+    },
+    {
+      "id": "pittMeadows",
+      "name": "Pitt Meadows",
+      "region": "Maple Ridge & Pitt Meadows",
+      "schoolDistrict": "sd42"
     }
   ]
 }
