@@ -1,0 +1,6 @@
+# City of Pitt Meadows Recreation
+id = "pittmeadows-rec"
+name = "City of Pitt Meadows Recreation"
+mode = "manual"
+linkDomains = ["pittmeadows.ca"]
+pages = ["https://www.pittmeadows.ca/parks-recreation-and-culture/recreation-programs/programs-and-drop-ins/public-skating"]

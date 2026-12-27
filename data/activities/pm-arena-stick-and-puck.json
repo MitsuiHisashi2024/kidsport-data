@@ -1,0 +1,59 @@
+{
+  "_source": "pittmeadows-rec",
+  "id": "pm-arena-stick-and-puck",
+  "name": "Stick & Puck (12 and under)",
+  "format": "dropIn",
+  "provider": {
+    "name": "City of Pitt Meadows Recreation",
+    "type": "cityRec",
+    "website": "https://www.pittmeadows.ca/",
+    "phone": "604-460-1531"
+  },
+  "sport": "hockey",
+  "city": "pittMeadows",
+  "venue": {
+    "name": "Pitt Meadows Arena",
+    "address": "11435 Bonson Rd, Pitt Meadows, BC"
+  },
+  "eligibility": {
+    "maxAge": 12,
+    "note": "Youth 13-18 have their own session on Wednesdays 3-4pm."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-15",
+    "sessions": [
+      {
+        "weekday": "mon",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  "price": {
+    "amount": 5,
+    "currency": "CAD",
+    "unit": "visit",
+    "note": "Pay at the arena office. Bring your own stick and puck; a helmet with a cage is required. Skate rental $3.95, helmet $2.65."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.pittmeadows.ca/parks-recreation-and-culture/recreation-programs/programs-and-drop-ins/public-skating"
+  },
+  "sourceURL": "https://www.pittmeadows.ca/parks-recreation-and-culture/recreation-programs/programs-and-drop-ins/public-skating",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "13–18岁青少年另有专场：周三15:00–16:00。",
+      "schedule.season": "2027年冬季",
+      "price.note": "在冰场办公室付款。自带球杆和冰球；须戴带面罩的头盔。冰鞋租借$3.95，头盔$2.65。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "13–18歲青少年另有專場：週三15:00–16:00。",
+      "schedule.season": "2027年冬季",
+      "price.note": "在冰場辦公室付款。自帶球桿和冰球；須戴帶面罩的頭盔。冰鞋租借$3.95，頭盔$2.65。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Ridge Meadows Minor Hockey Association
+id = "rmmha"
+name = "Ridge Meadows Minor Hockey Association"
+mode = "manual"
+linkDomains = ["ridgemeadowshockey.com"]
+pages = ["https://ridgemeadowshockey.com/fees-and-policies/"]

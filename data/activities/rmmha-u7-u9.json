@@ -1,0 +1,62 @@
+{
+  "_source": "rmmha",
+  "id": "rmmha-u7-u9",
+  "name": "U7 & U9 Hockey",
+  "provider": {
+    "name": "Ridge Meadows Minor Hockey Association",
+    "type": "club",
+    "website": "https://ridgemeadowshockey.com/"
+  },
+  "sport": "hockey",
+  "city": "mapleRidge",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 9,
+    "divisionDetails": [
+      {
+        "name": "U7",
+        "birthYears": [
+          2020,
+          2021
+        ]
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2018,
+          2019
+        ]
+      }
+    ],
+    "note": "Serves Maple Ridge and Pitt Meadows."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season"
+  },
+  "price": {
+    "currency": "CAD",
+    "note": "Pay a $150 deposit at registration, then monthly instalments. Families also give a volunteer deposit (or pay a $300 opt-out) and a jersey deposit."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://ridgemeadowshockey.com/new-athlete-registration/",
+    "note": "The season is under way; contact the registrar about spaces. Next season's early bird runs May 15 to June 14."
+  },
+  "sourceURL": "https://ridgemeadowshockey.com/fees-and-policies/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "服务枫树岭和匹特草原。",
+      "schedule.season": "2026–27赛季",
+      "price.note": "报名时付$150订金，之后按月分期。家庭另需交义工押金（或付$300免除义工）和球衣押金。",
+      "registration.note": "赛季已开始，余位请联系注册负责人。下赛季早鸟期为5月15日至6月14日。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "服務楓樹嶺和匹特草原。",
+      "schedule.season": "2026–27球季",
+      "price.note": "報名時付$150訂金，之後按月分期。家庭另需交義工按金（或付$300免除義工）和球衣按金。",
+      "registration.note": "球季已開始，餘額請聯絡註冊負責人。下球季早鳥期為5月15日至6月14日。"
+    }
+  }
+}
