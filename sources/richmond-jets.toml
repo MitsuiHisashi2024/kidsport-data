@@ -1,0 +1,6 @@
+# Richmond Jets Minor Hockey Association (registration on TeamSnap is link-only)
+id = "richmond-jets"
+name = "Richmond Jets Minor Hockey Association"
+mode = "manual"
+linkDomains = ["richmondjetsmha.com"]
+pages = ["https://richmondjetsmha.com/divisions/u7/", "https://richmondjetsmha.com/divisions/u9/"]

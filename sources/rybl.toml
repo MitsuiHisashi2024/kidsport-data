@@ -1,0 +1,6 @@
+# Richmond Youth Basketball League (registers through City of Richmond)
+id = "rybl"
+name = "Richmond Youth Basketball League"
+mode = "manual"
+linkDomains = ["ryblbasketball.ca", "richmond.ca"]
+pages = ["https://www.ryblbasketball.ca/"]

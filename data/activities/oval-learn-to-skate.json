@@ -1,0 +1,46 @@
+{
+  "_source": "richmond-oval",
+  "id": "oval-learn-to-skate",
+  "name": "Learn to Skate - Preschool & Child",
+  "provider": {
+    "name": "Richmond Olympic Oval",
+    "type": "other",
+    "website": "https://richmondoval.ca/",
+    "phone": "778-296-1400",
+    "email": "info@richmondoval.ca"
+  },
+  "sport": "skating",
+  "city": "richmond",
+  "venue": {
+    "name": "Richmond Olympic Oval",
+    "address": "6111 River Rd, Richmond, BC"
+  },
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 12,
+    "note": "Preschool (3-5): No Experience, Levels 1-2, Levels 3-5. Child (6-12): No Experience, Levels 1-3, Advanced 4-6."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Seasonal sessions"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://richmondoval.ca/sports_programs/learn-to-skate/",
+    "note": "Unsure of the level? Email the head coach listed on the program page."
+  },
+  "sourceURL": "https://richmondoval.ca/sports_programs/learn-to-skate/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "学前（3–5岁）：零基础、1–2级、3–5级。儿童（6–12岁）：零基础、1–3级、进阶4–6级。",
+      "schedule.season": "按季开课",
+      "registration.note": "不确定级别？可电邮课程页面上的总教练咨询。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "學前（3–5歲）：零基礎、1–2級、3–5級。兒童（6–12歲）：零基礎、1–3級、進階4–6級。",
+      "schedule.season": "按季開課",
+      "registration.note": "不確定級別？可電郵課程頁面上的總教練查詢。"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "_source": "richmond-oval",
+  "id": "oval-spring-break-camps",
+  "name": "Spring Break Sport Camps",
+  "format": "camp",
+  "provider": {
+    "name": "Richmond Olympic Oval",
+    "type": "other",
+    "website": "https://richmondoval.ca/",
+    "phone": "778-296-1400",
+    "email": "info@richmondoval.ca"
+  },
+  "sport": "multiSport",
+  "city": "richmond",
+  "venue": {
+    "name": "Richmond Olympic Oval",
+    "address": "6111 River Rd, Richmond, BC"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 15,
+    "note": "Multi-sport, ice, climbing, badminton, hockey and other camps by age group. Oval membership not needed."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "camp": {
+    "dayLength": "mixed",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "upcoming"
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "upcoming"
+      }
+    ]
+  },
+  "registration": {
+    "status": "upcoming",
+    "opensOn": "2027-01-01",
+    "url": "https://richmondoval.ca/camps/spring-break-camps/",
+    "note": "2027 camps, prices and exact dates are posted when registration opens on January 1. No refunds after March 1."
+  },
+  "sourceURL": "https://richmondoval.ca/camps/spring-break-camps/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "按年龄分组的综合运动、冰上、攀岩、羽毛球、冰球等营地。无需Oval会员。",
+      "schedule.season": "2027年春假",
+      "registration.note": "2027年营地、价格和具体日期将于1月1日开放报名时公布。3月1日后不退款。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "按年齡分組的綜合運動、冰上、攀岩、羽毛球、冰球等營地。無需Oval會員。",
+      "schedule.season": "2027年春假",
+      "registration.note": "2027年營地、價格和具體日期將於1月1日開放報名時公佈。3月1日後不退款。"
+    }
+  }
+}

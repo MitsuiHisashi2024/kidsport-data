@@ -1,0 +1,6 @@
+# Richmond Olympic Oval
+id = "richmond-oval"
+name = "Richmond Olympic Oval"
+mode = "manual"
+linkDomains = ["richmondoval.ca"]
+pages = ["https://richmondoval.ca/camps/spring-break-camps/", "https://richmondoval.ca/sports_programs/learn-to-skate/"]

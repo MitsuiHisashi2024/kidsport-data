@@ -1,0 +1,43 @@
+{
+  "_source": "rybl",
+  "id": "rybl-basketball",
+  "name": "Youth Basketball League",
+  "provider": {
+    "name": "Richmond Youth Basketball League",
+    "type": "club",
+    "website": "https://www.ryblbasketball.ca/"
+  },
+  "sport": "basketball",
+  "city": "richmond",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 17,
+    "note": "All skill levels; development-focused."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Fall, Winter & Spring",
+    "note": "Three seasons from September to June."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.richmond.ca/parks-recreation/registration.htm",
+    "note": "Register through City of Richmond recreation registration."
+  },
+  "sourceURL": "https://www.ryblbasketball.ca/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "适合所有水平；以培养发展为主。",
+      "schedule.season": "秋季、冬季和春季",
+      "schedule.note": "9月至6月共三季。",
+      "registration.note": "通过列治文市政府康乐报名系统报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "適合所有水平；以培養發展為主。",
+      "schedule.season": "秋季、冬季和春季",
+      "schedule.note": "9月至6月共三季。",
+      "registration.note": "透過列治文市政府康樂報名系統報名。"
+    }
+  }
+}

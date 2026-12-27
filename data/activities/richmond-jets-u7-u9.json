@@ -1,0 +1,66 @@
+{
+  "_source": "richmond-jets",
+  "id": "richmond-jets-u7-u9",
+  "name": "U7 & U9 Hockey",
+  "provider": {
+    "name": "Richmond Jets Minor Hockey Association",
+    "type": "club",
+    "website": "https://richmondjetsmha.com/"
+  },
+  "sport": "hockey",
+  "city": "richmond",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 9,
+    "divisionDetails": [
+      {
+        "name": "U7",
+        "birthYears": [
+          2020,
+          2021
+        ],
+        "fee": 740
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2018,
+          2019
+        ],
+        "fee": 890
+      }
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season",
+    "note": "September to March. U7: two coached skills sessions a week plus cross-ice games after January 1. U9: one skills session and one team ice time a week; full-ice games from February."
+  },
+  "price": {
+    "amount": 740,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Regular 2026-27 fee; $100 less if paid by June 1. Team fee and volunteer deposit extra. A $250 starter equipment package is sold for new U7 and U9 players."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://richmondjetsmha.com/divisions/u7/",
+    "note": "The season is under way; ask the association about spaces. Next season's early rate ends June 1."
+  },
+  "sourceURL": "https://richmondjetsmha.com/divisions/u7/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2026–27赛季",
+      "schedule.note": "9月至3月。U7：每周两次教练技术课，1月1日后有横向半场比赛。U9：每周一次技术课和一次球队冰时；2月起全场比赛。",
+      "price.note": "2026–27赛季常规价；6月1日前付款便宜$100。球队费用和义工押金另计。新U7、U9球员可购买$250的入门装备套装。",
+      "registration.note": "赛季已开始，余位请向协会咨询。下赛季早鸟价截至6月1日。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2026–27球季",
+      "schedule.note": "9月至3月。U7：每週兩次教練技術課，1月1日後有橫向半場比賽。U9：每週一次技術課和一次球隊冰時；2月起全場比賽。",
+      "price.note": "2026–27球季常規價；6月1日前付款便宜$100。球隊費用和義工按金另計。新U7、U9球員可購買$250的入門裝備套裝。",
+      "registration.note": "球季已開始，餘額請向協會查詢。下球季早鳥價截至6月1日。"
+    }
+  }
+}
