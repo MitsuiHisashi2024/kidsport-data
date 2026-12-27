@@ -1,0 +1,57 @@
+{
+  "_source": "vafc",
+  "id": "vafc-skills-centre-spring",
+  "name": "Skills Centre U5-U10 (Spring)",
+  "provider": {
+    "name": "Vancouver Athletic FC",
+    "type": "club",
+    "website": "https://www.vafc.ca/"
+  },
+  "sport": "soccer",
+  "city": "vancouver",
+  "venue": {
+    "name": "Van Tech Turf (VTT) & Hillcrest Mini Turf"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 10,
+    "birthYears": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "Wednesday practice at VTT (U5-U6 5-6pm, U7-U8 6-7pm, U9-U10 7-8pm), April 7 to June 16, plus weekend games (boys Saturday, girls Sunday). U8-U10 can add a Monday practice at Hillcrest."
+  },
+  "price": {
+    "amount": 220,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "$220 with one practice a week; $325 with two (U8-U10). Early bird (10% off) until January 6, 2027; registration stays open after that."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.vafc.ca/training"
+  },
+  "sourceURL": "https://www.vafc.ca/training",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "周三在VTT训练（U5–U6 17:00–18:00，U7–U8 18:00–19:00，U9–U10 19:00–20:00），4月7日至6月16日，另有周末比赛（男孩周六，女孩周日）。U8–U10可加选周一在Hillcrest的训练。",
+      "price.note": "每周一次训练$220；每周两次（U8–U10）$325。2027年1月6日前早鸟价九折；之后仍可报名。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "週三在VTT練習（U5–U6 17:00–18:00，U7–U8 18:00–19:00，U9–U10 19:00–20:00），4月7日至6月16日，另有週末比賽（男孩週六，女孩週日）。U8–U10可加選週一在Hillcrest的練習。",
+      "price.note": "每週一次練習$220；每週兩次（U8–U10）$325。2027年1月6日前早鳥價九折；之後仍可報名。"
+    }
+  }
+}

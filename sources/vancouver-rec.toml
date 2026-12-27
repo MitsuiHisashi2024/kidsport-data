@@ -1,0 +1,6 @@
+# Vancouver Park Board. vancouver.ca blocks automated requests, so no page is
+# monitored: recheck by hand each season. ActiveNet is link-only; never crawled.
+id = "vancouver-rec"
+name = "Vancouver Park Board"
+mode = "manual"
+linkDomains = ["vancouver.ca", "anc.ca.apm.activecommunities.com/vancouver/"]

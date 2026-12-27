@@ -1,0 +1,73 @@
+{
+  "_source": "vpsc",
+  "id": "vpsc-minis-bronze",
+  "name": "Minis Bronze Pre-Competitive Swim",
+  "provider": {
+    "name": "Vancouver Pacific Swim Club",
+    "type": "club",
+    "website": "https://www.vancouverpacificswimclub.com/"
+  },
+  "sport": "swimming",
+  "city": "vancouver",
+  "venue": {
+    "name": "Lord Byng Pool"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 8,
+    "birthYears": [
+      2018,
+      2019,
+      2020
+    ],
+    "note": "Must swim 2 x 25m freestyle and backstroke, plus 25m whip kick and dolphin kick. Placement by the coaches."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27 season",
+    "sessions": [
+      {
+        "weekday": "mon",
+        "start": "18:15",
+        "end": "19:30"
+      },
+      {
+        "weekday": "fri",
+        "start": "18:15",
+        "end": "19:30"
+      },
+      {
+        "weekday": "sat",
+        "start": "07:20",
+        "end": "09:00"
+      }
+    ]
+  },
+  "price": {
+    "amount": 222,
+    "currency": "CAD",
+    "unit": "month",
+    "note": "10 monthly payments. Yearly extras: $250 family membership, $400 volunteer-points fee and about $52 Swim BC registration."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.vancouverpacificswimclub.com/program-info/vpsc-minis-program",
+    "note": "New swimmers book a new swimmer assessment first."
+  },
+  "sourceURL": "https://www.vancouverpacificswimclub.com/program-info/vpsc-minis-program",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "须能游2×25米自由泳和仰泳，以及25米蛙泳腿和海豚腿。由教练决定分组。",
+      "schedule.season": "2026–27赛季",
+      "price.note": "分10个月付款。每年另付：家庭会费$250、义工积分费$400，以及约$52的Swim BC注册费。",
+      "registration.note": "新队员需先预约新队员评估。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "須能游2×25米自由式和背泳，以及25米蛙式腳和海豚腳。由教練決定分組。",
+      "schedule.season": "2026–27球季",
+      "price.note": "分10個月付款。每年另付：家庭會費$250、義工積分費$400，以及約$52的Swim BC註冊費。",
+      "registration.note": "新隊員需先預約新隊員評估。"
+    }
+  }
+}

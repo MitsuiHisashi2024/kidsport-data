@@ -1,0 +1,88 @@
+{
+  "_source": "vafc",
+  "id": "vafc-spring-break-camp",
+  "name": "Spring Break Soccer Camp",
+  "format": "camp",
+  "provider": {
+    "name": "Vancouver Athletic FC",
+    "type": "club",
+    "website": "https://www.vafc.ca/"
+  },
+  "sport": "soccer",
+  "city": "vancouver",
+  "venue": {
+    "name": "Memorial, Van Tech & Empire turfs"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 17,
+    "birthYears": [
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "note": "U5-U18; goalkeeper options for U9 and up."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "price": {
+    "amount": 190,
+    "currency": "CAD",
+    "unit": "week",
+    "note": "$240 for the 5-day week, $190 for the 4-day week. Early bird (10% off) until January 6, 2027; registration stays open after that."
+  },
+  "camp": {
+    "dayLength": "half",
+    "dailyStart": "09:30",
+    "dailyEnd": "12:00",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "open",
+        "price": 240
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "open",
+        "price": 190
+      }
+    ]
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.vafc.ca/camps",
+    "note": "U5-U13 mornings 9:30-12; U14-U18 afternoons 12:30-3. Week 1 at Memorial (U5-U8) or Van Tech (U9+); week 2 at Empire. Locations may change."
+  },
+  "sourceURL": "https://www.vafc.ca/camps",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "U5–U18；U9及以上可选守门员训练。",
+      "schedule.season": "2027年春假",
+      "price.note": "5天的一周$240，4天的一周$190。2027年1月6日前早鸟价九折；之后仍可报名。",
+      "registration.note": "U5–U13上午9:30–12:00；U14–U18下午12:30–15:00。第一周在Memorial（U5–U8）或Van Tech（U9及以上）；第二周在Empire。场地可能变动。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "U5–U18；U9及以上可選守門員訓練。",
+      "schedule.season": "2027年春假",
+      "price.note": "5天的一週$240，4天的一週$190。2027年1月6日前早鳥價九折；之後仍可報名。",
+      "registration.note": "U5–U13上午9:30–12:00；U14–U18下午12:30–15:00。第一週在Memorial（U5–U8）或Van Tech（U9及以上）；第二週在Empire。場地可能變動。"
+    }
+  }
+}

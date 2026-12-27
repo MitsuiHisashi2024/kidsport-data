@@ -1,0 +1,63 @@
+{
+  "_source": "tbirds",
+  "id": "tbirds-u7-u9",
+  "name": "U7 & U9 Hockey",
+  "provider": {
+    "name": "Vancouver Thunderbirds Minor Hockey",
+    "type": "club",
+    "website": "https://www.vancouvertbirds.ca/"
+  },
+  "sport": "hockey",
+  "city": "vancouver",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 9,
+    "divisionDetails": [
+      {
+        "name": "U7",
+        "birthYears": [
+          2020,
+          2021
+        ],
+        "fee": 899
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2018,
+          2019
+        ],
+        "fee": 1150
+      }
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season"
+  },
+  "price": {
+    "amount": 899,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Base fee covers ice, coaching support, referees and Hockey Canada fees. Team fees and a refundable $200 volunteer deposit are extra."
+  },
+  "registration": {
+    "status": "waitlist",
+    "url": "https://www.vancouvertbirds.ca/registration/",
+    "note": "New players join a waitlist and are emailed if a space opens. Returning-player registration for next season usually opens in May."
+  },
+  "sourceURL": "https://www.vancouvertbirds.ca/registration/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2026–27赛季",
+      "price.note": "基本费用含冰场、教练支持、裁判和加拿大冰球协会会费。球队费用和可退还的$200义工押金另计。",
+      "registration.note": "新球员需先登记候补名单，有空位时会收到电邮通知。老球员的下赛季报名通常在5月开放。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2026–27球季",
+      "price.note": "基本費用含冰場、教練支援、裁判和加拿大冰球協會會費。球隊費用和可退還的$200義工按金另計。",
+      "registration.note": "新球員需先登記候補名單，有空位時會收到電郵通知。舊球員的下球季報名通常在5月開放。"
+    }
+  }
+}

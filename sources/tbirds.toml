@@ -1,0 +1,6 @@
+# Vancouver Thunderbirds Minor Hockey (registration on TeamSnap/Spordle is link-only)
+id = "tbirds"
+name = "Vancouver Thunderbirds Minor Hockey"
+mode = "manual"
+linkDomains = ["vancouvertbirds.ca"]
+pages = ["https://www.vancouvertbirds.ca/registration/"]

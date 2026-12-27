@@ -1,0 +1,43 @@
+{
+  "_source": "vancouver-eagles",
+  "id": "eagles-development",
+  "name": "Development Program",
+  "provider": {
+    "name": "Vancouver Eagles Youth Basketball Club",
+    "type": "club",
+    "website": "https://vancouvereagles.com/"
+  },
+  "sport": "basketball",
+  "city": "vancouver",
+  "venue": {
+    "name": "West Side elementary schools (Tennyson, Maple Grove, Kitchener, and more)"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 15,
+    "note": "Co-ed groups by age; girls-only group at Henry Hudson Elementary."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027",
+    "note": "Winter session January 4 to March 8. Days and times vary by school; check the club's schedule for open spots."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://vancouvereagles.com/programs/"
+  },
+  "sourceURL": "https://vancouvereagles.com/programs/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "男女混合，按年龄分组；Henry Hudson小学有女生专班。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季课程1月4日至3月8日。上课日和时间因学校而异；请查看俱乐部课表了解余位。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "男女混合，按年齡分組；Henry Hudson小學有女生專班。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季課程1月4日至3月8日。上課日和時間因學校而異；請查看球會課表了解餘位。"
+    }
+  }
+}

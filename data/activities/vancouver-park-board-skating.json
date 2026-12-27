@@ -1,0 +1,43 @@
+{
+  "_source": "vancouver-rec",
+  "id": "vancouver-park-board-skating",
+  "name": "Learn to Skate - Preschool & Child",
+  "provider": {
+    "name": "Vancouver Park Board",
+    "type": "cityRec",
+    "website": "https://vancouver.ca/parks-recreation-culture/skating.aspx"
+  },
+  "sport": "skating",
+  "city": "vancouver",
+  "venue": {
+    "name": "Park Board rinks (Hillcrest, Killarney, Kerrisdale, Sunset, West End and more)"
+  },
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 12,
+    "note": "Preschool levels 1-6 (ages 3-5) and Child levels 1-7 (ages 6-12). Register in your age group's level."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Seasonal sets"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://anc.ca.apm.activecommunities.com/vancouver/",
+    "note": "Not sure of the level? Ask for a free assessment at any public skate. Some free hockey helmets for lesson students; skate rental extra. Full classes have a waitlist."
+  },
+  "sourceURL": "https://vancouver.ca/parks-recreation-culture/skating.aspx",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "学前级别1–6（3–5岁）和儿童级别1–7（6–12岁）。请报名对应年龄组的级别。",
+      "schedule.season": "按季分期开课",
+      "registration.note": "不确定级别？可在任何公众滑冰时段免费评估。为学员提供少量免费冰球头盔；冰鞋租借另付。满额课程可登记候补。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "學前級別1–6（3–5歲）和兒童級別1–7（6–12歲）。請報名對應年齡組的級別。",
+      "schedule.season": "按季分期開課",
+      "registration.note": "不確定級別？可在任何公眾滑冰時段免費評估。為學員提供少量免費冰球頭盔；冰鞋租借另付。滿額課程可登記候補。"
+    }
+  }
+}

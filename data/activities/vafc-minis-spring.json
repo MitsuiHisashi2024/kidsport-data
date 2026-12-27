@@ -1,0 +1,55 @@
+{
+  "_source": "vafc",
+  "id": "vafc-minis-spring",
+  "name": "Minis U6-U7 (Spring)",
+  "provider": {
+    "name": "Vancouver Athletic FC",
+    "type": "club",
+    "website": "https://www.vafc.ca/"
+  },
+  "sport": "soccer",
+  "city": "vancouver",
+  "venue": {
+    "name": "Hillcrest (Sat) or Memorial / Trillium (Sun)"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 6,
+    "birthYears": [
+      2021,
+      2022
+    ],
+    "note": "Separate boys' and girls' U7 groups on Saturdays."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "One session a week, April 10 to June 20. Saturday at Hillcrest: U6 10-10:45, U7 boys 11-12, U7 girls 12-1. Sunday 9-10 at Memorial or Trillium."
+  },
+  "price": {
+    "amount": 160,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird (10% off) until January 6, 2027; registration stays open after that."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.vafc.ca/training"
+  },
+  "sourceURL": "https://www.vafc.ca/training",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "周六U7男孩和女孩分组上课。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "每周一节，4月10日至6月20日。周六在Hillcrest：U6 10:00–10:45，U7男孩11:00–12:00，U7女孩12:00–13:00。周日9:00–10:00在Memorial或Trillium。",
+      "price.note": "2027年1月6日前早鸟价九折；之后仍可报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "週六U7男孩和女孩分組上課。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "每週一節，4月10日至6月20日。週六在Hillcrest：U6 10:00–10:45，U7男孩11:00–12:00，U7女孩12:00–13:00。週日9:00–10:00在Memorial或Trillium。",
+      "price.note": "2027年1月6日前早鳥價九折；之後仍可報名。"
+    }
+  }
+}

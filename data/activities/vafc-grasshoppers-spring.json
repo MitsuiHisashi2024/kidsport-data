@@ -1,0 +1,70 @@
+{
+  "_source": "vafc",
+  "id": "vafc-grasshoppers-spring",
+  "name": "Grasshoppers U3-U5 (Spring)",
+  "provider": {
+    "name": "Vancouver Athletic FC",
+    "type": "club",
+    "website": "https://www.vafc.ca/"
+  },
+  "sport": "soccer",
+  "city": "vancouver",
+  "venue": {
+    "name": "Hillcrest Turf"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 4,
+    "birthYears": [
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Spring 2027",
+    "sessions": [
+      {
+        "weekday": "mon",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "weekday": "wed",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "weekday": "sat",
+        "start": "09:00",
+        "end": "09:45"
+      }
+    ],
+    "note": "Pick one weekly class: Monday (Apr 5-Jun 14), Wednesday (Apr 7-Jun 9) or Saturday (Apr 10-Jun 19)."
+  },
+  "price": {
+    "amount": 129,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Early bird (10% off) until January 6, 2027; registration stays open after that."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.vafc.ca/training"
+  },
+  "sourceURL": "https://www.vafc.ca/training",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每周一节，任选：周一（4月5日–6月14日）、周三（4月7日–6月9日）或周六（4月10日–6月19日）。",
+      "price.note": "2027年1月6日前早鸟价九折；之后仍可报名。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每週一節，任選：週一（4月5日–6月14日）、週三（4月7日–6月9日）或週六（4月10日–6月19日）。",
+      "price.note": "2027年1月6日前早鳥價九折；之後仍可報名。"
+    }
+  }
+}

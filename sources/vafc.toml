@@ -1,0 +1,6 @@
+# Vancouver Athletic FC
+id = "vafc"
+name = "Vancouver Athletic FC"
+mode = "manual"
+linkDomains = ["vafc.ca"]
+pages = ["https://www.vafc.ca/training", "https://www.vafc.ca/camps"]

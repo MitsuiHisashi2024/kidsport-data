@@ -1,0 +1,6 @@
+# Vancouver Eagles Youth Basketball Club (registration on PlayMetrics is link-only)
+id = "vancouver-eagles"
+name = "Vancouver Eagles Youth Basketball Club"
+mode = "manual"
+linkDomains = ["vancouvereagles.com"]
+pages = ["https://vancouvereagles.com/programs/"]

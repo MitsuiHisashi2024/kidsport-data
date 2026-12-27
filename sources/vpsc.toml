@@ -1,0 +1,6 @@
+# Vancouver Pacific Swim Club
+id = "vpsc"
+name = "Vancouver Pacific Swim Club"
+mode = "manual"
+linkDomains = ["vancouverpacificswimclub.com"]
+pages = ["https://www.vancouverpacificswimclub.com/program-info/vpsc-minis-program"]
