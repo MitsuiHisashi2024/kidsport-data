@@ -1,0 +1,67 @@
+{
+  "_source": "ttdojo",
+  "id": "ttdojo-metrotown-juniors",
+  "name": "Junior Table Tennis (Ages 10-14) · Burnaby (Metrotown)",
+  "provider": {
+    "name": "The TT Dojo",
+    "type": "club",
+    "website": "https://ttdojo.ca/"
+  },
+  "sport": "tableTennis",
+  "city": "burnaby",
+  "eligibility": {
+    "minAge": 10,
+    "maxAge": 14,
+    "note": "Small groups across five skill levels."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Year-round (monthly)",
+    "sessions": [
+      {
+        "weekday": "wed",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "weekday": "fri",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ],
+    "note": "Come once or twice a week. No classes on BC statutory holidays."
+  },
+  "venue": {
+    "name": "Metro Town Table Tennis Club",
+    "address": "6956 Antrim Ave, Burnaby, BC"
+  },
+  "price": {
+    "amount": 149,
+    "currency": "CAD",
+    "unit": "month",
+    "note": "Once a week; twice a week is $249/month. Plus GST and a one-time $49 registration (includes a shirt). $15 trial class."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://ttdojo.ca/juniors",
+    "note": "Register online and start any week."
+  },
+  "sourceURL": "https://ttdojo.ca/juniors",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "小班教学，分五个水平级别。",
+      "schedule.season": "全年（按月）",
+      "schedule.note": "每周上一次或两次。BC法定假日停课。",
+      "price.note": "每周一次；每周两次为每月$249。另加GST和一次性$49注册费（含队服）。体验课$15。",
+      "registration.note": "可在线报名，随时开始。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "小班教學，分五個水平級別。",
+      "schedule.season": "全年（按月）",
+      "schedule.note": "每週上一次或兩次。BC法定假日停課。",
+      "price.note": "每週一次；每週兩次為每月$249。另加GST和一次性$49註冊費（含隊服）。體驗課$15。",
+      "registration.note": "可線上報名，隨時開始。"
+    }
+  }
+}

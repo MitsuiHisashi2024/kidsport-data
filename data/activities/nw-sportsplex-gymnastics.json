@@ -15,10 +15,10 @@
     "note": "Preschool classes from 3, Gymnastics Experience (6-12) and Levels 1-8 for children, plus youth classes and trampoline."
   },
   "level": "all",
-  "listingOnly": true,
-  "schedule": {
-    "note": "At Queen's Park Sportsplex."
+  "venue": {
+    "name": "Queen's Park Sportsplex"
   },
+  "listingOnly": true,
   "registration": {
     "status": "unknown"
   },
@@ -26,12 +26,10 @@
   "lastVerified": "2026-12-26",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "学前班3岁起；儿童有Gymnastics Experience（6–12岁）和1–8级，另有青少年班和蹦床课。",
-      "schedule.note": "地点：Queen's Park Sportsplex。"
+      "eligibility.note": "学前班3岁起；儿童有Gymnastics Experience（6–12岁）和1–8级，另有青少年班和蹦床课。"
     },
     "zh-Hant": {
-      "eligibility.note": "學前班3歲起；兒童有Gymnastics Experience（6–12歲）和1–8級，另有青少年班和彈床課。",
-      "schedule.note": "地點：Queen's Park Sportsplex。"
+      "eligibility.note": "學前班3歲起；兒童有Gymnastics Experience（6–12歲）和1–8級，另有青少年班和彈床課。"
     }
   }
 }

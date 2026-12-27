@@ -1,0 +1,74 @@
+{
+  "_source": "cypress",
+  "id": "cypress-after-school-club",
+  "name": "After School Club (Ages 7-14)",
+  "provider": {
+    "name": "Cypress Mountain",
+    "type": "other",
+    "website": "https://www.cypressmountain.com/"
+  },
+  "sport": "skiing",
+  "city": "westVancouver",
+  "eligibility": {
+    "minAge": 7,
+    "maxAge": 14,
+    "note": "Age as of November 1, 2026. Ski or snowboard; a helmet is required."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2027 (January to March)",
+    "sessions": [
+      {
+        "weekday": "mon",
+        "start": "17:00",
+        "end": "20:00"
+      },
+      {
+        "weekday": "tue",
+        "start": "17:00",
+        "end": "20:00"
+      },
+      {
+        "weekday": "wed",
+        "start": "17:00",
+        "end": "20:00"
+      },
+      {
+        "weekday": "thu",
+        "start": "17:00",
+        "end": "20:00"
+      }
+    ],
+    "note": "Five 3-hour evening lessons on your chosen weeknight."
+  },
+  "venue": {
+    "name": "Cypress Mountain",
+    "address": "6000 Cypress Bowl Road, West Vancouver, BC"
+  },
+  "price": {
+    "amount": 529,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "For 5 lessons. Lift tickets and rentals are extra."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.cypressmountain.com/downhill-lessons/child-youth"
+  },
+  "sourceURL": "https://www.cypressmountain.com/downhill-lessons/child-youth",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "年龄按2026年11月1日计算。可选滑雪或单板，需戴头盔。",
+      "schedule.season": "2027年（1月至3月）",
+      "schedule.note": "在所选的工作日晚上上课，共5次，每次3小时。",
+      "price.note": "含5次课。缆车票和装备租赁另付。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "年齡按2026年11月1日計算。可選滑雪或單板，需戴頭盔。",
+      "schedule.season": "2027年（1月至3月）",
+      "schedule.note": "在所選的平日晚上上課，共5次，每次3小時。",
+      "price.note": "含5次課。纜車票和裝備租賃另付。"
+    }
+  }
+}

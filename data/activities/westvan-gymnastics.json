@@ -15,10 +15,11 @@
     "note": "Parent & Tot (1-4), On My Own (3-5) and school-age classes. Classes fill fast; residents can register two hours earlier."
   },
   "level": "all",
-  "listingOnly": true,
-  "schedule": {
-    "note": "At the West Vancouver Community Centre, 2121 Marine Drive."
+  "venue": {
+    "name": "West Vancouver Community Centre",
+    "address": "2121 Marine Drive, West Vancouver, BC"
   },
+  "listingOnly": true,
   "registration": {
     "status": "unknown",
     "note": "Spring 2027 registration opens Thursday, February 25."
@@ -28,12 +29,10 @@
   "localized": {
     "zh-Hans": {
       "eligibility.note": "设亲子班（1–4岁）、独立班On My Own（3–5岁）和学龄班。名额抢手，本市居民可提前两小时报名。",
-      "schedule.note": "地点：West Vancouver Community Centre，2121 Marine Drive。",
       "registration.note": "2027春季班2月25日（星期四）开放报名。"
     },
     "zh-Hant": {
       "eligibility.note": "設親子班（1–4歲）、獨立班On My Own（3–5歲）和學齡班。名額搶手，本市居民可提前兩小時報名。",
-      "schedule.note": "地點：West Vancouver Community Centre，2121 Marine Drive。",
       "registration.note": "2027春季班2月25日（星期四）開放報名。"
     }
   }

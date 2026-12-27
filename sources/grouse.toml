@@ -1,0 +1,6 @@
+# Grouse Mountain
+id = "grouse"
+name = "Grouse Mountain"
+mode = "manual"
+linkDomains = ["grousemountain.com"]
+pages = ["https://www.grousemountain.com/ski-wee"]

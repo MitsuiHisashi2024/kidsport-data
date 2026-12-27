@@ -1,0 +1,6 @@
+# The TT Dojo
+id = "ttdojo"
+name = "The TT Dojo"
+mode = "manual"
+linkDomains = ["ttdojo.ca"]
+pages = ["https://ttdojo.ca/kids", "https://ttdojo.ca/juniors"]

@@ -17,8 +17,11 @@
   "level": "all",
   "listingOnly": true,
   "schedule": {
-    "season": "Summer (May to August)",
-    "note": "Trains at Sunnyside Pool in South Surrey."
+    "season": "Summer (May to August)"
+  },
+  "venue": {
+    "name": "Sunnyside Pool",
+    "address": "15455 26 Avenue, Surrey, BC"
   },
   "registration": {
     "status": "unknown"
@@ -28,13 +31,11 @@
   "localized": {
     "zh-Hans": {
       "eligibility.note": "5岁起，设学游泳组。新学员需先做水平评估。",
-      "schedule.season": "夏季（5月至8月）",
-      "schedule.note": "在South Surrey的Sunnyside Pool训练。"
+      "schedule.season": "夏季（5月至8月）"
     },
     "zh-Hant": {
       "eligibility.note": "5歲起，設學游泳組。新學員需先做水平評估。",
-      "schedule.season": "夏季（5月至8月）",
-      "schedule.note": "在South Surrey的Sunnyside Pool訓練。"
+      "schedule.season": "夏季（5月至8月）"
     }
   }
 }

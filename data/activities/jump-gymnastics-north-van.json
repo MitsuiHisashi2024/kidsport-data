@@ -15,10 +15,11 @@
     "note": "Classes, camps and programs for ages 0-7."
   },
   "level": "beginner",
-  "listingOnly": true,
-  "schedule": {
-    "note": "At 120-2270 Dollarton Highway, North Vancouver."
+  "venue": {
+    "name": "Jump Gymnastics North Vancouver",
+    "address": "120-2270 Dollarton Highway, North Vancouver, BC"
   },
+  "listingOnly": true,
   "registration": {
     "status": "unknown"
   },
@@ -26,12 +27,10 @@
   "lastVerified": "2026-12-26",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "面向0–7岁，有常规课、营地和其他项目。",
-      "schedule.note": "地点：North Vancouver 120-2270 Dollarton Highway。"
+      "eligibility.note": "面向0–7岁，有常规课、营地和其他项目。"
     },
     "zh-Hant": {
-      "eligibility.note": "面向0–7歲，有常規課、營地和其他項目。",
-      "schedule.note": "地點：North Vancouver 120-2270 Dollarton Highway。"
+      "eligibility.note": "面向0–7歲，有常規課、營地和其他項目。"
     }
   }
 }

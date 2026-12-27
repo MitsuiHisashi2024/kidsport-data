@@ -1,0 +1,6 @@
+# Cypress Mountain
+id = "cypress"
+name = "Cypress Mountain"
+mode = "manual"
+linkDomains = ["cypressmountain.com"]
+pages = ["https://www.cypressmountain.com/downhill-lessons/child-youth"]

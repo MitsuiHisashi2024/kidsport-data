@@ -1,0 +1,6 @@
+# Mt Seymour
+id = "mt-seymour"
+name = "Mt Seymour"
+mode = "manual"
+linkDomains = ["mtseymour.ca"]
+pages = ["https://mtseymour.ca/winter/lessons/bear-cub-crew"]

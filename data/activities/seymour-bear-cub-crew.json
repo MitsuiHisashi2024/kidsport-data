@@ -1,0 +1,71 @@
+{
+  "_source": "mt-seymour",
+  "id": "seymour-bear-cub-crew",
+  "name": "Bear Cub Crew (Ages 5-7)",
+  "provider": {
+    "name": "Mt Seymour",
+    "type": "other",
+    "website": "https://mtseymour.ca/"
+  },
+  "sport": "skiing",
+  "city": "northVancouverDistrict",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 7,
+    "note": "Ability levels 3-5: kids should already turn and ski or ride in control on their own."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 winter",
+    "startDate": "2027-01-09",
+    "endDate": "2027-03-14",
+    "sessions": [
+      {
+        "weekday": "sat",
+        "start": "09:15",
+        "end": "11:45"
+      },
+      {
+        "weekday": "sat",
+        "start": "13:00",
+        "end": "15:30"
+      },
+      {
+        "weekday": "sun",
+        "start": "09:15",
+        "end": "11:45"
+      }
+    ],
+    "note": "10 half days on Saturdays or Sundays, with make-up days in late March."
+  },
+  "venue": {
+    "name": "Mt Seymour",
+    "address": "1700 Mt Seymour Road, North Vancouver, BC"
+  },
+  "price": {
+    "amount": 999,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "A season pass is required and extra (child add-on $199, or $179 returning)."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://mtseymour.ca/winter/lessons/bear-cub-crew"
+  },
+  "sourceURL": "https://mtseymour.ca/winter/lessons/bear-cub-crew",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "能力等级3–5：孩子需已能独立转弯、控制滑行。",
+      "schedule.season": "2026–27冬季",
+      "schedule.note": "周六或周日共10个半天，3月下旬有补课日。",
+      "price.note": "需另购季票（儿童附加$199，老会员$179）。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "能力等級3–5：孩子需已能獨立轉彎、控制滑行。",
+      "schedule.season": "2026–27冬季",
+      "schedule.note": "週六或週日共10個半天，3月下旬有補課日。",
+      "price.note": "需另購季票（兒童附加$199，舊會員$179）。"
+    }
+  }
+}

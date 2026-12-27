@@ -14,10 +14,11 @@
     "note": "Recreational classes from age 3, plus developmental and competitive streams."
   },
   "level": "all",
-  "listingOnly": true,
-  "schedule": {
-    "note": "At 98 Brigantine Drive, Coquitlam."
+  "venue": {
+    "name": "Club Aviva",
+    "address": "98 Brigantine Drive, Coquitlam, BC"
   },
+  "listingOnly": true,
   "registration": {
     "status": "unknown",
     "note": "Spring 2027 registration opens to new families on January 5."
@@ -27,12 +28,10 @@
   "localized": {
     "zh-Hans": {
       "eligibility.note": "康乐班3岁起，另有发展班和竞技班。",
-      "schedule.note": "地点：Coquitlam 98 Brigantine Drive。",
       "registration.note": "2027春季班1月5日起向新家庭开放报名。"
     },
     "zh-Hant": {
       "eligibility.note": "康樂班3歲起，另有發展班和競技班。",
-      "schedule.note": "地點：Coquitlam 98 Brigantine Drive。",
       "registration.note": "2027春季班1月5日起向新家庭開放報名。"
     }
   }

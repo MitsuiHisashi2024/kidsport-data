@@ -1,0 +1,57 @@
+{
+  "_source": "grouse",
+  "id": "grouse-ski-wee",
+  "name": "Ski Wee (Ages 3-6)",
+  "provider": {
+    "name": "Grouse Mountain",
+    "type": "other",
+    "website": "https://www.grousemountain.com/"
+  },
+  "sport": "skiing",
+  "city": "northVancouverDistrict",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 6,
+    "note": "Must be 3 and potty trained before the first lesson. Helmet included."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 winter",
+    "startDate": "2026-12-16",
+    "endDate": "2027-03-28",
+    "note": "Book half days, Wednesday to Sunday (daily over Christmas break): 9 am-12 pm or 1-4 pm. No lessons Dec 25 or Jan 1."
+  },
+  "venue": {
+    "name": "Grouse Mountain Peak Chalet",
+    "address": "6400 Nancy Greene Way, North Vancouver, BC"
+  },
+  "price": {
+    "amount": 136,
+    "currency": "CAD",
+    "unit": "session",
+    "note": "Early-bird half-day rate. Ages 5-6 add a lift ticket ($16.80) and rentals extra."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.grousemountain.com/ski-wee",
+    "note": "Book by 4 pm the day before the lesson."
+  },
+  "sourceURL": "https://www.grousemountain.com/ski-wee",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "需满3岁且已能自理如厕。含头盔。",
+      "schedule.season": "2026–27冬季",
+      "schedule.note": "按半天预订，周三至周日（圣诞假期每天开课）：上午9点–12点或下午1–4点。12月25日和1月1日停课。",
+      "price.note": "早鸟半天价。5–6岁需另付缆车票（$16.80）和装备租赁费。",
+      "registration.note": "最晚在上课前一天下午4点前预订。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "需滿3歲且已能自理如廁。含頭盔。",
+      "schedule.season": "2026–27冬季",
+      "schedule.note": "按半天預訂，週三至週日（聖誕假期每天開課）：上午9點–12點或下午1–4點。12月25日和1月1日停課。",
+      "price.note": "早鳥半天價。5–6歲需另付纜車票（$16.80）和裝備租賃費。",
+      "registration.note": "最遲在上課前一天下午4點前預訂。"
+    }
+  }
+}
