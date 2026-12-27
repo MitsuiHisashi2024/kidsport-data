@@ -1,0 +1,40 @@
+{
+  "_source": "burnaby-lacrosse",
+  "id": "burnaby-box-lacrosse",
+  "name": "Minor Box Lacrosse 2027",
+  "provider": {
+    "name": "Burnaby Minor Lacrosse Association",
+    "type": "club",
+    "website": "https://www.burnabylacrosse.com/"
+  },
+  "sport": "lacrosse",
+  "city": "burnaby",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 21,
+    "note": "Boys 5-16, girls 5-21. A no-commitment Fun Lacrosse program with all equipment provided is also offered."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027"
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.burnabylacrosse.com/",
+    "note": "Register through the club's RAMP registration page."
+  },
+  "sourceURL": "https://www.burnabylacrosse.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春季",
+      "eligibility.note": "男孩5–16岁，女孩5–21岁。另有无需长期投入的Fun Lacrosse体验课程，提供全部装备。",
+      "registration.note": "通过俱乐部的RAMP报名页面报名。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春季",
+      "eligibility.note": "男孩5–16歲，女孩5–21歲。另有無需長期投入的Fun Lacrosse體驗課程，提供全部裝備。",
+      "registration.note": "透過球會的RAMP報名頁面報名。"
+    }
+  }
+}

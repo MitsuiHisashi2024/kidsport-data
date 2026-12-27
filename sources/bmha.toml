@@ -1,0 +1,6 @@
+# Burnaby Minor Hockey Association
+id = "bmha"
+name = "Burnaby Minor Hockey Association"
+mode = "manual"
+linkDomains = ["burnabyminor.com"]
+pages = ["https://burnabyminor.com/fees/"]

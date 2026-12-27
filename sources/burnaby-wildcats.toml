@@ -1,0 +1,6 @@
+# Burnaby Wildcats Female Ice Hockey
+id = "burnaby-wildcats"
+name = "Burnaby Wildcats Female Ice Hockey"
+mode = "manual"
+linkDomains = ["burnabywildcats.ca"]
+pages = ["https://burnabywildcats.ca/registration/"]

@@ -1,0 +1,6 @@
+# Burnaby Minor Lacrosse Association
+id = "burnaby-lacrosse"
+name = "Burnaby Minor Lacrosse Association"
+mode = "manual"
+linkDomains = ["burnabylacrosse.com"]
+pages = ["https://www.burnabylacrosse.com/"]

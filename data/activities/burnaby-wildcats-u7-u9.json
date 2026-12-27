@@ -1,0 +1,74 @@
+{
+  "_source": "burnaby-wildcats",
+  "id": "burnaby-wildcats-u7-u9",
+  "name": "Girls Hockey: Junior Wildcats, U7 & U9",
+  "provider": {
+    "name": "Burnaby Wildcats Female Ice Hockey",
+    "type": "club",
+    "website": "https://burnabywildcats.ca/",
+    "email": "registrar@burnabywildcats.ca"
+  },
+  "sport": "hockey",
+  "city": "burnaby",
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 9,
+    "divisionDetails": [
+      {
+        "name": "Junior Wildcats",
+        "birthYears": [
+          2022
+        ],
+        "fee": 624
+      },
+      {
+        "name": "U7 Female",
+        "birthYears": [
+          2020,
+          2021
+        ],
+        "fee": 624
+      },
+      {
+        "name": "U9 Female",
+        "birthYears": [
+          2018,
+          2019
+        ],
+        "fee": 860
+      }
+    ],
+    "note": "Girls only; New Westminster players welcome. Junior Wildcats must be able to walk on ice."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season"
+  },
+  "price": {
+    "amount": 624,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Covers ice, referees and game jerseys; team fees are separate."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://burnabywildcats.ca/registration/",
+    "note": "The season is under way; ask the registrar about spaces or Try Girls Hockey events."
+  },
+  "sourceURL": "https://burnabywildcats.ca/registration/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "仅限女孩；欢迎新西敏球员。Junior Wildcats须能穿冰鞋在冰上行走。",
+      "schedule.season": "2026–27赛季",
+      "price.note": "含冰场、裁判和比赛球衣；球队费用另计。",
+      "registration.note": "赛季已开始，余位或女子冰球体验活动请向注册负责人咨询。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "只限女孩；歡迎新西敏球員。Junior Wildcats須能穿冰鞋在冰上行走。",
+      "schedule.season": "2026–27球季",
+      "price.note": "含冰場、裁判和比賽球衣；球隊費用另計。",
+      "registration.note": "球季已開始，餘額或女子冰球體驗活動請向註冊負責人查詢。"
+    }
+  }
+}

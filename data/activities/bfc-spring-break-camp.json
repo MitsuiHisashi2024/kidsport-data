@@ -1,0 +1,77 @@
+{
+  "_source": "burnaby-fc",
+  "id": "bfc-spring-break-camp",
+  "name": "Spring Break Recreational Camp",
+  "format": "camp",
+  "provider": {
+    "name": "Burnaby FC",
+    "type": "club",
+    "website": "https://www.burnabyfc.com/"
+  },
+  "sport": "soccer",
+  "city": "burnaby",
+  "venue": {
+    "name": "Burnaby Lake West"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 13,
+    "birthYears": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ],
+    "note": "U8-U13, born 2014-2020."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "price": {
+    "amount": 305,
+    "currency": "CAD",
+    "unit": "week",
+    "note": "$380 for the 5-day week, $305 for the 4-day Easter week."
+  },
+  "camp": {
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "upcoming",
+        "price": 380
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "upcoming",
+        "price": 305
+      }
+    ]
+  },
+  "registration": {
+    "status": "upcoming",
+    "url": "https://www.burnabyfc.com/camps-2/",
+    "note": "Registration isn't open yet; daily hours to be announced."
+  },
+  "sourceURL": "https://www.burnabyfc.com/camps-2/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春假",
+      "eligibility.note": "U8–U13，2014–2020年出生。",
+      "price.note": "5天的一周$380，复活节所在的4天一周$305。",
+      "registration.note": "尚未开放报名；每日时间待公布。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春假",
+      "eligibility.note": "U8–U13，2014–2020年出生。",
+      "price.note": "5天的一週$380，復活節所在的4天一週$305。",
+      "registration.note": "尚未開放報名；每日時間待公佈。"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "_source": "royal-soccer",
+  "id": "royal-soccer-confederation",
+  "name": "Summer Soccer Camp - Confederation",
+  "format": "camp",
+  "provider": {
+    "name": "Royal City Soccer Club",
+    "type": "club",
+    "website": "https://royalsoccer.com/",
+    "phone": "1-800-427-0536",
+    "email": "support@royalsoccer.com"
+  },
+  "sport": "soccer",
+  "city": "burnaby",
+  "venue": {
+    "name": "Confederation Park",
+    "address": "205 Beta Ave, Burnaby, BC"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 13
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Summer 2027",
+    "note": "Morning 9am–12pm or full day 9am–4pm with an afternoon swim. No camp on August 2."
+  },
+  "price": {
+    "amount": 155,
+    "currency": "CAD",
+    "unit": "week",
+    "note": "Full day $259 early bird (by March 31), then $289–$319. Morning $175 early bird, $205 regular. The week of August 3 is 4 days ($239 full day, $155 morning). Before and after care $40 a week."
+  },
+  "camp": {
+    "dayLength": "mixed",
+    "dailyStart": "09:00",
+    "dailyEnd": "16:00",
+    "extendedCare": true,
+    "weeks": [
+      {
+        "startDate": "2027-07-05",
+        "endDate": "2027-07-09",
+        "status": "upcoming",
+        "price": 175
+      },
+      {
+        "startDate": "2027-07-12",
+        "endDate": "2027-07-16",
+        "status": "upcoming",
+        "price": 175
+      },
+      {
+        "startDate": "2027-07-19",
+        "endDate": "2027-07-23",
+        "status": "upcoming",
+        "price": 175
+      },
+      {
+        "startDate": "2027-07-26",
+        "endDate": "2027-07-30",
+        "status": "upcoming",
+        "price": 175
+      },
+      {
+        "startDate": "2027-08-03",
+        "endDate": "2027-08-06",
+        "status": "upcoming",
+        "price": 155
+      },
+      {
+        "startDate": "2027-08-09",
+        "endDate": "2027-08-13",
+        "status": "upcoming",
+        "price": 175
+      },
+      {
+        "startDate": "2027-08-16",
+        "endDate": "2027-08-20",
+        "status": "upcoming",
+        "price": 175
+      },
+      {
+        "startDate": "2027-08-23",
+        "endDate": "2027-08-27",
+        "status": "upcoming",
+        "price": 175
+      },
+      {
+        "startDate": "2027-08-30",
+        "endDate": "2027-09-03",
+        "status": "upcoming",
+        "price": 175
+      }
+    ]
+  },
+  "registration": {
+    "status": "upcoming",
+    "opensOn": "2027-01-12",
+    "url": "https://royalsoccer.com/summer-camp-locations/british-columbia/burnaby/",
+    "note": "Registration is expected to open January 12."
+  },
+  "sourceURL": "https://royalsoccer.com/summer-camp-locations/british-columbia/burnaby/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年夏季",
+      "schedule.note": "上午班9am–12pm，或全天班9am–4pm（下午游泳）。8月2日停课。",
+      "price.note": "全天班早鸟价$259（3月31日前），之后$289–$319。上午班早鸟价$175，原价$205。8月3日那周只有4天（全天$239，上午$155）。课前课后托管每周$40。",
+      "registration.note": "预计1月12日开放报名。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年夏季",
+      "schedule.note": "上午班9am–12pm，或全日班9am–4pm（下午游泳）。8月2日停課。",
+      "price.note": "全日班早鳥價$259（3月31日前），之後$289–$319。上午班早鳥價$175，原價$205。8月3日那週只有4天（全日$239，上午$155）。營前營後托管每週$40。",
+      "registration.note": "預計1月12日開放報名。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Burnaby FC
+id = "burnaby-fc"
+name = "Burnaby FC"
+mode = "manual"
+linkDomains = ["burnabyfc.com"]
+pages = ["https://www.burnabyfc.com/programs/spring-soccer-2027/", "https://www.burnabyfc.com/camps-2/"]

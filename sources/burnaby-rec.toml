@@ -1,0 +1,6 @@
+# City of Burnaby Recreation (WebReg is link-only; never crawled)
+id = "burnaby-rec"
+name = "City of Burnaby Recreation"
+mode = "manual"
+linkDomains = ["burnaby.ca"]
+pages = ["https://www.burnaby.ca/recreation-and-arts/activities-and-registration/skating-lessons"]

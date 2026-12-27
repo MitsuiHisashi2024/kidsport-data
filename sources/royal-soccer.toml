@@ -4,5 +4,7 @@ name = "Royal City Soccer Club"
 mode = "manual"
 linkDomains = ["royalsoccer.com"]
 pages = [
-  "https://royalsoccer.com/summer-camp-locations/british-columbia/coquitlam/"
+  "https://royalsoccer.com/summer-camp-locations/british-columbia/coquitlam/",
+  "https://royalsoccer.com/summer-camp-locations/british-columbia/burnaby/",
+  "https://royalsoccer.com/summer-camp-locations/british-columbia/new-westminster/"
 ]

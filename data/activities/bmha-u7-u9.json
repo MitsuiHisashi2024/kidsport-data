@@ -1,0 +1,74 @@
+{
+  "_source": "bmha",
+  "id": "bmha-u7-u9",
+  "name": "Junior Bulldogs, U7 & U9 Hockey",
+  "provider": {
+    "name": "Burnaby Minor Hockey Association",
+    "type": "club",
+    "website": "https://burnabyminor.com/",
+    "email": "registrar@burnabyminor.com"
+  },
+  "sport": "hockey",
+  "city": "burnaby",
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 9,
+    "divisionDetails": [
+      {
+        "name": "Junior Bulldogs",
+        "birthYears": [
+          2022
+        ],
+        "fee": 650
+      },
+      {
+        "name": "U7",
+        "birthYears": [
+          2020,
+          2021
+        ],
+        "fee": 940
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2018,
+          2019
+        ],
+        "fee": 1025
+      }
+    ],
+    "note": "Junior Bulldogs must be able to walk on ice."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 season"
+  },
+  "price": {
+    "amount": 650,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Regular 2026-27 fees. Early bird (June 1-21) is $100 less for U7 and U9."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://burnabyminor.com/registration/",
+    "note": "The season is under way; ask the registrar about spaces. Next season's registration opens in June."
+  },
+  "sourceURL": "https://burnabyminor.com/fees/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "Junior Bulldogs须能穿冰鞋在冰上行走。",
+      "schedule.season": "2026–27赛季",
+      "price.note": "2026–27赛季常规价。U7和U9的早鸟价（6月1–21日）便宜$100。",
+      "registration.note": "赛季已开始，余位请向注册负责人咨询。下赛季于6月开放报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "Junior Bulldogs須能穿冰鞋在冰上行走。",
+      "schedule.season": "2026–27球季",
+      "price.note": "2026–27球季常規價。U7和U9的早鳥價（6月1–21日）便宜$100。",
+      "registration.note": "球季已開始，餘額請向註冊負責人查詢。下球季於6月開放報名。"
+    }
+  }
+}

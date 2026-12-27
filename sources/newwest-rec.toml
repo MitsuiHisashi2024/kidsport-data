@@ -1,0 +1,6 @@
+# City of New Westminster Recreation (PerfectMind is link-only; never crawled)
+id = "newwest-rec"
+name = "City of New Westminster Recreation"
+mode = "manual"
+linkDomains = ["newwestcity.ca", "cityofnewwestminster.perfectmind.com/23693/"]
+pages = ["https://www.newwestcity.ca/parks-recreation/recreation/skating-hockey"]

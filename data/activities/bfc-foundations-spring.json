@@ -1,0 +1,49 @@
+{
+  "_source": "burnaby-fc",
+  "id": "bfc-foundations-spring",
+  "name": "Foundations Spring League U7-U10",
+  "provider": {
+    "name": "Burnaby FC",
+    "type": "club",
+    "website": "https://www.burnabyfc.com/"
+  },
+  "sport": "soccer",
+  "city": "burnaby",
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 10,
+    "birthYears": [
+      2017,
+      2018,
+      2019,
+      2020
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "One team training and one game a week with staff coaches, April to June, ending with a jamboree."
+  },
+  "price": {
+    "currency": "CAD",
+    "note": "2027 fees aren't posted yet. New players need a club kit."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.burnabyfc.com/programs/spring-soccer-2027/"
+  },
+  "sourceURL": "https://www.burnabyfc.com/programs/spring-soccer-2027/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每周一次球队训练和一场比赛，由俱乐部教练带领，4月至6月，最后举行联欢赛。",
+      "price.note": "2027年费用尚未公布。新球员需购买俱乐部球衣。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每週一次球隊訓練和一場比賽，由球會教練帶領，4月至6月，最後舉行聯歡賽。",
+      "price.note": "2027年費用尚未公佈。新球員需購買球會球衣。"
+    }
+  }
+}

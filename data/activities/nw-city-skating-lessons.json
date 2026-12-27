@@ -1,0 +1,45 @@
+{
+  "_source": "newwest-rec",
+  "id": "nw-city-skating-lessons",
+  "name": "Learn to Skate - Preschool & Children",
+  "provider": {
+    "name": "City of New Westminster Recreation",
+    "type": "cityRec",
+    "website": "https://www.newwestcity.ca/parks-recreation/recreation/skating-hockey",
+    "phone": "604-525-5301"
+  },
+  "sport": "skating",
+  "city": "newWestminster",
+  "venue": {
+    "name": "Moody Park Arena",
+    "address": "701 Eighth Ave, New Westminster, BC"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 12,
+    "note": "Adult & Tot 2.5-4, Preschool levels 3-5, Children's levels 6-12; ice hockey and figure skating levels too."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Seasonal sets"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://cityofnewwestminster.perfectmind.com/23693/Clients/BookMe4?widgetId=f19d5162-f4c6-4835-97cf-d921891a98a4",
+    "note": "One set at a time. New skaters get a free assessment at a public skate. Helmets required (some free to borrow); skate rental extra."
+  },
+  "sourceURL": "https://www.newwestcity.ca/parks-recreation/recreation/skating-hockey",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "亲子班2.5–4岁，学前级别3–5岁，儿童级别6–12岁；另有冰球和花样滑冰课程。",
+      "schedule.season": "按季分期开课",
+      "registration.note": "每次只能报一期。新学员可在公众滑冰时段免费评估级别。须戴头盔（可免费借用部分头盔）；冰鞋租借另付。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "親子班2.5–4歲，學前級別3–5歲，兒童級別6–12歲；另有冰球和花式滑冰課程。",
+      "schedule.season": "按季分期開課",
+      "registration.note": "每次只能報一期。新學員可在公眾滑冰時段免費評估級別。須戴頭盔（可免費借用部分頭盔）；冰鞋租借另付。"
+    }
+  }
+}

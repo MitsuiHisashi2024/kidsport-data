@@ -1,0 +1,43 @@
+{
+  "_source": "burnaby-rec",
+  "id": "burnaby-city-skating-lessons",
+  "name": "Skating Lessons - Gliders & Blades",
+  "provider": {
+    "name": "City of Burnaby Recreation",
+    "type": "cityRec",
+    "website": "https://www.burnaby.ca/recreation-and-arts/activities-and-registration/skating-lessons"
+  },
+  "sport": "skating",
+  "city": "burnaby",
+  "venue": {
+    "name": "Bill Copeland, Rosemary Brown & Kensington"
+  },
+  "eligibility": {
+    "minAge": 2,
+    "maxAge": 18,
+    "note": "Parent & Tot 2-5, Gliders 3-6, Blades 6-12, Youth 12-18."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Year-round sets"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.burnaby.ca/webreg",
+    "note": "Residents register 30 days before a set starts (non-residents 27 days), at 10am. One set at a time; free helmet rental."
+  },
+  "sourceURL": "https://www.burnaby.ca/recreation-and-arts/activities-and-registration/skating-lessons",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "亲子班2–5岁，Gliders 3–6岁，Blades 6–12岁，青少年12–18岁。",
+      "schedule.season": "全年分期开课",
+      "registration.note": "居民在每期开课前30天上午10点报名（非居民27天）。每次只能报一期；头盔免费租借。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "親子班2–5歲，Gliders 3–6歲，Blades 6–12歲，青少年12–18歲。",
+      "schedule.season": "全年分期開課",
+      "registration.note": "居民在每期開課前30天上午10點報名（非居民27天）。每次只能報一期；頭盔免費借用。"
+    }
+  }
+}

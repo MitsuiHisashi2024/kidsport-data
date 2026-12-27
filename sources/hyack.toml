@@ -1,0 +1,6 @@
+# Hyack Swim Club
+id = "hyack"
+name = "Hyack Swim Club"
+mode = "manual"
+linkDomains = ["hyack.com"]
+pages = ["https://www.hyack.com/program-info"]

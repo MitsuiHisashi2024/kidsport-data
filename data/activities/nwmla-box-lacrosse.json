@@ -1,0 +1,102 @@
+{
+  "_source": "nwmla",
+  "id": "nwmla-box-lacrosse",
+  "name": "Minor Box Lacrosse 2027",
+  "provider": {
+    "name": "New Westminster Minor Lacrosse Association",
+    "type": "club",
+    "website": "https://minorbellies.com/",
+    "email": "registrar@minorbellies.com"
+  },
+  "sport": "lacrosse",
+  "city": "newWestminster",
+  "venue": {
+    "name": "Queen's Park Arena & Moody Park Arena"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 16,
+    "divisionDetails": [
+      {
+        "name": "U7",
+        "birthYears": [
+          2021,
+          2022
+        ],
+        "fee": 160
+      },
+      {
+        "name": "U9",
+        "birthYears": [
+          2019,
+          2020
+        ],
+        "fee": 205
+      },
+      {
+        "name": "U11",
+        "birthYears": [
+          2017,
+          2018
+        ],
+        "fee": 280
+      },
+      {
+        "name": "U13",
+        "birthYears": [
+          2015,
+          2016
+        ],
+        "fee": 295
+      },
+      {
+        "name": "U15",
+        "birthYears": [
+          2013,
+          2014
+        ],
+        "fee": 330
+      },
+      {
+        "name": "U17",
+        "birthYears": [
+          2011,
+          2012
+        ],
+        "fee": 345
+      }
+    ],
+    "residency": "New Westminster residents; new players show two proofs of address."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "March to July; practices and games usually start the second week of April. Skill clinics for ages 4-10 in February and March."
+  },
+  "price": {
+    "amount": 160,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Regular price January 5 to March 1 (shown). Early bird until January 4 is $55 less; after March 1 it's $55 more. BC Lacrosse fee is paid separately."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://minorbellies.com/box-registration-for-2027-now-open/"
+  },
+  "sourceURL": "https://minorbellies.com/box-registration-fees/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.residency": "限新西敏居民；新球员需提供两份地址证明。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "3月至7月；训练和比赛通常在4月第二周开始。2月和3月有4–10岁的技术训练班。",
+      "price.note": "显示的是1月5日至3月1日的常规价。1月4日前早鸟价便宜$55；3月1日后贵$55。BC Lacrosse会费另付。"
+    },
+    "zh-Hant": {
+      "eligibility.residency": "限新西敏居民；新球員需提供兩份地址證明。",
+      "schedule.season": "2027年春季",
+      "schedule.note": "3月至7月；練習和比賽通常在4月第二週開始。2月和3月有4–10歲的技術訓練班。",
+      "price.note": "顯示的是1月5日至3月1日的常規價。1月4日前早鳥價便宜$55；3月1日後貴$55。BC Lacrosse會費另付。"
+    }
+  }
+}

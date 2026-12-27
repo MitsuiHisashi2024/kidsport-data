@@ -1,0 +1,6 @@
+# New Westminster Minor Lacrosse Association
+id = "nwmla"
+name = "New Westminster Minor Lacrosse Association"
+mode = "manual"
+linkDomains = ["minorbellies.com"]
+pages = ["https://minorbellies.com/box-registration-fees/", "https://minorbellies.com/box-lacrosse-information/"]

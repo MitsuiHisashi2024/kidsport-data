@@ -1,0 +1,62 @@
+{
+  "_source": "burnaby-fc",
+  "id": "bfc-cascadia-u11-u13",
+  "name": "Spring Cascadia League U11-U13",
+  "provider": {
+    "name": "Burnaby FC",
+    "type": "club",
+    "website": "https://www.burnabyfc.com/"
+  },
+  "sport": "soccer",
+  "city": "burnaby",
+  "eligibility": {
+    "minAge": 11,
+    "maxAge": 13,
+    "divisionDetails": [
+      {
+        "name": "U11 (2016)",
+        "birthYears": [
+          2016
+        ],
+        "fee": 195
+      },
+      {
+        "name": "U12-U13 (2014-2015)",
+        "birthYears": [
+          2014,
+          2015
+        ],
+        "fee": 250
+      }
+    ]
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring 2027",
+    "note": "One weeknight practice and one game a week, April to June. Boys play Saturdays, girls Sundays; games across the Lower Mainland."
+  },
+  "price": {
+    "amount": 195,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "$195 for U11, $250 for U12-U13. New players add $75 for a kit."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.burnabyfc.com/programs/spring-soccer-2027/"
+  },
+  "sourceURL": "https://www.burnabyfc.com/programs/spring-soccer-2027/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每周一个工作日晚上训练、一场比赛，4月至6月。男孩周六比赛，女孩周日比赛；比赛遍及低陆平原。",
+      "price.note": "U11 $195，U12–U13 $250。新球员另加$75球衣费。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春季",
+      "schedule.note": "每週一個平日晚上練習、一場比賽，4月至6月。男孩週六比賽，女孩週日比賽；比賽遍及低陸平原。",
+      "price.note": "U11 $195，U12–U13 $250。新球員另加$75球衣費。"
+    }
+  }
+}

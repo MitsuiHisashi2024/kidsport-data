@@ -1,0 +1,48 @@
+{
+  "_source": "hyack",
+  "id": "hyack-grassroots",
+  "name": "Grassroots 1 Pre-Competitive Swim",
+  "provider": {
+    "name": "Hyack Swim Club",
+    "type": "club",
+    "website": "https://www.hyack.com/",
+    "phone": "604-461-0550"
+  },
+  "sport": "swimming",
+  "city": "newWestminster",
+  "venue": {
+    "name": "təməsew̓txʷ Aquatic and Community Centre",
+    "address": "65 E Sixth Ave, New Westminster, BC"
+  },
+  "eligibility": {
+    "minAge": 7,
+    "maxAge": 8,
+    "note": "For new swimmers who can swim a length unaided (Swimmer 6 or Hyack Swim Academy Stage 3). Placement by assessment."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27 season",
+    "note": "Two practices a week."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.hyack.com/program-info",
+    "note": "New swimmers join during the season when space allows; call the office to book an assessment and a free trial day."
+  },
+  "sourceURL": "https://www.hyack.com/program-info",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "适合能独立游完一个泳池长度的新队员（Swimmer 6或Hyack Swim Academy第3阶段）。经评估后分组。",
+      "schedule.season": "2026–27赛季",
+      "schedule.note": "每周训练两次。",
+      "registration.note": "赛季中有空位即可加入；请致电办公室预约评估和免费试训日。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "適合能獨立游完一個泳池長度的新隊員（Swimmer 6或Hyack Swim Academy第3階段）。經評估後分組。",
+      "schedule.season": "2026–27球季",
+      "schedule.note": "每週練習兩次。",
+      "registration.note": "球季中有空位即可加入；請致電辦公室預約評估和免費試訓日。"
+    }
+  }
+}
