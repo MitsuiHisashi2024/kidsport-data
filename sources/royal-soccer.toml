@@ -1,0 +1,8 @@
+# Royal City Soccer Club (summer camps)
+id = "royal-soccer"
+name = "Royal City Soccer Club"
+mode = "manual"
+linkDomains = ["royalsoccer.com"]
+pages = [
+  "https://royalsoccer.com/summer-camp-locations/british-columbia/coquitlam/"
+]

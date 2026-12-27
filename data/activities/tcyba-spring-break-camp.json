@@ -1,0 +1,55 @@
+{
+  "_source": "tcyba",
+  "id": "tcyba-spring-break-camp",
+  "name": "Spring Break Basketball Camp",
+  "format": "camp",
+  "provider": {
+    "name": "Tri-City Youth Basketball Association",
+    "type": "club",
+    "website": "https://www.tcyba.org/"
+  },
+  "sport": "basketball",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Pinetree Community Centre",
+    "address": "1260 Pinetree Way, Coquitlam, BC"
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "camp": {
+    "dayLength": "full",
+    "dailyStart": "08:30",
+    "dailyEnd": "15:00",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "upcoming"
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "upcoming"
+      }
+    ]
+  },
+  "registration": {
+    "status": "upcoming",
+    "url": "https://www.tcyba.org/camps-clinics-academies",
+    "note": "Ages and fees aren't posted yet."
+  },
+  "sourceURL": "https://www.tcyba.org/event-details-registration/spring-break-camp-week-1-2",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春假",
+      "registration.note": "年龄和费用尚未公布。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春假",
+      "registration.note": "年齡和費用尚未公佈。"
+    }
+  }
+}

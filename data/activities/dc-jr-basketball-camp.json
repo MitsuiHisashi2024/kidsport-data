@@ -1,0 +1,62 @@
+{
+  "_source": "douglas-college",
+  "id": "dc-jr-basketball-camp",
+  "name": "Jr. Basketball Spring Break Camp",
+  "format": "camp",
+  "provider": {
+    "name": "Douglas College Continuing Education",
+    "type": "other",
+    "website": "https://www.douglascollege.ca/programs-and-courses/career-development/continuing-education/athletics-and-recreation/youth-camps-and-programs/spring-break-child-and-youth-camps",
+    "phone": "604-527-5680",
+    "email": "youthcamps@douglascollege.ca"
+  },
+  "sport": "basketball",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Pinetree Community Centre",
+    "address": "1260 Pinetree Way, Coquitlam, BC"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 9
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "price": {
+    "amount": 180,
+    "currency": "CAD",
+    "unit": "week"
+  },
+  "camp": {
+    "dayLength": "half",
+    "dailyStart": "09:00",
+    "dailyEnd": "12:00",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "upcoming",
+        "price": 180
+      }
+    ]
+  },
+  "registration": {
+    "status": "upcoming",
+    "url": "https://www.douglascollege.ca/programs-and-courses/career-development/continuing-education/athletics-and-recreation/youth-camps-and-programs/spring-break-child-and-youth-camps",
+    "note": "Registration opens in January."
+  },
+  "sourceURL": "https://www.douglascollege.ca/programs-and-courses/career-development/continuing-education/athletics-and-recreation/youth-camps-and-programs/spring-break-child-and-youth-camps",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春假",
+      "registration.note": "1月开放报名。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春假",
+      "registration.note": "1月開放報名。"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "_source": "poco-rec",
+  "id": "poco-city-sports-skills-spring-camp",
+  "name": "Sports Skills Camp - Spring Break",
+  "format": "camp",
+  "provider": {
+    "name": "City of Port Coquitlam Recreation",
+    "type": "cityRec",
+    "website": "https://www.portcoquitlam.ca/recreation-parks/leisure-guide",
+    "phone": "604-927-7529"
+  },
+  "sport": "multiSport",
+  "city": "portCoquitlam",
+  "venue": {
+    "name": "Port Coquitlam Community Centre",
+    "address": "2150 Wilson Ave, Port Coquitlam, BC"
+  },
+  "eligibility": {
+    "minAge": 7,
+    "maxAge": 10
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027",
+    "note": "Soccer, badminton, volleyball, basketball and more, plus games and swimming."
+  },
+  "price": {
+    "amount": 212,
+    "currency": "CAD",
+    "unit": "week"
+  },
+  "camp": {
+    "dayLength": "full",
+    "dailyStart": "08:30",
+    "dailyEnd": "15:00",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "unknown",
+        "price": 212
+      }
+    ]
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://anc.ca.apm.activecommunities.com/cityofportcoquitlam/activity/search?onlineSiteId=0&activity_select_param=0&activity_keyword=sports%20skills%20camp&viewMode=list",
+    "note": "Registration opened in November; check spaces on the city site. Program #136873."
+  },
+  "sourceURL": "https://www.portcoquitlam.ca/media/file/cityofpocowinter27leisureguide2",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春假",
+      "schedule.note": "足球、羽毛球、排球、篮球等，另有游戏和游泳。",
+      "registration.note": "11月已开放报名，余位请在市政府网站查询。课程编号136873。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春假",
+      "schedule.note": "足球、羽毛球、排球、籃球等，另有遊戲和游泳。",
+      "registration.note": "11月已開放報名，餘額請到市政府網站查詢。課程編號136873。"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Douglas College Continuing Education (youth camps)
+id = "douglas-college"
+name = "Douglas College Continuing Education"
+mode = "manual"
+linkDomains = ["douglascollege.ca"]
+pages = [
+  "https://www.douglascollege.ca/programs-and-courses/career-development/continuing-education/athletics-and-recreation/youth-camps-and-programs/spring-break-child-and-youth-camps"
+]

@@ -1,0 +1,83 @@
+{
+  "_source": "cmfsc",
+  "id": "cmfsc-spring-break-camp",
+  "name": "Spring Break Player Camp",
+  "format": "camp",
+  "provider": {
+    "name": "Coquitlam Metro-Ford Soccer Club",
+    "type": "club",
+    "website": "https://cmfsc.ca/"
+  },
+  "sport": "soccer",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Town Centre Park"
+  },
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 14,
+    "birthYears": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "note": "Boys and girls born 2013–2022 (U6–U15), all levels."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "price": {
+    "amount": 180,
+    "currency": "CAD",
+    "unit": "week",
+    "note": "$206.25 for the 5-day week, $180 for the 4-day Easter week. Camp shirt included."
+  },
+  "camp": {
+    "dayLength": "half",
+    "dailyStart": "09:00",
+    "dailyEnd": "11:30",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "open",
+        "price": 206.25
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "open",
+        "price": 180
+      }
+    ]
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://cmfsc.ca/programs/camps",
+    "note": "Register on the club's Power Up system. A goalkeeper camp (born 2010–2018) runs March 22–25, 9–11:30am, $180."
+  },
+  "sourceURL": "https://cmfsc.ca/programs/camps",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年春假",
+      "eligibility.note": "2013–2022年出生的男孩和女孩（U6–U15），不限水平。",
+      "price.note": "5天的一周$206.25，复活节所在的4天一周$180。含营地T恤。",
+      "registration.note": "通过俱乐部的Power Up系统报名。另有守门员营（2010–2018年出生），3月22–25日上午9–11:30，$180。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年春假",
+      "eligibility.note": "2013–2022年出生的男孩和女孩（U6–U15），不限程度。",
+      "price.note": "5天的一週$206.25，復活節所在的4天一週$180。含營地T恤。",
+      "registration.note": "透過球會的Power Up系統報名。另有守門員營（2010–2018年出生），3月22–25日上午9–11:30，$180。"
+    }
+  }
+}
