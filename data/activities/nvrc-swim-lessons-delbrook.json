@@ -1,0 +1,55 @@
+{
+  "_source": "nvrc",
+  "id": "nvrc-swim-lessons-delbrook",
+  "name": "Swim Lessons (6-12 yrs) - Delbrook",
+  "provider": {
+    "name": "North Vancouver Recreation & Culture",
+    "type": "cityRec",
+    "website": "https://www.nvrc.ca/"
+  },
+  "sport": "swimming",
+  "city": "northVancouverDistrict",
+  "venue": {
+    "name": "Delbrook Community Recreation Centre"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 12,
+    "note": "Swimmer levels 1-6; finish the level below first. Free swim assessments during public swims."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-10",
+    "note": "Swimmer 2 and Swimmer 5 classes on weekends."
+  },
+  "price": {
+    "amount": 54,
+    "currency": "CAD",
+    "note": "About $54-$101 per set, depending on level."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.nvrc.ca/programs-memberships/find-program",
+    "note": "Full classes have a waitlist in the portal."
+  },
+  "sourceURL": "https://www.nvrc.ca/programs-memberships/find-program/swimmer-4-6-12yrs",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "Swimmer 1–6级；须先完成下一级。公众游泳时段可免费评估。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "周末有Swimmer 2和Swimmer 5级课程。",
+      "price.note": "视级别每期约$54–$101。",
+      "registration.note": "满额课程可在系统中登记候补。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "Swimmer 1–6級；須先完成下一級。公眾游泳時段可免費評估。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "週末有Swimmer 2和Swimmer 5級課程。",
+      "price.note": "視級別每期約$54–$101。",
+      "registration.note": "滿額課程可在系統中登記候補。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# City of Richmond Aquatics
+id = "richmond-aquatics"
+name = "City of Richmond Aquatics"
+mode = "manual"
+linkDomains = ["richmond.ca"]
+pages = ["https://www.richmond.ca/parks-recreation/about/about/programs.htm"]

@@ -1,0 +1,44 @@
+{
+  "_source": "richmond-aquatics",
+  "id": "richmond-swim-lessons",
+  "name": "Swim Lessons - Preschool & Children",
+  "provider": {
+    "name": "City of Richmond Aquatics",
+    "type": "cityRec",
+    "website": "https://www.richmond.ca/parks-recreation/about/about/programs.htm",
+    "phone": "604-276-4300"
+  },
+  "sport": "swimming",
+  "city": "richmond",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 12,
+    "note": "Lifesaving Society Swim for Life levels: Octopus and up for preschoolers, Swimmer 1 and up for children. Adapted lessons too."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "note": "Classes at Minoru Centre for Active Living and Watermania; 30-60 minutes depending on level."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.richmond.ca/parks-recreation/registration.htm",
+    "note": "New to Richmond lessons? Bring your child for a placement evaluation or show their last report card."
+  },
+  "sourceURL": "https://www.richmond.ca/parks-recreation/about/about/programs.htm",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "加拿大救生协会Swim for Life级别：学前从Octopus开始，儿童从Swimmer 1开始。另有适应性课程。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "在Minoru Centre for Active Living和Watermania上课；视级别每节30–60分钟。",
+      "registration.note": "首次在列治文上课？请带孩子做分级评估，或出示最近的成绩单。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "加拿大救生協會Swim for Life級別：學前從Octopus開始，兒童從Swimmer 1開始。另有適應性課程。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "在Minoru Centre for Active Living和Watermania上課；視級別每節30–60分鐘。",
+      "registration.note": "首次在列治文上課？請帶孩子做分級評估，或出示最近的成績表。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Born2Grind Athletics
+id = "born2grind"
+name = "Born2Grind Athletics"
+mode = "manual"
+linkDomains = ["born2grindathletics.com"]
+pages = ["https://born2grindathletics.com/"]

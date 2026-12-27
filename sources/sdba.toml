@@ -1,0 +1,6 @@
+# South Delta Basketball Association
+id = "sdba"
+name = "South Delta Basketball Association"
+mode = "manual"
+linkDomains = ["southdeltabasketball.org"]
+pages = ["https://www.southdeltabasketball.org/"]

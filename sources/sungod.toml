@@ -1,0 +1,6 @@
+# Delta Sungod Swim Club
+id = "sungod"
+name = "Delta Sungod Swim Club"
+mode = "manual"
+linkDomains = ["teamsungod.ca"]
+pages = ["https://www.teamsungod.ca/training-schedule"]

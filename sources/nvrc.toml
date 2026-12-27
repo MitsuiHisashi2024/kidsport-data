@@ -3,4 +3,4 @@ id = "nvrc"
 name = "North Vancouver Recreation & Culture"
 mode = "manual"
 linkDomains = ["nvrc.ca"]
-pages = ["https://www.nvrc.ca/programs-memberships/find-program/skate-1-6-12yrs-3"]
+pages = ["https://www.nvrc.ca/programs-memberships/find-program/skate-1-6-12yrs-3", "https://www.nvrc.ca/programs-memberships/find-program/swimmer-4-6-12yrs"]

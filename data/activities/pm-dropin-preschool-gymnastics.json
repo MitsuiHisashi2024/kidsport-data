@@ -1,0 +1,45 @@
+{
+  "_source": "port-moody-rec",
+  "id": "pm-dropin-preschool-gymnastics",
+  "name": "Drop-in Gymnastics - Preschool",
+  "format": "dropIn",
+  "provider": {
+    "name": "City of Port Moody Recreation",
+    "type": "cityRec",
+    "website": "https://www.portmoody.ca/parks-recreation-and-environment/recreation/early-years-recreation/"
+  },
+  "sport": "gymnastics",
+  "city": "portMoody",
+  "venue": {
+    "name": "Port Moody Recreation Complex"
+  },
+  "eligibility": {
+    "minAge": 1,
+    "maxAge": 5,
+    "note": "Ages 18 months to 5 years."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Year-round",
+    "note": "See the city's live drop-in schedule for times."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.portmoody.ca/parks-recreation-and-environment/recreation/early-years-recreation/",
+    "note": "Included with Recreation Complex admission. Booking (opens 25 hours ahead) is recommended."
+  },
+  "sourceURL": "https://www.portmoody.ca/parks-recreation-and-environment/recreation/early-years-recreation/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "18个月至5岁。",
+      "schedule.season": "全年",
+      "registration.note": "含在Recreation Complex入场费内。建议提前预约（开课前25小时开放）。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "18個月至5歲。",
+      "schedule.season": "全年",
+      "registration.note": "含在Recreation Complex入場費內。建議提前預約（開課前25小時開放）。"
+    }
+  }
+}

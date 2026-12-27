@@ -5,5 +5,6 @@ mode = "manual"  # auto: crawled daily + AI extraction; manual: change-monitored
 linkDomains = ["portmoody.ca"]  # official domains allowed for website / registration links
 referenceDomains = ["vankidscalendar.ca"]  # extra domains allowed only for sourceURL
 pages = [
-  "https://vankidscalendar.ca/port-moody/sports"
+  "https://vankidscalendar.ca/port-moody/sports",
+  "https://www.portmoody.ca/parks-recreation-and-environment/recreation/early-years-recreation/"
 ]

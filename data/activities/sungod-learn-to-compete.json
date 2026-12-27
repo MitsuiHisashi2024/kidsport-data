@@ -1,0 +1,50 @@
+{
+  "_source": "sungod",
+  "id": "sungod-learn-to-compete",
+  "name": "Learn to Compete (11 & Under)",
+  "provider": {
+    "name": "Delta Sungod Swim Club",
+    "type": "club",
+    "website": "https://www.teamsungod.ca/",
+    "email": "headcoach@teamsungod.ca"
+  },
+  "sport": "swimming",
+  "city": "delta",
+  "venue": {
+    "name": "Sungod Recreation Centre",
+    "address": "7815 112 St, Delta, BC"
+  },
+  "eligibility": {
+    "minAge": 6,
+    "maxAge": 11,
+    "note": "Must swim 2 x 15m and be comfortable in deep water. Every new swimmer is assessed first; younger kids may start in Mini Dragons."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27 season",
+    "startDate": "2026-09-21",
+    "endDate": "2027-07-31",
+    "note": "Learn to Compete White: two sessions a week, 4:00-5:15pm. An Intro group meets once a week."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.teamsungod.ca/training-schedule",
+    "note": "Email the head coach to book an assessment."
+  },
+  "sourceURL": "https://www.teamsungod.ca/training-schedule",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "须能游2×15米并适应深水。所有新队员须先评估；年纪较小的孩子可能从Mini Dragons开始。",
+      "schedule.season": "2026–27赛季",
+      "schedule.note": "Learn to Compete White：每周两次，16:00–17:15。Intro组每周一次。",
+      "registration.note": "请电邮总教练预约评估。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "須能游2×15米並適應深水。所有新隊員須先評估；年紀較小的孩子可能從Mini Dragons開始。",
+      "schedule.season": "2026–27球季",
+      "schedule.note": "Learn to Compete White：每週兩次，16:00–17:15。Intro組每週一次。",
+      "registration.note": "請電郵總教練預約評估。"
+    }
+  }
+}

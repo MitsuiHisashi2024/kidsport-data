@@ -1,0 +1,46 @@
+{
+  "_source": "sdba",
+  "id": "sdba-house-league",
+  "name": "Youth Basketball League (Grades 2-12)",
+  "provider": {
+    "name": "South Delta Basketball Association",
+    "type": "club",
+    "website": "https://www.southdeltabasketball.org/"
+  },
+  "sport": "basketball",
+  "city": "delta",
+  "eligibility": {
+    "minAge": 7,
+    "maxAge": 17,
+    "grades": "Grades 2-12",
+    "note": "Six age divisions for Ladner and Tsawwassen kids. Skills sessions for Grades 6-8 ($40 each) and Pro-D Day camps too."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "2026-27 fall/winter",
+    "note": "Practices and games in Ladner and Tsawwassen."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.southdeltabasketball.org/",
+    "note": "Spots are limited."
+  },
+  "sourceURL": "https://www.southdeltabasketball.org/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.grades": "2–12年级",
+      "eligibility.note": "为Ladner和Tsawwassen孩子设六个年龄组。另有6–8年级技术课（每次$40）和Pro-D日营地。",
+      "schedule.season": "2026–27秋冬季",
+      "schedule.note": "训练和比赛在Ladner和Tsawwassen。",
+      "registration.note": "名额有限。"
+    },
+    "zh-Hant": {
+      "eligibility.grades": "2–12年級",
+      "eligibility.note": "為Ladner和Tsawwassen孩子設六個年齡組。另有6–8年級技術課（每次$40）和Pro-D日營地。",
+      "schedule.season": "2026–27秋冬季",
+      "schedule.note": "練習和比賽在Ladner和Tsawwassen。",
+      "registration.note": "名額有限。"
+    }
+  }
+}

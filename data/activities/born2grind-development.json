@@ -1,0 +1,43 @@
+{
+  "_source": "born2grind",
+  "id": "born2grind-development",
+  "name": "Development Program (Grades 3-7)",
+  "provider": {
+    "name": "Born2Grind Athletics",
+    "type": "club",
+    "website": "https://born2grindathletics.com/"
+  },
+  "sport": "basketball",
+  "city": "mapleRidge",
+  "eligibility": {
+    "minAge": 8,
+    "maxAge": 13,
+    "grades": "Grades 3-7",
+    "note": "Serves Maple Ridge and Pitt Meadows. U10-U18 development and club teams by tryout."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027"
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://born2grindathletics.com/",
+    "note": "Contact the club for dates, location and fees."
+  },
+  "sourceURL": "https://born2grindathletics.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.grades": "3–7年级",
+      "eligibility.note": "服务枫树岭和匹特草原。U10–U18发展队和俱乐部队需选拔。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "日期、地点和费用请联系俱乐部。"
+    },
+    "zh-Hant": {
+      "eligibility.grades": "3–7年級",
+      "eligibility.note": "服務楓樹嶺和匹特草原。U10–U18發展隊和球會隊需選拔。",
+      "schedule.season": "2027年冬季",
+      "registration.note": "日期、地點和費用請聯絡球會。"
+    }
+  }
+}
