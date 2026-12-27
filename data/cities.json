@@ -4,121 +4,209 @@
       "id": "coquitlam",
       "name": "Coquitlam",
       "region": "Tri-Cities",
-      "schoolDistrict": "sd43"
+      "schoolDistrict": "sd43",
+      "neighbors": [
+        "portCoquitlam",
+        "portMoody",
+        "burnaby",
+        "newWestminster"
+      ]
     },
     {
       "id": "portCoquitlam",
       "name": "Port Coquitlam",
       "region": "Tri-Cities",
-      "schoolDistrict": "sd43"
+      "schoolDistrict": "sd43",
+      "neighbors": [
+        "coquitlam",
+        "portMoody",
+        "pittMeadows"
+      ]
     },
     {
       "id": "portMoody",
       "name": "Port Moody",
       "region": "Tri-Cities",
-      "schoolDistrict": "sd43"
+      "schoolDistrict": "sd43",
+      "neighbors": [
+        "coquitlam",
+        "portCoquitlam",
+        "burnaby"
+      ]
     },
     {
       "id": "anmore",
       "name": "Anmore",
       "region": "Tri-Cities",
-      "schoolDistrict": "sd43"
+      "schoolDistrict": "sd43",
+      "neighbors": [
+        "portMoody",
+        "coquitlam"
+      ]
     },
     {
       "id": "belcarra",
       "name": "Belcarra",
       "region": "Tri-Cities",
-      "schoolDistrict": "sd43"
+      "schoolDistrict": "sd43",
+      "neighbors": [
+        "portMoody",
+        "coquitlam"
+      ]
     },
     {
       "id": "vancouver",
       "name": "Vancouver",
       "region": "Vancouver",
-      "schoolDistrict": "sd39"
+      "schoolDistrict": "sd39",
+      "neighbors": [
+        "burnaby",
+        "richmond"
+      ]
     },
     {
       "id": "burnaby",
       "name": "Burnaby",
       "region": "Burnaby & New Westminster",
-      "schoolDistrict": "sd41"
+      "schoolDistrict": "sd41",
+      "neighbors": [
+        "vancouver",
+        "newWestminster",
+        "coquitlam",
+        "portMoody"
+      ]
     },
     {
       "id": "newWestminster",
       "name": "New Westminster",
       "region": "Burnaby & New Westminster",
-      "schoolDistrict": "sd40"
+      "schoolDistrict": "sd40",
+      "neighbors": [
+        "burnaby",
+        "coquitlam",
+        "surrey"
+      ]
     },
     {
       "id": "northVancouverCity",
       "name": "North Vancouver (City)",
       "region": "North Shore",
-      "schoolDistrict": "sd44"
+      "schoolDistrict": "sd44",
+      "neighbors": [
+        "northVancouverDistrict",
+        "westVancouver"
+      ]
     },
     {
       "id": "northVancouverDistrict",
       "name": "North Vancouver (District)",
       "region": "North Shore",
-      "schoolDistrict": "sd44"
+      "schoolDistrict": "sd44",
+      "neighbors": [
+        "northVancouverCity",
+        "westVancouver"
+      ]
     },
     {
       "id": "westVancouver",
       "name": "West Vancouver",
       "region": "North Shore",
-      "schoolDistrict": "sd45"
+      "schoolDistrict": "sd45",
+      "neighbors": [
+        "northVancouverDistrict",
+        "northVancouverCity"
+      ]
     },
     {
       "id": "bowenIsland",
       "name": "Bowen Island",
       "region": "North Shore",
-      "schoolDistrict": "sd45"
+      "schoolDistrict": "sd45",
+      "neighbors": [
+        "westVancouver"
+      ]
     },
     {
       "id": "richmond",
       "name": "Richmond",
       "region": "Richmond & Delta",
-      "schoolDistrict": "sd38"
+      "schoolDistrict": "sd38",
+      "neighbors": [
+        "vancouver",
+        "delta"
+      ]
     },
     {
       "id": "delta",
       "name": "Delta",
       "region": "Richmond & Delta",
-      "schoolDistrict": "sd37"
+      "schoolDistrict": "sd37",
+      "neighbors": [
+        "richmond",
+        "surrey"
+      ]
     },
     {
       "id": "surrey",
       "name": "Surrey",
       "region": "Surrey, White Rock & Langley",
-      "schoolDistrict": "sd36"
+      "schoolDistrict": "sd36",
+      "neighbors": [
+        "whiteRock",
+        "delta",
+        "langleyCity",
+        "langleyTownship",
+        "newWestminster"
+      ]
     },
     {
       "id": "whiteRock",
       "name": "White Rock",
       "region": "Surrey, White Rock & Langley",
-      "schoolDistrict": "sd36"
+      "schoolDistrict": "sd36",
+      "neighbors": [
+        "surrey"
+      ]
     },
     {
       "id": "langleyCity",
       "name": "Langley (City)",
       "region": "Surrey, White Rock & Langley",
-      "schoolDistrict": "sd35"
+      "schoolDistrict": "sd35",
+      "neighbors": [
+        "langleyTownship",
+        "surrey"
+      ]
     },
     {
       "id": "langleyTownship",
       "name": "Langley (Township)",
       "region": "Surrey, White Rock & Langley",
-      "schoolDistrict": "sd35"
+      "schoolDistrict": "sd35",
+      "neighbors": [
+        "langleyCity",
+        "surrey"
+      ]
     },
     {
       "id": "mapleRidge",
       "name": "Maple Ridge",
       "region": "Maple Ridge & Pitt Meadows",
-      "schoolDistrict": "sd42"
+      "schoolDistrict": "sd42",
+      "neighbors": [
+        "pittMeadows",
+        "portCoquitlam"
+      ]
     },
     {
       "id": "pittMeadows",
       "name": "Pitt Meadows",
       "region": "Maple Ridge & Pitt Meadows",
-      "schoolDistrict": "sd42"
+      "schoolDistrict": "sd42",
+      "neighbors": [
+        "mapleRidge",
+        "portCoquitlam"
+      ]
     }
   ]
 }

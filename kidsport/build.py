@@ -105,6 +105,9 @@ def build_feed(today: dt.date, previous: dict | None = None, allow_drop: frozens
         activities.append({k: v for k, v in record.items() if not k.startswith("_")})
 
     for city in cities:
+        for neighbor in city.get("neighbors", []):
+            if neighbor not in city_ids or neighbor == city["id"]:
+                problems.append(f"city {city['id']}: neighbor '{neighbor}' is not another known city")
         if "schoolDistrict" in city and city["schoolDistrict"] not in district_ids:
             problems.append(f"city {city['id']}: school district '{city['schoolDistrict']}' is not in {BREAKS_FILE.name}")
     breaks = [{"district": d["id"], "districtName": d["name"], **b} for d in districts for b in d["breaks"]

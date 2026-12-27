@@ -53,6 +53,14 @@
           },
           "schoolDistrict": {
             "$ref": "#/$defs/id"
+          },
+          "neighbors": {
+            "description": "Nearby cities whose programs apps suggest when a family's own cities have nothing for a sport. One level only.",
+            "type": "array",
+            "maxItems": 8,
+            "items": {
+              "$ref": "#/$defs/id"
+            }
           }
         }
       }
