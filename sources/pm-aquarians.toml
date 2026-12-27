@@ -1,0 +1,6 @@
+# Port Moody Aquarians. Listing-only: name, sport, ages and official site from search results;
+# no page is monitored.
+id = "pm-aquarians"
+name = "Port Moody Aquarians"
+mode = "manual"
+linkDomains = ["portmoodyaquarians.ca"]

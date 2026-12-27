@@ -1,0 +1,39 @@
+{
+  "_source": "club-aviva",
+  "id": "club-aviva-recreational",
+  "name": "Recreational Gymnastics & Trampoline",
+  "provider": {
+    "name": "Club Aviva",
+    "type": "club",
+    "website": "https://clubaviva.ca/"
+  },
+  "sport": "gymnastics",
+  "city": "coquitlam",
+  "eligibility": {
+    "minAge": 3,
+    "note": "Recreational classes from age 3, plus developmental and competitive streams."
+  },
+  "level": "all",
+  "listingOnly": true,
+  "schedule": {
+    "note": "At 98 Brigantine Drive, Coquitlam."
+  },
+  "registration": {
+    "status": "unknown",
+    "note": "Spring 2027 registration opens to new families on January 5."
+  },
+  "sourceURL": "https://clubaviva.ca/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "康乐班3岁起，另有发展班和竞技班。",
+      "schedule.note": "地点：Coquitlam 98 Brigantine Drive。",
+      "registration.note": "2027春季班1月5日起向新家庭开放报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "康樂班3歲起，另有發展班和競技班。",
+      "schedule.note": "地點：Coquitlam 98 Brigantine Drive。",
+      "registration.note": "2027春季班1月5日起向新家庭開放報名。"
+    }
+  }
+}

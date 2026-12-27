@@ -260,6 +260,16 @@ class CampRuleTests(unittest.TestCase):
             with self.subTest(weeks=weeks):
                 self.assertTrue(self.problems(camp(weeks=weeks)))
 
+    def test_listing_only_carries_just_the_basics(self):
+        basic = record(listingOnly=True, registration={"status": "unknown"})
+        self.assertEqual(self.problems(basic), [])
+        for rec in (record(listingOnly=True),
+                    {**basic, "price": {"amount": 100, "unit": "season"}},
+                    {**basic, "schedule": {"sessions": [{"weekday": "sat", "start": "09:00", "end": "10:00"}]}},
+                    {**basic, "provider": {"name": "Club", "type": "club"}}):
+            with self.subTest(rec=rec):
+                self.assertTrue(self.problems(rec))
+
     def test_bad_hours_and_day_length(self):
         self.assertTrue(self.problems(camp(dailyStart="15:00", dailyEnd="09:00")))
         self.assertTrue(self.problems(camp(dayLength="overnight")))

@@ -1,0 +1,30 @@
+{
+  "_source": "rufc",
+  "id": "rufc-youth-soccer",
+  "name": "Youth Soccer",
+  "provider": {
+    "name": "Richmond United FC",
+    "type": "club",
+    "website": "https://www.rufc.ca/"
+  },
+  "sport": "soccer",
+  "city": "richmond",
+  "eligibility": {
+    "note": "Richmond's community youth soccer club, with recreational and competitive teams."
+  },
+  "level": "all",
+  "listingOnly": true,
+  "registration": {
+    "status": "unknown"
+  },
+  "sourceURL": "https://www.rufc.ca/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "Richmond的社区青少年足球俱乐部，有康乐队和竞技队。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "Richmond的社區青少年足球俱樂部，有康樂隊和競技隊。"
+    }
+  }
+}

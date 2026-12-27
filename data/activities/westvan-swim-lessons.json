@@ -1,0 +1,37 @@
+{
+  "_source": "westvan-rec",
+  "id": "westvan-swim-lessons",
+  "name": "Swim for Life Lessons",
+  "provider": {
+    "name": "West Vancouver Parks & Recreation",
+    "type": "cityRec",
+    "website": "https://westvancouver.ca/parks-recreation/recreation-programs-services/recreation-activities/swimming"
+  },
+  "sport": "swimming",
+  "city": "westVancouver",
+  "eligibility": {
+    "minAge": 0,
+    "maxAge": 18,
+    "note": "Parent & Tot from 4 months, Preschool 3-5, Swimmer levels for school-age kids, Youth 13-18."
+  },
+  "level": "all",
+  "listingOnly": true,
+  "schedule": {
+    "note": "At the West Vancouver Aquatic Centre, 2121 Marine Drive."
+  },
+  "registration": {
+    "status": "unknown"
+  },
+  "sourceURL": "https://westvancouver.ca/parks-recreation/recreation-programs-services/recreation-activities/swimming",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "亲子班4个月起，学前班3–5岁，学龄儿童分Swimmer级别，青少年班13–18岁。",
+      "schedule.note": "地点：West Vancouver Aquatic Centre，2121 Marine Drive。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "親子班4個月起，學前班3–5歲，學齡兒童分Swimmer級別，青少年班13–18歲。",
+      "schedule.note": "地點：West Vancouver Aquatic Centre，2121 Marine Drive。"
+    }
+  }
+}

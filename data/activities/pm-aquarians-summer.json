@@ -1,0 +1,37 @@
+{
+  "_source": "pm-aquarians",
+  "id": "pm-aquarians-summer",
+  "name": "Summer Swim Club",
+  "provider": {
+    "name": "Port Moody Aquarians",
+    "type": "club",
+    "website": "https://portmoodyaquarians.ca/"
+  },
+  "sport": "swimming",
+  "city": "portMoody",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 18,
+    "note": "Aquasplashers (3-4) and Mini Aquarians (5-6) for young swimmers. Older swimmers should swim 25 m on their own."
+  },
+  "level": "all",
+  "listingOnly": true,
+  "schedule": {
+    "season": "Summer (May to mid-August)"
+  },
+  "registration": {
+    "status": "unknown"
+  },
+  "sourceURL": "https://portmoodyaquarians.ca/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "幼儿可参加Aquasplashers（3–4岁）和Mini Aquarians（5–6岁）。年龄较大的孩子需能独立游25米。",
+      "schedule.season": "夏季（5月至8月中旬）"
+    },
+    "zh-Hant": {
+      "eligibility.note": "幼兒可參加Aquasplashers（3–4歲）和Mini Aquarians（5–6歲）。年齡較大的孩子需能獨立游25米。",
+      "schedule.season": "夏季（5月至8月中旬）"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# West Vancouver Basketball Club. Listing-only: name, sport, ages and official site from search results;
+# no page is monitored.
+id = "wvbc"
+name = "West Vancouver Basketball Club"
+mode = "manual"
+linkDomains = ["wvbc.ca"]

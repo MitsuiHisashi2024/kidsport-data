@@ -1,0 +1,6 @@
+# PoCo Marlins Swim Club. Listing-only: name, sport, ages and official site from search results;
+# no page is monitored.
+id = "poco-marlins"
+name = "PoCo Marlins Swim Club"
+mode = "manual"
+linkDomains = ["pocomarlins.com"]

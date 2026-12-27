@@ -1,0 +1,40 @@
+{
+  "_source": "wrasa",
+  "id": "wrasa-summer",
+  "name": "Summer Swim Club (Killer Guppies)",
+  "provider": {
+    "name": "White Rock Amateur Swimming Association",
+    "type": "club",
+    "website": "https://www.wrasa.ca/"
+  },
+  "sport": "swimming",
+  "city": "whiteRock",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 18,
+    "note": "From age 5, including a learn-to-swim group. New swimmers need an assessment first."
+  },
+  "level": "all",
+  "listingOnly": true,
+  "schedule": {
+    "season": "Summer (May to August)",
+    "note": "Trains at Sunnyside Pool in South Surrey."
+  },
+  "registration": {
+    "status": "unknown"
+  },
+  "sourceURL": "https://www.wrasa.ca/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "5岁起，设学游泳组。新学员需先做水平评估。",
+      "schedule.season": "夏季（5月至8月）",
+      "schedule.note": "在South Surrey的Sunnyside Pool训练。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "5歲起，設學游泳組。新學員需先做水平評估。",
+      "schedule.season": "夏季（5月至8月）",
+      "schedule.note": "在South Surrey的Sunnyside Pool訓練。"
+    }
+  }
+}

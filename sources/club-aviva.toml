@@ -1,0 +1,7 @@
+# Club Aviva. Listing-only: name, sport, ages and official site from search results;
+# no page is monitored.
+# Listing only: basics from search results; not monitored.
+id = "club-aviva"
+name = "Club Aviva"
+mode = "manual"
+linkDomains = ["clubaviva.ca"]

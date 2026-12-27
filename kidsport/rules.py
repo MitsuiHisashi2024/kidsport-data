@@ -118,6 +118,15 @@ def check_activity(record: dict, source: Source | None, city_ids: set[str], toda
     status = record.get("registration", {}).get("status", "unknown")
     if status not in STATUSES:
         err(f"registration.status '{status}' is unknown")
+    # Listing-only records carry just the basics plus the official site; anything
+    # more would be detail we haven't verified, and they're never monitored.
+    if record.get("listingOnly"):
+        if not record.get("provider", {}).get("website"):
+            err("listingOnly needs provider.website")
+        if status != "unknown" or "opensOn" in record.get("registration", {}):
+            err("listingOnly records keep registration status unknown")
+        if fmt != "program" or "price" in record or record.get("schedule", {}).get("sessions"):
+            err("listingOnly records are programs without price or sessions")
 
     # Links: only the source's own official domains (anti-phishing).
     for field, url in (("provider.website", record.get("provider", {}).get("website")),

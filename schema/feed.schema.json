@@ -455,6 +455,10 @@
           "description": "program (default: a season of weekly classes), camp (week-long day camps, see camp), dropIn (no registration, pay per visit). Open enum; clients treat unknown values as program.",
           "type": "string"
         },
+        "listingOnly": {
+          "description": "Only the basics (name, sport, ages, official site) are listed; schedule, fees and registration are on the provider's site. Clients list these after fully listed programs and offer no reminders.",
+          "type": "boolean"
+        },
         "camp": {
           "description": "Day camp details; only for format camp. Each week is booked separately.",
           "type": "object",

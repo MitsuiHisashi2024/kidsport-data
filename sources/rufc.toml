@@ -1,0 +1,7 @@
+# Richmond United FC. Listing-only: name, sport, ages and official site from search results;
+# no page is monitored.
+# rufc.ca disallows ClaudeBot: link only, never fetched.
+id = "rufc"
+name = "Richmond United FC"
+mode = "manual"
+linkDomains = ["rufc.ca"]

@@ -1,0 +1,40 @@
+{
+  "_source": "poco-marlins",
+  "id": "poco-marlins-summer",
+  "name": "Summer Swim Club",
+  "provider": {
+    "name": "PoCo Marlins Swim Club",
+    "type": "club",
+    "website": "https://www.pocomarlins.com/"
+  },
+  "sport": "swimming",
+  "city": "portCoquitlam",
+  "eligibility": {
+    "minAge": 5,
+    "maxAge": 18,
+    "note": "Mini Marlins for ages 5-7 (need Swimmer 2 level); competitive swimming from age 6."
+  },
+  "level": "all",
+  "listingOnly": true,
+  "schedule": {
+    "season": "Summer (May to mid-August)"
+  },
+  "registration": {
+    "status": "unknown",
+    "note": "Registration usually opens the first Saturday in March at 9 am."
+  },
+  "sourceURL": "https://www.pocomarlins.com/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "Mini Marlins适合5–7岁（需达到Swimmer 2水平）；竞技游泳6岁起。",
+      "schedule.season": "夏季（5月至8月中旬）",
+      "registration.note": "通常在3月第一个星期六上午9点开放报名。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "Mini Marlins適合5–7歲（需達到Swimmer 2水平）；競技游泳6歲起。",
+      "schedule.season": "夏季（5月至8月中旬）",
+      "registration.note": "通常在3月第一個星期六上午9點開放報名。"
+    }
+  }
+}

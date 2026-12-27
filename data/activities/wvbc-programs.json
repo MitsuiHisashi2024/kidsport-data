@@ -1,0 +1,37 @@
+{
+  "_source": "wvbc",
+  "id": "wvbc-programs",
+  "name": "Youth Basketball (Grades 2-10)",
+  "provider": {
+    "name": "West Vancouver Basketball Club",
+    "type": "club",
+    "website": "https://www.wvbc.ca/"
+  },
+  "sport": "basketball",
+  "city": "westVancouver",
+  "eligibility": {
+    "minAge": 7,
+    "maxAge": 16,
+    "note": "Grades 2-10, all experience levels. Popular sessions fill up and keep a wait list."
+  },
+  "level": "all",
+  "listingOnly": true,
+  "schedule": {
+    "note": "Fall and spring programs at West Vancouver Secondary."
+  },
+  "registration": {
+    "status": "unknown"
+  },
+  "sourceURL": "https://www.wvbc.ca/",
+  "lastVerified": "2026-12-26",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "2–10年级，不限经验。热门时段常满员，可排候补。",
+      "schedule.note": "秋季和春季课程在West Vancouver Secondary。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "2–10年級，不限經驗。熱門時段常滿額，可排候補。",
+      "schedule.note": "秋季和春季課程在West Vancouver Secondary。"
+    }
+  }
+}

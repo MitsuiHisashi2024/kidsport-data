@@ -1,0 +1,7 @@
+# West Vancouver Parks & Recreation. Listing-only: name, sport, ages and official site from search results;
+# no page is monitored.
+# westvancouver.ca blocks automated requests; ActiveNet is link-only.
+id = "westvan-rec"
+name = "West Vancouver Parks & Recreation"
+mode = "manual"
+linkDomains = ["westvancouver.ca"]
