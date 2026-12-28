@@ -2,16 +2,16 @@
   "sports": [
     {
       "id": "multiSport",
-      "name": "Multi-Sport for Little Kids",
+      "name": "Multi-Sport",
       "group": "starter",
       "symbol": "figure.play",
       "color": "teal",
       "localized": {
         "zh-Hans": {
-          "name": "综合运动启蒙"
+          "name": "综合运动"
         },
         "zh-Hant": {
-          "name": "綜合運動啟蒙"
+          "name": "綜合運動"
         }
       }
     },
@@ -143,10 +143,10 @@
       "color": "pink",
       "localized": {
         "zh-Hans": {
-          "name": "Ringette"
+          "name": "圈棍球（Ringette）"
         },
         "zh-Hant": {
-          "name": "Ringette"
+          "name": "圈棍球（Ringette）"
         }
       }
     },
@@ -158,10 +158,10 @@
       "color": "cyan",
       "localized": {
         "zh-Hans": {
-          "name": "滑雪和单板"
+          "name": "滑雪/单板滑雪"
         },
         "zh-Hant": {
-          "name": "滑雪和單板"
+          "name": "滑雪/單板滑雪"
         }
       }
     },
