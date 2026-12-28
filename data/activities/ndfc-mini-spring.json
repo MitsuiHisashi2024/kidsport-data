@@ -21,7 +21,26 @@
   "level": "beginner",
   "schedule": {
     "season": "Spring 2027",
-    "note": "One practice and one game a week. U6/U7 practise Tuesdays 5:15-6:15pm from March 30; U5 Thursdays from April 1. Games from April 10/11 to June 12/13; none on Easter or Victoria Day weekends."
+    "startDate": "2027-03-30",
+    "endDate": "2027-06-13",
+    "sessions": [
+      {
+        "weekday": "tue",
+        "start": "17:15",
+        "end": "18:15"
+      },
+      {
+        "weekday": "thu",
+        "start": "17:15",
+        "end": "18:00"
+      },
+      {
+        "weekday": "sun",
+        "start": "09:00",
+        "end": "09:45"
+      }
+    ],
+    "note": "One practice and one game a week. U6/U7 practise Tuesdays 5:15-6:15pm from March 30; U6/U7 games start 9:00am (boys Saturdays from April 10, girls Sundays from April 11). U5 practise Thursdays 5:15-6:00pm from April 1 and play Sundays 9:00-9:45am from April 11. Last games June 12/13; none on Easter or Victoria Day weekends."
   },
   "price": {
     "amount": 215,
@@ -35,19 +54,19 @@
     "note": "Registration closes March 1, 2027."
   },
   "sourceURL": "https://northdeltafc.com/u6-u7-mini-spring-club-recreational-program/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "U5（男女混合，每节45分钟）和U6/U7（男孩周六比赛，女孩周日）。",
       "schedule.season": "2027年春季",
-      "schedule.note": "每周一次训练和一场比赛。U6/U7从3月30日起每周二17:15–18:15训练；U5从4月1日起每周四训练。比赛从4月10/11日至6月12/13日；复活节和维多利亚日周末停赛。",
+      "schedule.note": "每周一次训练和一场比赛。U6/U7从3月30日起每周二17:15–18:15训练；U6/U7比赛9:00开始（男孩从4月10日起周六，女孩从4月11日起周日）。U5从4月1日起每周四17:15–18:00训练，从4月11日起每周日9:00–9:45比赛。最后比赛日为6月12/13日；复活节和维多利亚日周末停赛。",
       "price.note": "含球衣套装。另加信用卡手续费（3% + $0.30）。3月1日后如有空位，需付$50迟交费。",
       "registration.note": "2027年3月1日截止报名。"
     },
     "zh-Hant": {
       "eligibility.note": "U5（男女混合，每節45分鐘）和U6/U7（男孩週六比賽，女孩週日）。",
       "schedule.season": "2027年春季",
-      "schedule.note": "每週一次練習和一場比賽。U6/U7從3月30日起每週二17:15–18:15練習；U5從4月1日起每週四練習。比賽從4月10/11日至6月12/13日；復活節和維多利亞日週末停賽。",
+      "schedule.note": "每週一次練習和一場比賽。U6/U7從3月30日起每週二17:15–18:15練習；U6/U7比賽9:00開始（男孩從4月10日起週六，女孩從4月11日起週日）。U5從4月1日起每週四17:15–18:00練習，從4月11日起每週日9:00–9:45比賽。最後比賽日為6月12/13日；復活節和維多利亞日週末停賽。",
       "price.note": "含球衣套裝。另加信用卡手續費（3% + $0.30）。3月1日後如有空位，需付$50遲交費。",
       "registration.note": "2027年3月1日截止報名。"
     }

@@ -15,9 +15,9 @@
     "address": "140-7400 River Rd, Richmond, BC"
   },
   "eligibility": {
-    "minAge": 2,
+    "minAge": 1,
     "maxAge": 17,
-    "note": "Recreational classes by age; competitive teams by invitation."
+    "note": "Recreational classes by age: Active Start (15 months-4), Superchievers (4-9), Foundations (5-17), HomeStars (6-12, for homeschoolers) and Alternately Gifted. Competitive teams by invitation."
   },
   "level": "beginner",
   "schedule": {
@@ -29,15 +29,15 @@
     "note": "Spring 2027 session is listed for registration; check the schedule for open classes."
   },
   "sourceURL": "https://www.richmondgymnastics.com/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "按年龄分班的康乐课程；竞技队需受邀加入。",
+      "eligibility.note": "按年龄分班的康乐课程：Active Start（15个月至4岁）、Superchievers（4–9岁）、Foundations（5–17岁）、HomeStars（6–12岁，面向在家上学的孩子）和Alternately Gifted。竞技队需受邀加入。",
       "schedule.season": "2027年春季",
       "registration.note": "2027年春季课程已列出可报名；请查看课表了解余位。"
     },
     "zh-Hant": {
-      "eligibility.note": "按年齡分班的康樂課程；競技隊需受邀加入。",
+      "eligibility.note": "按年齡分班的康樂課程：Active Start（15個月至4歲）、Superchievers（4–9歲）、Foundations（5–17歲）、HomeStars（6–12歲，面向在家自學的孩子）和Alternately Gifted。競技隊需受邀加入。",
       "schedule.season": "2027年春季",
       "registration.note": "2027年春季課程已列出可報名；請查看課表了解餘額。"
     }

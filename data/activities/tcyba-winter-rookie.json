@@ -10,29 +10,30 @@
   "sport": "basketball",
   "city": "coquitlam",
   "eligibility": {
-    "note": "No previous basketball experience necessary."
+    "note": "Boys and girls, Kindergarten to Grade 3. No previous basketball experience necessary."
   },
   "level": "beginner",
   "schedule": {
-    "season": "Winter 2027"
+    "season": "Winter 2027 (January to March)",
+    "startDate": "2027-01-04"
   },
   "registration": {
     "status": "open",
     "url": "https://www.tcyba.org/rookie-team-info",
-    "note": "Equipment pickup Jan 3, 2027."
+    "note": "Up to 20 players per team. Equipment pickup Sunday, Jan 3, 2027, 4-5 pm at Sentinel Storage, 2544 Barnet Hwy, Coquitlam."
   },
   "sourceURL": "https://www.tcyba.org/",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "无需篮球基础。",
-      "schedule.season": "2027年冬季",
-      "registration.note": "2027年1月3日领取装备。"
+      "eligibility.note": "男女均可，幼儿园至3年级。无需篮球基础。",
+      "schedule.season": "2027年冬季（1月至3月）",
+      "registration.note": "每队最多20名球员。2027年1月3日（周日）下午4–5点在Sentinel Storage（2544 Barnet Hwy, Coquitlam）领取装备。"
     },
     "zh-Hant": {
-      "eligibility.note": "不需要籃球基礎。",
-      "schedule.season": "2027年冬季",
-      "registration.note": "2027年1月3日領取裝備。"
+      "eligibility.note": "男女均可，幼稚園至3年級。不需要籃球基礎。",
+      "schedule.season": "2027年冬季（1月至3月）",
+      "registration.note": "每隊最多20名球員。2027年1月3日（週日）下午4–5點在Sentinel Storage（2544 Barnet Hwy, Coquitlam）領取裝備。"
     }
   }
 }

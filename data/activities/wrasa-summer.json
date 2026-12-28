@@ -12,7 +12,7 @@
   "eligibility": {
     "minAge": 5,
     "maxAge": 18,
-    "note": "From age 5, including a learn-to-swim group. New swimmers need an assessment first."
+    "note": "No minimum age, but swimmers must already swim on their own: under 8, 25m unaided without stopping; 8 and over, 50m plus basic skills in all four strokes. New swimmers book a free assessment first."
   },
   "level": "all",
   "listingOnly": true,
@@ -27,14 +27,14 @@
     "status": "unknown"
   },
   "sourceURL": "https://www.wrasa.ca/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "5岁起，设学游泳组。新学员需先做水平评估。",
+      "eligibility.note": "没有最低年龄限制，但须已能独立游泳：8岁以下须不停顿独立游25米；8岁及以上须游50米并具备四种泳姿的基本能力。新学员须先预约免费评估。",
       "schedule.season": "夏季（5月至8月）"
     },
     "zh-Hant": {
-      "eligibility.note": "5歲起，設學游泳組。新學員需先做水平評估。",
+      "eligibility.note": "沒有最低年齡限制，但須已能獨立游泳：8歲以下須不停頓獨立游25米；8歲及以上須游50米並具備四種泳式的基本能力。新學員須先預約免費評估。",
       "schedule.season": "夏季（5月至8月）"
     }
   }

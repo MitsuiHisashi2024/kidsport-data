@@ -36,27 +36,27 @@
   },
   "price": {
     "currency": "CAD",
-    "note": "Pay a $150 deposit at registration, then monthly instalments. Families also give a volunteer deposit (or pay a $300 opt-out) and a jersey deposit."
+    "note": "Pay a $150 deposit at registration, then six monthly instalments (July to December). Families also give a volunteer deposit (or pay a $300 opt-out) and a jersey deposit."
   },
   "registration": {
     "status": "unknown",
     "url": "https://ridgemeadowshockey.com/new-athlete-registration/",
-    "note": "The season is under way; contact the registrar about spaces. Next season's early bird runs May 15 to June 14."
+    "note": "The season is under way; contact the registrar about spaces. The 2026-27 early bird ran May 15 to June 14, 2026; 2027-28 dates are not posted yet."
   },
   "sourceURL": "https://ridgemeadowshockey.com/fees-and-policies/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "服务枫树岭和匹特草原。",
       "schedule.season": "2026–27赛季",
-      "price.note": "报名时付$150订金，之后按月分期。家庭另需交义工押金（或付$300免除义工）和球衣押金。",
-      "registration.note": "赛季已开始，余位请联系注册负责人。下赛季早鸟期为5月15日至6月14日。"
+      "price.note": "报名时付$150订金，之后分6个月（7月至12月）付清。家庭另需交义工押金（或付$300免除义工）和球衣押金。",
+      "registration.note": "赛季已开始，余位请联系注册负责人。2026–27赛季早鸟期为2026年5月15日至6月14日；2027–28赛季日期尚未公布。"
     },
     "zh-Hant": {
       "eligibility.note": "服務楓樹嶺和匹特草原。",
       "schedule.season": "2026–27球季",
-      "price.note": "報名時付$150訂金，之後按月分期。家庭另需交義工按金（或付$300免除義工）和球衣按金。",
-      "registration.note": "球季已開始，餘額請聯絡註冊負責人。下球季早鳥期為5月15日至6月14日。"
+      "price.note": "報名時付$150訂金，之後分6個月（7月至12月）付清。家庭另需交義工按金（或付$300免除義工）和球衣按金。",
+      "registration.note": "球季已開始，餘額請聯絡註冊負責人。2026–27球季早鳥期為2026年5月15日至6月14日；2027–28球季日期尚未公佈。"
     }
   }
 }

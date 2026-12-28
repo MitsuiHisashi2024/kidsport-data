@@ -16,30 +16,33 @@
     "address": "4680 Clarence Taylor Cres, Delta, BC"
   },
   "eligibility": {
-    "minAge": 2,
+    "minAge": 1,
     "maxAge": 17,
-    "note": "Developmental (recreational) programs for preschool and school-age kids; camps and drop-in too."
+    "note": "Developmental (recreational) programs: Active Start (Parent & Tot 18 months-3, New 3's, Fantastic 4's), Fundamentals (5-12), Ninja and Tramp & Tumbling (9-17). Camps and drop-in too."
   },
   "level": "beginner",
   "schedule": {
     "season": "Winter 2027",
     "startDate": "2027-01-04",
-    "endDate": "2027-03-12"
+    "endDate": "2027-03-12",
+    "note": "Many weekly time slots, 7 days a week. Active Start classes (50-60 min) run mornings daily plus some afternoons; Fundamentals (90 min) run weekday afternoons/evenings (about 3:30-8:40pm) and weekend daytimes. See the Winter 2027 schedule on the Schedules page."
   },
   "registration": {
-    "status": "unknown",
-    "url": "https://deltagymnastics.com/"
+    "status": "open",
+    "url": "https://deltagymnastics.com/schedules/"
   },
-  "sourceURL": "https://deltagymnastics.com/",
-  "lastVerified": "2026-12-26",
+  "sourceURL": "https://deltagymnastics.com/schedules/",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "面向学前和学龄儿童的发展（康乐）课程；另有营地和自由参加时段。",
-      "schedule.season": "2027年冬季"
+      "eligibility.note": "发展（康乐）课程：Active Start（Parent & Tot 18个月至3岁、New 3's、Fantastic 4's）、Fundamentals（5–12岁）、Ninja和Tramp & Tumbling（9–17岁）。另有营地和自由参加时段。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "每周7天有多个时段。Active Start课程（50–60分钟）每天上午上课，部分在下午；Fundamentals（90分钟）在工作日下午/傍晚（约15:30–20:40）和周末白天上课。详见Schedules页面上的2027年冬季课表。"
     },
     "zh-Hant": {
-      "eligibility.note": "面向學前和學齡兒童的發展（康樂）課程；另有營地和自由參加時段。",
-      "schedule.season": "2027年冬季"
+      "eligibility.note": "發展（康樂）課程：Active Start（Parent & Tot 18個月至3歲、New 3's、Fantastic 4's）、Fundamentals（5–12歲）、Ninja和Tramp & Tumbling（9–17歲）。另有營地和自由參加時段。",
+      "schedule.season": "2027年冬季",
+      "schedule.note": "每週7天有多個時段。Active Start課程（50–60分鐘）每天上午上課，部分在下午；Fundamentals（90分鐘）在平日下午/傍晚（約15:30–20:40）和週末日間上課。詳見Schedules頁面上的2027年冬季課表。"
     }
   }
 }

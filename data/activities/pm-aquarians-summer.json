@@ -15,23 +15,35 @@
     "note": "Aquasplashers (3-4) and Mini Aquarians (5-6) for young swimmers. Older swimmers should swim 25 m on their own."
   },
   "level": "all",
-  "listingOnly": true,
   "schedule": {
-    "season": "Summer (May to mid-August)"
+    "season": "Summer 2027 (May to mid-August)"
+  },
+  "price": {
+    "amount": 350,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "2026 fees: Aquasplashers $350, Mini Aquarians $475, swimmers $650. 2027 fees not yet posted."
   },
   "registration": {
-    "status": "unknown"
+    "status": "upcoming",
+    "opensOn": "2027-01-31",
+    "url": "https://portmoodyaquarians.ca/programs/registration/",
+    "note": "Returning families register from Jan 17 at 8 am; new swimmers from Jan 31 at 8 am. Assessments Feb 27 and Mar 13, 2-4 pm."
   },
-  "sourceURL": "https://portmoodyaquarians.ca/",
-  "lastVerified": "2026-12-26",
+  "sourceURL": "https://portmoodyaquarians.ca/programs/registration/",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "幼儿可参加Aquasplashers（3–4岁）和Mini Aquarians（5–6岁）。年龄较大的孩子需能独立游25米。",
-      "schedule.season": "夏季（5月至8月中旬）"
+      "schedule.season": "2027年夏季（5月至8月中旬）",
+      "price.note": "2026年费用：Aquasplashers $350，Mini Aquarians $475，游泳组$650。2027年费用尚未公布。",
+      "registration.note": "老会员家庭1月17日上午8点起报名；新学员1月31日上午8点起报名。水平评估在2月27日和3月13日下午2–4点。"
     },
     "zh-Hant": {
       "eligibility.note": "幼兒可參加Aquasplashers（3–4歲）和Mini Aquarians（5–6歲）。年齡較大的孩子需能獨立游25米。",
-      "schedule.season": "夏季（5月至8月中旬）"
+      "schedule.season": "2027年夏季（5月至8月中旬）",
+      "price.note": "2026年費用：Aquasplashers $350，Mini Aquarians $475，游泳組$650。2027年費用尚未公佈。",
+      "registration.note": "舊會員家庭1月17日上午8點起報名；新學員1月31日上午8點起報名。水平評估在2月27日和3月13日下午2–4點。"
     }
   }
 }

@@ -22,28 +22,72 @@
   "level": "all",
   "schedule": {
     "season": "Spring 2027",
-    "note": "One team training and one game a week with staff coaches, April to June, ending with a jamboree."
+    "sessions": [
+      {
+        "weekday": "mon",
+        "start": "17:30",
+        "end": "18:20"
+      },
+      {
+        "weekday": "tue",
+        "start": "17:30",
+        "end": "18:20"
+      },
+      {
+        "weekday": "wed",
+        "start": "17:30",
+        "end": "18:20"
+      },
+      {
+        "weekday": "thu",
+        "start": "17:30",
+        "end": "18:20"
+      },
+      {
+        "weekday": "mon",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "weekday": "tue",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "weekday": "wed",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "weekday": "thu",
+        "start": "18:30",
+        "end": "19:30"
+      }
+    ],
+    "note": "One practice and one game a week with staff coaches, mid-April to June 20, ending with a jamboree. Practices at Confederation Park: born 2019-2020 at 5:30-6:20pm, born 2017-2018 at 6:30-7:30pm (girls 2020/2018 Mon, boys 2020/2018 Tue, girls 2019/2017 Wed, boys 2019/2017 Thu). Games Saturdays (boys) or Sundays (girls) in the morning or around midday."
   },
   "price": {
+    "amount": 175,
     "currency": "CAD",
-    "note": "2027 fees aren't posted yet. New players need a club kit."
+    "unit": "season",
+    "note": "$175 for born 2019-2020, $195 for born 2017-2018. New players pay extra for a club kit (fee to be announced)."
   },
   "registration": {
     "status": "unknown",
     "url": "https://www.burnabyfc.com/programs/spring-soccer-2027/"
   },
   "sourceURL": "https://www.burnabyfc.com/programs/spring-soccer-2027/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "2027年春季",
-      "schedule.note": "每周一次球队训练和一场比赛，由俱乐部教练带领，4月至6月，最后举行联欢赛。",
-      "price.note": "2027年费用尚未公布。新球员需购买俱乐部球衣。"
+      "schedule.note": "每周一次训练和一场比赛，由俱乐部教练带领，4月中至6月20日，最后举行联欢赛。训练在Confederation Park：2019–2020年出生 17:30–18:20，2017–2018年出生 18:30–19:30（2020/2018女孩周一，2020/2018男孩周二，2019/2017女孩周三，2019/2017男孩周四）。比赛在周六（男孩）或周日（女孩）上午或中午前后。",
+      "price.note": "2019–2020年出生$175，2017–2018年出生$195。新球员需另付俱乐部球衣费（金额待公布）。"
     },
     "zh-Hant": {
       "schedule.season": "2027年春季",
-      "schedule.note": "每週一次球隊訓練和一場比賽，由球會教練帶領，4月至6月，最後舉行聯歡賽。",
-      "price.note": "2027年費用尚未公佈。新球員需購買球會球衣。"
+      "schedule.note": "每週一次練習和一場比賽，由球會教練帶領，4月中至6月20日，最後舉行聯歡賽。練習在Confederation Park：2019–2020年出生 17:30–18:20，2017–2018年出生 18:30–19:30（2020/2018女孩週一，2020/2018男孩週二，2019/2017女孩週三，2019/2017男孩週四）。比賽在週六（男孩）或週日（女孩）上午或中午前後。",
+      "price.note": "2019–2020年出生$175，2017–2018年出生$195。新球員需另付球會球衣費（金額待公佈）。"
     }
   }
 }

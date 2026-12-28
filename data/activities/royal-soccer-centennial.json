@@ -29,7 +29,7 @@
     "amount": 155,
     "currency": "CAD",
     "unit": "week",
-    "note": "Full day $259 early bird (by March 31), then $289–$319. Morning $175 early bird, $205 regular. The week of August 3 is 4 days ($239 full day, $155 morning). Before and after care $40 a week."
+    "note": "Full day $259 early bird (by March 31), then $289–$319. Morning $175 early bird, $205 regular. The week of August 3 is 4 days ($239 full day, $155 morning). Before and after care $40 a week ($35 for the August 3 week)."
   },
   "camp": {
     "dayLength": "mixed",
@@ -100,18 +100,18 @@
     "note": "Registration is expected to open January 12."
   },
   "sourceURL": "https://royalsoccer.com/summer-camp-locations/british-columbia/coquitlam/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "2027年夏季",
       "schedule.note": "上午班9am–12pm，或全天班9am–4pm（下午游泳）。8月2日停课。",
-      "price.note": "全天班早鸟价$259（3月31日前），之后$289–$319。上午班早鸟价$175，原价$205。8月3日那周只有4天（全天$239，上午$155）。课前课后托管每周$40。",
+      "price.note": "全天班早鸟价$259（3月31日前），之后$289–$319。上午班早鸟价$175，原价$205。8月3日那周只有4天（全天$239，上午$155）。课前课后托管每周$40（8月3日那周$35）。",
       "registration.note": "预计1月12日开放报名。"
     },
     "zh-Hant": {
       "schedule.season": "2027年夏季",
       "schedule.note": "上午班9am–12pm，或全日班9am–4pm（下午游泳）。8月2日停課。",
-      "price.note": "全日班早鳥價$259（3月31日前），之後$289–$319。上午班早鳥價$175，原價$205。8月3日那週只有4天（全日$239，上午$155）。營前營後托管每週$40。",
+      "price.note": "全日班早鳥價$259（3月31日前），之後$289–$319。上午班早鳥價$175，原價$205。8月3日那週只有4天（全日$239，上午$155）。營前營後托管每週$40（8月3日那週$35）。",
       "registration.note": "預計1月12日開放報名。"
     }
   }

@@ -19,7 +19,7 @@
   "level": "all",
   "schedule": {
     "season": "Spring 2027",
-    "note": "One practice a week, Monday to Thursday evening; games on Saturday or Sunday depending on age."
+    "note": "One practice a week (Monday to Thursday, starting 6, 7 or 8:15 pm, 1 to 1¼ hours); the night and time are set per team. Games usually Saturday for U11, U12, U14 and U16, and Sunday for U13, U15, U17 and U18."
   },
   "price": {
     "amount": 215,
@@ -33,19 +33,19 @@
     "note": "Final deadline March 31."
   },
   "sourceURL": "https://tcfieldhockey.com/junior-program/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "女孩10–17岁，男孩10–13岁。3月分队。",
       "schedule.season": "2027年春季",
-      "schedule.note": "每周一个晚上训练（周一至周四）；按年龄在周六或周日比赛。",
+      "schedule.note": "每周训练一次（周一至周四，晚6点、7点或8:15开始，每次1至1¼小时）；具体哪天、几点由各队安排。U11、U12、U14和U16一般周六比赛，U13、U15、U17和U18一般周日比赛。",
       "price.note": "2月1日前早鸟价$215，之后$265。另需Field Hockey BC会费（U11–U12 $38，U13–U18 $72）。",
       "registration.note": "最终截止日期为3月31日。"
     },
     "zh-Hant": {
       "eligibility.note": "女孩10–17歲，男孩10–13歲。3月分隊。",
       "schedule.season": "2027年春季",
-      "schedule.note": "每週一個晚上練習（週一至週四）；按年齡在週六或週日比賽。",
+      "schedule.note": "每週練習一次（週一至週四，晚上6點、7點或8:15開始，每次1至1¼小時）；確實日子和時間由各隊安排。U11、U12、U14和U16一般週六比賽，U13、U15、U17和U18一般週日比賽。",
       "price.note": "2月1日前早鳥價$215，之後$265。另需Field Hockey BC會費（U11–U12 $38，U13–U18 $72）。",
       "registration.note": "最後截止日期為3月31日。"
     }

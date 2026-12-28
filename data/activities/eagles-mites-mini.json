@@ -18,7 +18,7 @@
   "level": "beginner",
   "schedule": {
     "season": "Spring 2027 (late March to end of June)",
-    "note": "One practice a week, Monday to Thursday 6-7 pm; games Saturday mornings."
+    "note": "One practice a week, 6-7 pm on a weeknight (Monday to Thursday) set per team; games Saturday mornings, usually 8:30-11:30 am. About 9-10 weeks, ending with a wind-up tournament."
   },
   "price": {
     "amount": 155,
@@ -32,19 +32,19 @@
     "note": "Final deadline March 31."
   },
   "sourceURL": "https://tcfieldhockey.com/mites-mini-program",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "男女均可。4岁孩子与俱乐部沟通后也可能参加。",
       "schedule.season": "2027年春季（3月下旬至6月底）",
-      "schedule.note": "每周训练一次，周一至周四晚6–7点；周六上午比赛。",
+      "schedule.note": "每周训练一次，晚6–7点，具体在周一至周四哪天由各队安排；周六上午比赛，一般8:30–11:30。共约9–10周，以结业锦标赛收尾。",
       "price.note": "2月15日前早鸟价$155，之后$205。另需Field Hockey BC会费$38；球棍套装$130（可选）。",
       "registration.note": "最终截止日期为3月31日。"
     },
     "zh-Hant": {
       "eligibility.note": "男女均可。4歲孩子與俱樂部溝通後也可能參加。",
       "schedule.season": "2027年春季（3月下旬至6月底）",
-      "schedule.note": "每週練習一次，週一至週四晚上6–7點；週六上午比賽。",
+      "schedule.note": "每週練習一次，晚上6–7點，確實在週一至週四哪天由各隊安排；週六上午比賽，一般8:30–11:30。共約9–10週，以結業錦標賽作結。",
       "price.note": "2月15日前早鳥價$155，之後$205。另需Field Hockey BC會費$38；球棍套裝$130（可選）。",
       "registration.note": "最後截止日期為3月31日。"
     }

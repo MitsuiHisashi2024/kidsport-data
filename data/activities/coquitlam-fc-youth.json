@@ -19,6 +19,7 @@
     "maxAge": 17,
     "divisions": [
       "Mini-Soccer U5-U7",
+      "7v7 U8-U10",
       "8v8 U11-U13",
       "11v11 U14-U17"
     ]
@@ -33,7 +34,7 @@
     "note": "Sign up for a free tryout; invite usually arrives by email within 24-48 hours."
   },
   "sourceURL": "https://coquitlamfc.com/registrations/",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "全年",

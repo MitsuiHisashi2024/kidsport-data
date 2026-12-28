@@ -24,6 +24,30 @@
   "level": "beginner",
   "schedule": {
     "season": "Spring 2027",
+    "startDate": "2027-04-10",
+    "endDate": "2027-06-20",
+    "sessions": [
+      {
+        "weekday": "sat",
+        "start": "10:00",
+        "end": "10:45"
+      },
+      {
+        "weekday": "sat",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "weekday": "sat",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "weekday": "sun",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ],
     "note": "One session a week, April 10 to June 20. Saturday at Hillcrest: U6 10-10:45, U7 boys 11-12, U7 girls 12-1. Sunday 9-10 at Memorial or Trillium."
   },
   "price": {
@@ -37,7 +61,7 @@
     "url": "https://www.vafc.ca/training"
   },
   "sourceURL": "https://www.vafc.ca/training",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "周六U7男孩和女孩分组上课。",

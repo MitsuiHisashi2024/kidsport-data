@@ -58,6 +58,8 @@
   "level": "all",
   "schedule": {
     "season": "Spring 2027",
+    "startDate": "2027-04-10",
+    "endDate": "2027-06-13",
     "note": "April 10/11 to June 12/13, no games Victoria Day weekend. U6-U7: one practice and one in-house game a week. U8-U10: two practices and a weekend game."
   },
   "price": {
@@ -71,7 +73,7 @@
     "url": "https://lusa.ca/pages/grassroots"
   },
   "sourceURL": "https://lusa.ca/pages/grassroots",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "2027年春季",

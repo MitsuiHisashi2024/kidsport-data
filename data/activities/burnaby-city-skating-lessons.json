@@ -19,25 +19,30 @@
   },
   "level": "beginner",
   "schedule": {
-    "season": "Year-round sets"
+    "season": "Winter 2027",
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-12",
+    "note": "Winter children's sets run January to March: weekly sets at Bill Copeland (Wed or Fri), Kensington (Sat) and Rosemary Brown (Tue or Sun), plus twice-a-week Mon & Wed (Rosemary Brown) and Tue & Thu (Kensington) sets starting early January or early February. Class times are listed in WebReg."
   },
   "registration": {
-    "status": "unknown",
+    "status": "open",
     "url": "https://www.burnaby.ca/webreg",
-    "note": "Residents register 30 days before a set starts (non-residents 27 days), at 10am. One set at a time; free helmet rental."
+    "note": "Most winter sets opened for registration in early December. The February twice-a-week sets open January 8 (Kensington) and January 9 (Rosemary Brown) for residents. Residents register 30 days before a set starts (non-residents 27 days), at 10am. One set at a time; free helmet rental."
   },
   "sourceURL": "https://www.burnaby.ca/recreation-and-arts/activities-and-registration/skating-lessons",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "亲子班2–5岁，Gliders 3–6岁，Blades 6–12岁，青少年12–18岁。",
-      "schedule.season": "全年分期开课",
-      "registration.note": "居民在每期开课前30天上午10点报名（非居民27天）。每次只能报一期；头盔免费租借。"
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季儿童课程1月至3月：每周一次的课程在Bill Copeland（周三或周五）、Kensington（周六）和Rosemary Brown（周二或周日）；另有每周两次的课程，Rosemary Brown周一和周三、Kensington周二和周四，于1月初或2月初开课。上课时间见WebReg。",
+      "registration.note": "大部分冬季课程已于12月初开放报名。2月开课的每周两次课程，居民于1月8日（Kensington）和1月9日（Rosemary Brown）开放报名。居民在每期开课前30天上午10点报名（非居民27天）。每次只能报一期；头盔免费租借。"
     },
     "zh-Hant": {
       "eligibility.note": "親子班2–5歲，Gliders 3–6歲，Blades 6–12歲，青少年12–18歲。",
-      "schedule.season": "全年分期開課",
-      "registration.note": "居民在每期開課前30天上午10點報名（非居民27天）。每次只能報一期；頭盔免費借用。"
+      "schedule.season": "2027年冬季",
+      "schedule.note": "冬季兒童課程1月至3月：每週一次的課程在Bill Copeland（週三或週五）、Kensington（週六）和Rosemary Brown（週二或週日）；另有每週兩次的課程，Rosemary Brown週一和週三、Kensington週二和週四，於1月初或2月初開課。上課時間見WebReg。",
+      "registration.note": "大部分冬季課程已於12月初開放報名。2月開課的每週兩次課程，居民於1月8日（Kensington）和1月9日（Rosemary Brown）開放報名。居民在每期開課前30天上午10點報名（非居民27天）。每次只能報一期；頭盔免費借用。"
     }
   }
 }

@@ -28,7 +28,41 @@
   "level": "all",
   "schedule": {
     "season": "Spring 2027",
-    "note": "Wednesday practice at VTT (U5-U6 5-6pm, U7-U8 6-7pm, U9-U10 7-8pm), April 7 to June 16, plus weekend games (boys Saturday, girls Sunday). U8-U10 can add a Monday practice at Hillcrest."
+    "startDate": "2027-04-05",
+    "endDate": "2027-06-20",
+    "sessions": [
+      {
+        "weekday": "wed",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "weekday": "wed",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "weekday": "wed",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "weekday": "mon",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "weekday": "mon",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "weekday": "mon",
+        "start": "19:00",
+        "end": "20:00"
+      }
+    ],
+    "note": "One practice a week: Wednesdays at VTT, April 7 to June 16 (U5-U6 5-6pm, U7-U8 6-7pm, U9-U10 7-8pm). Two a week (U8-U10): Mondays and Wednesdays at Hillcrest Mini Turf, April 5 to June 16 (U8 5-6pm, U9 6-7pm, U10 7-8pm). Plus weekend games between 9am and noon: boys Saturdays (Kits High / Livingston), girls Sundays (Trillium / Memorial), until June 19-20."
   },
   "price": {
     "amount": 220,
@@ -41,16 +75,16 @@
     "url": "https://www.vafc.ca/training"
   },
   "sourceURL": "https://www.vafc.ca/training",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "2027年春季",
-      "schedule.note": "周三在VTT训练（U5–U6 17:00–18:00，U7–U8 18:00–19:00，U9–U10 19:00–20:00），4月7日至6月16日，另有周末比赛（男孩周六，女孩周日）。U8–U10可加选周一在Hillcrest的训练。",
+      "schedule.note": "每周一次训练：周三在VTT，4月7日至6月16日（U5–U6 17:00–18:00，U7–U8 18:00–19:00，U9–U10 19:00–20:00）。每周两次（U8–U10）：周一和周三在Hillcrest Mini Turf，4月5日至6月16日（U8 17:00–18:00，U9 18:00–19:00，U10 19:00–20:00）。另有周末比赛，时间在9:00–12:00之间：男孩周六（Kits High / Livingston），女孩周日（Trillium / Memorial），至6月19–20日。",
       "price.note": "每周一次训练$220；每周两次（U8–U10）$325。2027年1月6日前早鸟价九折；之后仍可报名。"
     },
     "zh-Hant": {
       "schedule.season": "2027年春季",
-      "schedule.note": "週三在VTT練習（U5–U6 17:00–18:00，U7–U8 18:00–19:00，U9–U10 19:00–20:00），4月7日至6月16日，另有週末比賽（男孩週六，女孩週日）。U8–U10可加選週一在Hillcrest的練習。",
+      "schedule.note": "每週一次練習：週三在VTT，4月7日至6月16日（U5–U6 17:00–18:00，U7–U8 18:00–19:00，U9–U10 19:00–20:00）。每週兩次（U8–U10）：週一和週三在Hillcrest Mini Turf，4月5日至6月16日（U8 17:00–18:00，U9 18:00–19:00，U10 19:00–20:00）。另有週末比賽，時間在9:00–12:00之間：男孩週六（Kits High / Livingston），女孩週日（Trillium / Memorial），至6月19–20日。",
       "price.note": "每週一次練習$220；每週兩次（U8–U10）$325。2027年1月6日前早鳥價九折；之後仍可報名。"
     }
   }

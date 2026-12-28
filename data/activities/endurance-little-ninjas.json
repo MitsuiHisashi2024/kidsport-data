@@ -23,7 +23,7 @@
       { "weekday": "wed", "start": "16:00", "end": "16:45" },
       { "weekday": "thu", "start": "16:00", "end": "16:45" }
     ],
-    "note": "Little Ninjas: Friday and Saturday. Tigers: Monday to Thursday."
+    "note": "Little Ninjas: Fri 4:00–4:40 pm, Sat 9:45–10:25 am. Tigers: Mon–Thu 4:00–4:45 pm (Fri 4:45–5:30 pm make-up class). No Little Ninjas class on Sat Jan 2."
   },
   "registration": {
     "status": "open",
@@ -31,18 +31,18 @@
     "note": "First class is free (Saturday afternoons, ages 4-13)."
   },
   "sourceURL": "https://www.endurancetaekwondo.com/port-coquitlam/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "这两个级别不进行对练。另有7–13岁的少儿班。",
       "schedule.season": "2027年冬季（1月2日起）",
-      "schedule.note": "Little Ninjas：周五和周六。Tigers：周一至周四。",
+      "schedule.note": "Little Ninjas：周五下午4:00–4:40，周六上午9:45–10:25。Tigers：周一至周四下午4:00–4:45（周五下午4:45–5:30为补课）。1月2日（周六）Little Ninjas停课。",
       "registration.note": "首节课免费（周六下午，4–13岁）。"
     },
     "zh-Hant": {
       "eligibility.note": "這兩個級別不進行對練。另有7–13歲的少年班。",
       "schedule.season": "2027年冬季（1月2日起）",
-      "schedule.note": "Little Ninjas：週五和週六。Tigers：週一至週四。",
+      "schedule.note": "Little Ninjas：週五下午4:00–4:40，週六上午9:45–10:25。Tigers：週一至週四下午4:00–4:45（週五下午4:45–5:30為補課）。1月2日（週六）Little Ninjas停課。",
       "registration.note": "第一堂課免費（週六下午，4–13歲）。"
     }
   }

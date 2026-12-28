@@ -37,24 +37,24 @@
   "registration": {
     "status": "open",
     "url": "https://www.tcthunder.ca/register",
-    "note": "Early bird pricing until February 1."
+    "note": "Early bird pricing until February 1. Registration closes March 15."
   },
   "sourceURL": "https://www.tcthunder.ca/register",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.residency": "Coquitlam、Port Coquitlam、Port Moody、Anmore和Belcarra居民",
       "eligibility.note": "5U和7U球员会尽量安排在离家最近的球场。",
       "schedule.season": "2027年春季",
       "price.note": "早鸟价$125（5U）至$390（18U）；早鸟截止后，9U及以上组别加收$20。",
-      "registration.note": "2月1日前享早鸟价。"
+      "registration.note": "2月1日前享早鸟价。报名于3月15日截止。"
     },
     "zh-Hant": {
       "eligibility.residency": "Coquitlam、Port Coquitlam、Port Moody、Anmore和Belcarra居民",
       "eligibility.note": "5U和7U球員會盡量安排在離家最近的球場。",
       "schedule.season": "2027年春季",
       "price.note": "早鳥價$125（5U）至$390（18U）；早鳥截止後，9U及以上組別加收$20。",
-      "registration.note": "2月1日前享早鳥價。"
+      "registration.note": "2月1日前享早鳥價。報名於3月15日截止。"
     }
   }
 }

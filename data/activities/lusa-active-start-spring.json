@@ -26,6 +26,8 @@
   "level": "beginner",
   "schedule": {
     "season": "Spring 2027",
+    "startDate": "2027-04-11",
+    "endDate": "2027-06-06",
     "note": "Weekly session, April 11 to June 6 (no session Victoria Day weekend). Exact times are posted two weeks before the start."
   },
   "price": {
@@ -39,7 +41,7 @@
     "url": "https://lusa.ca/pages/active-start-u4-u5"
   },
   "sourceURL": "https://lusa.ca/pages/active-start-u4-u5",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "2027年春季",

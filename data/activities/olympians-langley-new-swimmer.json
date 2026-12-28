@@ -17,7 +17,7 @@
   "level": "beginner",
   "schedule": {
     "season": "2026-27 season",
-    "note": "Langley assessments on December 28 and 30, 2026, and January 16, 2027. Ten minutes in the water."
+    "note": "Langley assessments on December 30, 2026 (book by December 29) and January 16, 2027 (book by January 15, 8pm). Ten minutes in the water; arrive 10 minutes early."
   },
   "registration": {
     "status": "open",
@@ -25,18 +25,18 @@
     "note": "Book and pay online before the day; no walk-ups. Passing doesn't guarantee a spot."
   },
   "sourceURL": "https://www.olympiansbc.com/program-info/2026-27-new-swimmer-assessment",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "须能适应深水并独立游25米（约Swimmer 3）。评估后分组。",
       "schedule.season": "2026–27赛季",
-      "schedule.note": "兰里评估日期：2026年12月28日、30日和2027年1月16日。下水约10分钟。",
+      "schedule.note": "兰里评估日期：2026年12月30日（12月29日前预约）和2027年1月16日（1月15日20:00前预约）。下水约10分钟；请提前10分钟到达。",
       "registration.note": "须提前网上预约并付款，不接受现场报名。通过评估不保证有名额。"
     },
     "zh-Hant": {
       "eligibility.note": "須能適應深水並獨立游25米（約Swimmer 3）。評估後分組。",
       "schedule.season": "2026–27球季",
-      "schedule.note": "蘭里評估日期：2026年12月28日、30日和2027年1月16日。下水約10分鐘。",
+      "schedule.note": "蘭里評估日期：2026年12月30日（12月29日前預約）和2027年1月16日（1月15日20:00前預約）。下水約10分鐘；請提前10分鐘到達。",
       "registration.note": "須提前網上預約並付款，不接受現場報名。通過評估不保證有名額。"
     }
   }

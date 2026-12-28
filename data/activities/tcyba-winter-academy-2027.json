@@ -16,22 +16,46 @@
   },
   "level": "all",
   "schedule": {
-    "season": "Winter 2027 (Jan-Mar, 10 weekly sessions)"
+    "season": "Winter 2027 (Jan-Mar)",
+    "startDate": "2027-01-05",
+    "endDate": "2027-03-11",
+    "sessions": [
+      { "weekday": "tue", "start": "17:00", "end": "18:30" },
+      { "weekday": "tue", "start": "18:00", "end": "19:30" },
+      { "weekday": "tue", "start": "18:30", "end": "20:00" },
+      { "weekday": "tue", "start": "19:30", "end": "21:00" },
+      { "weekday": "wed", "start": "17:00", "end": "18:00" },
+      { "weekday": "wed", "start": "18:00", "end": "19:00" },
+      { "weekday": "thu", "start": "17:00", "end": "18:30" },
+      { "weekday": "thu", "start": "18:30", "end": "20:00" },
+      { "weekday": "sun", "start": "13:00", "end": "15:00" }
+    ],
+    "note": "Gr 3/4 co-ed: Wed 5-6 pm and Gr 5/6 co-ed: Wed 6-7 pm (Citadel Middle, Jan 6-Mar 10). Gr 4/5/6 girls: Tue 6-7:30 pm and boys: Tue 7:30-9 pm (Maple Creek Middle, Jan 5-Mar 9). Gr 7/8 girls: Tue 5-6:30 pm and boys: Tue 6:30-8 pm (Pitt River Middle, Jan 5-Mar 9). Gr 4/5/6 co-ed: Thu 5-6:30 pm and Gr 7/8/9 co-ed: Thu 6:30-8 pm (Montgomery Middle, Jan 7-Mar 11). Gr 5/6/7 girls: 5 Sundays 1-3 pm (Pinetree CC, Jan 17-Mar 7)."
+  },
+  "price": {
+    "amount": 120,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "$150 for the 1-hour Wednesday groups, $225 for the 90-minute Tuesday and Thursday groups, $120 for the 5 Sunday sessions."
   },
   "registration": {
     "status": "open",
     "url": "https://www.tcyba.org/post/copy-of-winter-2027-academy-registration-now-open",
     "note": "Footwork, ball handling, shooting, finishing, decision-making. Serves all Tri-Cities."
   },
-  "sourceURL": "https://www.tcyba.org/",
-  "lastVerified": "2026-12-24",
+  "sourceURL": "https://www.tcyba.org/post/copy-of-winter-2027-academy-registration-now-open",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "schedule.season": "2027年冬季（1–3月，每周1次，共10次）",
+      "schedule.season": "2027年冬季（1–3月）",
+      "schedule.note": "3/4年级男女混合：周三5–6pm；5/6年级男女混合：周三6–7pm（Citadel Middle，1月6日–3月10日）。4/5/6年级女子：周二6–7:30pm；男子：周二7:30–9pm（Maple Creek Middle，1月5日–3月9日）。7/8年级女子：周二5–6:30pm；男子：周二6:30–8pm（Pitt River Middle，1月5日–3月9日）。4/5/6年级男女混合：周四5–6:30pm；7/8/9年级男女混合：周四6:30–8pm（Montgomery Middle，1月7日–3月11日）。5/6/7年级女子：共5个周日1–3pm（Pinetree CC，1月17日–3月7日）。",
+      "price.note": "周三1小时班$150，周二和周四90分钟班$225，周日5次课$120。",
       "registration.note": "训练内容包括步法、运球、投篮、终结和临场判断。面向三市（Tri-Cities）所有家庭。"
     },
     "zh-Hant": {
-      "schedule.season": "2027年冬季（1–3月，每週1次，共10次）",
+      "schedule.season": "2027年冬季（1–3月）",
+      "schedule.note": "3/4年級男女混合：週三5–6pm；5/6年級男女混合：週三6–7pm（Citadel Middle，1月6日–3月10日）。4/5/6年級女子：週二6–7:30pm；男子：週二7:30–9pm（Maple Creek Middle，1月5日–3月9日）。7/8年級女子：週二5–6:30pm；男子：週二6:30–8pm（Pitt River Middle，1月5日–3月9日）。4/5/6年級男女混合：週四5–6:30pm；7/8/9年級男女混合：週四6:30–8pm（Montgomery Middle，1月7日–3月11日）。5/6/7年級女子：共5個週日1–3pm（Pinetree CC，1月17日–3月7日）。",
+      "price.note": "週三1小時班$150，週二和週四90分鐘班$225，週日5堂課$120。",
       "registration.note": "訓練內容包括步法、運球、投籃、上籃終結和臨場判斷。歡迎三市（Tri-Cities）所有家庭參加。"
     }
   }

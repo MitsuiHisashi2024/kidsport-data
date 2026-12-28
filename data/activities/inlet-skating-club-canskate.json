@@ -15,26 +15,30 @@
     "address": "300 Ioco Rd, Port Moody, BC"
   },
   "eligibility": {
-    "note": "CSA-approved helmet mandatory until Stage 6."
+    "note": "CSA-approved helmet mandatory until Stage 6. PreCanSkate for ages 3-5 runs at the same time as CanSkate."
   },
   "level": "beginner",
   "schedule": {
-    "season": "Seasonal"
+    "season": "Fall/Winter 2026-27",
+    "startDate": "2026-09-14",
+    "note": "Last day of winter skating is Mar 12, 2027. No skating on Family Day (Feb 15). Weekly times are in the club's schedule PDF."
   },
   "registration": {
     "status": "unknown",
-    "url": "https://www.inletskatingclub.com/canskate-1"
+    "url": "https://www.inletskatingclub.com/registration"
   },
   "sourceURL": "https://www.inletskatingclub.com/canskate-1",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "达到第6阶段（Stage 6）之前必须佩戴CSA认证头盔。",
-      "schedule.season": "按季开课"
+      "eligibility.note": "达到第6阶段（Stage 6）之前必须佩戴CSA认证头盔。面向3–5岁的PreCanSkate与CanSkate同时段上课。",
+      "schedule.season": "2026–27秋冬季",
+      "schedule.note": "冬季滑冰最后一天为2027年3月12日。Family Day（2月15日）停课。每周上课时间请见俱乐部课程表PDF。"
     },
     "zh-Hant": {
-      "eligibility.note": "達到第6階段（Stage 6）之前必須佩戴CSA認證頭盔。",
-      "schedule.season": "按季開課"
+      "eligibility.note": "達到第6階段（Stage 6）之前必須佩戴CSA認證頭盔。適合3–5歲的PreCanSkate與CanSkate同時段上課。",
+      "schedule.season": "2026–27秋冬季",
+      "schedule.note": "冬季滑冰最後一天為2027年3月12日。Family Day（2月15日）停課。每週上課時間請見俱樂部課程表PDF。"
     }
   }
 }

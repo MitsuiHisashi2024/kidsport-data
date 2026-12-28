@@ -10,7 +10,7 @@
   "sport": "basketball",
   "city": "vancouver",
   "venue": {
-    "name": "West Side elementary schools (Tennyson, Maple Grove, Kitchener, and more)"
+    "name": "Vancouver elementary schools (Annie B. Jamieson, Lord Nelson, Maple Grove, Henry Hudson, Lord Kitchener)"
   },
   "eligibility": {
     "minAge": 6,
@@ -20,24 +20,37 @@
   "level": "all",
   "schedule": {
     "season": "Winter 2027",
-    "note": "Winter session January 4 to March 8. Days and times vary by school; check the club's schedule for open spots."
+    "startDate": "2027-01-04",
+    "endDate": "2027-03-08",
+    "note": "One-hour practices starting at 5, 6 or 7pm, in age groups. Annie B. Jamieson Mon/Wed/Fri; Lord Nelson Mon/Tue; Maple Grove Wed; Henry Hudson (girls only) Wed; Lord Kitchener Thu/Fri. Choose 1-3 days a week."
+  },
+  "price": {
+    "amount": 225,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "1 day a week $225, 2 days $350, 3 days $475. A $45 practice jersey is required for Winter 2027. A $35 trial practice is available where there's space."
   },
   "registration": {
-    "status": "unknown",
-    "url": "https://vancouvereagles.com/programs/"
+    "status": "open",
+    "url": "https://vancouvereagles.com/registration",
+    "note": "Most sessions have spots; some Maple Grove and Lord Kitchener times are full with a waitlist."
   },
-  "sourceURL": "https://vancouvereagles.com/programs/",
-  "lastVerified": "2026-12-26",
+  "sourceURL": "https://vancouvereagles.com/programs/youth-basketball-development-program/",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "男女混合，按年龄分组；Henry Hudson小学有女生专班。",
       "schedule.season": "2027年冬季",
-      "schedule.note": "冬季课程1月4日至3月8日。上课日和时间因学校而异；请查看俱乐部课表了解余位。"
+      "schedule.note": "每节训练一小时，于17:00、18:00或19:00开始，按年龄分组。Annie B. Jamieson周一/三/五；Lord Nelson周一/二；Maple Grove周三；Henry Hudson（女生专班）周三；Lord Kitchener周四/五。每周可选1–3天。",
+      "price.note": "每周1天$225，2天$350，3天$475。2027年冬季须购买$45训练球衣。有空位的场地可付$35试训一次。",
+      "registration.note": "大部分时段仍有名额；Maple Grove和Lord Kitchener部分时段已满，可登记候补。"
     },
     "zh-Hant": {
       "eligibility.note": "男女混合，按年齡分組；Henry Hudson小學有女生專班。",
       "schedule.season": "2027年冬季",
-      "schedule.note": "冬季課程1月4日至3月8日。上課日和時間因學校而異；請查看球會課表了解餘位。"
+      "schedule.note": "每節練習一小時，於17:00、18:00或19:00開始，按年齡分組。Annie B. Jamieson週一/三/五；Lord Nelson週一/二；Maple Grove週三；Henry Hudson（女生專班）週三；Lord Kitchener週四/五。每週可選1–3天。",
+      "price.note": "每週1天$225，2天$350，3天$475。2027年冬季須購買$45練習球衣。有空位的場地可付$35試練一次。",
+      "registration.note": "大部分時段仍有名額；Maple Grove和Lord Kitchener部分時段已滿，可登記候補。"
     }
   }
 }

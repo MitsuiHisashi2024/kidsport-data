@@ -10,27 +10,32 @@
   "sport": "basketball",
   "city": "portCoquitlam",
   "eligibility": {
-    "grades": "3-7",
-    "minAge": 8,
-    "maxAge": 13
+    "grades": "K-7",
+    "minAge": 5,
+    "maxAge": 13,
+    "note": "Jr. Excel: Kindergarten to Grade 2. EYBL 3x3: Grades 3-7."
   },
   "level": "all",
   "schedule": {
     "season": "Seasonal"
   },
   "registration": {
-    "status": "unknown",
+    "status": "open",
     "url": "https://excelbasketball.com/youth/league",
     "note": "Locations include Moody Middle School and Heritage Woods Secondary."
   },
   "sourceURL": "https://excelbasketball.com/youth/league",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
+      "eligibility.grades": "幼儿园至7年级",
+      "eligibility.note": "Jr. Excel：幼儿园至2年级。EYBL 3x3：3–7年级。",
       "schedule.season": "按季开课",
       "registration.note": "上课地点包括Moody Middle School和Heritage Woods Secondary。"
     },
     "zh-Hant": {
+      "eligibility.grades": "幼稚園至7年級",
+      "eligibility.note": "Jr. Excel：幼稚園至2年級。EYBL 3x3：3–7年級。",
       "schedule.season": "按季開課",
       "registration.note": "上課地點包括Moody Middle School和Heritage Woods Secondary。"
     }

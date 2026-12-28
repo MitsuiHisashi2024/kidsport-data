@@ -30,18 +30,18 @@
   "registration": {
     "status": "unknown",
     "url": "https://www.coquitlam.ca/registration",
-    "note": "Free helmets for lessons; CSA-approved helmet required (no bike helmets)."
+    "note": "Spring 2027 skating lesson registration opens February 9 for residents and February 11 for non-residents. Free helmets for lessons; CSA-approved helmet required (no bike helmets)."
   },
   "sourceURL": "https://www.coquitlam.ca/1101/Skating",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "按季开课",
-      "registration.note": "上课免费提供头盔；须佩戴CSA认证头盔（不可用自行车头盔）。"
+      "registration.note": "2027年春季溜冰课报名：居民2月9日开放，非居民2月11日开放。上课免费提供头盔；须佩戴CSA认证头盔（不可用自行车头盔）。"
     },
     "zh-Hant": {
       "schedule.season": "按季開課",
-      "registration.note": "上課時免費提供頭盔；須佩戴CSA認證頭盔（不可使用單車頭盔）。"
+      "registration.note": "2027年春季溜冰課報名：居民2月9日開放，非居民2月11日開放。上課時免費提供頭盔；須佩戴CSA認證頭盔（不可使用單車頭盔）。"
     }
   }
 }

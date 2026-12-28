@@ -22,7 +22,7 @@
     "season": "Winter 2027",
     "startDate": "2027-01-04",
     "endDate": "2027-03-10",
-    "note": "Swimmer 2-6 classes on weekdays and weekends; some Swimmer 2 classes are already full."
+    "note": "Swimmer 2-6 classes on weekdays and weekends; some Swimmer 2 classes are already full. Examples: Swimmer 5, Mondays 3:45-4:30 pm, January 4 to March 8 (no class Feb 15, $90.54); Swimmer 2, Saturdays 4:30-5 pm, January 9 to March 6 (no class Jan 23, $53.68)."
   },
   "price": {
     "amount": 54,
@@ -34,20 +34,20 @@
     "url": "https://www.nvrc.ca/programs-memberships/find-program",
     "note": "Full classes have a waitlist in the portal."
   },
-  "sourceURL": "https://www.nvrc.ca/programs-memberships/find-program/swimmer-4-6-12yrs",
-  "lastVerified": "2026-12-26",
+  "sourceURL": "https://www.nvrc.ca/programs-memberships/find-program/swimmer-5-6-12yrs",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "Swimmer 1–6级；须先完成下一级。公众游泳时段可免费评估。",
       "schedule.season": "2027年冬季",
-      "schedule.note": "Swimmer 2–6级在工作日和周末都有课；部分Swimmer 2班已满。",
+      "schedule.note": "Swimmer 2–6级在工作日和周末都有课；部分Swimmer 2班已满。例如：Swimmer 5，1月4日至3月8日每周一下午3:45–4:30（2月15日停课，$90.54）；Swimmer 2，1月9日至3月6日每周六下午4:30–5:00（1月23日停课，$53.68）。",
       "price.note": "视级别每期约$54–$101。",
       "registration.note": "满额课程可在系统中登记候补。"
     },
     "zh-Hant": {
       "eligibility.note": "Swimmer 1–6級；須先完成下一級。公眾游泳時段可免費評估。",
       "schedule.season": "2027年冬季",
-      "schedule.note": "Swimmer 2–6級在平日和週末都有課；部分Swimmer 2班已滿。",
+      "schedule.note": "Swimmer 2–6級在平日和週末都有課；部分Swimmer 2班已滿。例如：Swimmer 5，1月4日至3月8日每週一下午3:45–4:30（2月15日停課，$90.54）；Swimmer 2，1月9日至3月6日每週六下午4:30–5:00（1月23日停課，$53.68）。",
       "price.note": "視級別每期約$54–$101。",
       "registration.note": "滿額課程可在系統中登記候補。"
     }

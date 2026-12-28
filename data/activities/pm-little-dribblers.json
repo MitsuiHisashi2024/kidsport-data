@@ -17,41 +17,42 @@
   "level": "beginner",
   "schedule": {
     "season": "Winter 2027",
-    "startDate": "2027-02-12",
-    "endDate": "2027-03-05",
+    "startDate": "2027-01-06",
+    "endDate": "2027-03-10",
     "sessions": [
-      {"weekday": "fri", "start": "15:45", "end": "16:15"}
+      {"weekday": "wed", "start": "16:45", "end": "17:45"}
     ],
-    "note": "4 sessions at Pitt Meadows Recreation Centre. Program #16195."
+    "note": "10 sessions in the full gym at Pitt Meadows Recreation Centre, taught by Northside Attack. Program #16177."
   },
   "venue": {
     "name": "Pitt Meadows Recreation Centre"
   },
   "price": {
-    "amount": 40,
+    "amount": 180,
+    "currency": "CAD",
     "unit": "season",
-    "note": "For all 4 sessions."
+    "note": "For all 10 sessions."
   },
   "registration": {
-    "status": "unknown",
-    "note": "Register with the City of Pitt Meadows using program #16195."
+    "status": "open",
+    "note": "Winter registration opened December 1. Register with the City of Pitt Meadows (604-465-2470, online or in person) using program #16177."
   },
   "sourceURL": "https://user-fk0ab4w.cld.bz/Winter-2027-Pitt-Meadows-Guide",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "适合篮球新手：运球、传球、投篮和团队配合。",
       "schedule.season": "2027冬季",
-      "schedule.note": "共4节，在Pitt Meadows Recreation Centre。课程编号#16195。",
-      "price.note": "4节课总价。",
-      "registration.note": "向City of Pitt Meadows报名，课程编号#16195。"
+      "schedule.note": "共10节，在Pitt Meadows Recreation Centre全场体育馆，由Northside Attack执教。课程编号#16177。",
+      "price.note": "10节课总价。",
+      "registration.note": "冬季报名已于12月1日开放。请向City of Pitt Meadows报名（电话604-465-2470、网上或现场），课程编号#16177。"
     },
     "zh-Hant": {
       "eligibility.note": "適合籃球新手：運球、傳球、投籃和團隊配合。",
       "schedule.season": "2027冬季",
-      "schedule.note": "共4節，在Pitt Meadows Recreation Centre。課程編號#16195。",
-      "price.note": "4節課總價。",
-      "registration.note": "向City of Pitt Meadows報名，課程編號#16195。"
+      "schedule.note": "共10節，在Pitt Meadows Recreation Centre全場體育館，由Northside Attack執教。課程編號#16177。",
+      "price.note": "10節課總價。",
+      "registration.note": "冬季報名已於12月1日開放。請向City of Pitt Meadows報名（電話604-465-2470、網上或現場），課程編號#16177。"
     }
   }
 }

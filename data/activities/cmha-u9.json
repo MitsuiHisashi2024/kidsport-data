@@ -12,8 +12,8 @@
   "city": "coquitlam",
   "eligibility": {
     "birthYears": [
-      2017,
-      2018
+      2018,
+      2019
     ],
     "minAge": 7,
     "maxAge": 9
@@ -34,7 +34,7 @@
     "note": "Online via TeamSnap; pre-registration required; credit card only."
   },
   "sourceURL": "https://coquitlamminorhockey.org/registration_updates/",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "schedule.season": "2026–27赛季",

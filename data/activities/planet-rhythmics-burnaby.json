@@ -16,40 +16,40 @@
   "eligibility": {
     "minAge": 3,
     "maxAge": 18,
-    "note": "Chiclets (3-4), iGym 1 (4-6), iGym 2 (6-7), Boys (5-8), Flexible Like Us (9-18)."
+    "note": "Chiclets (girls 3-4), iGym 1 (4-6), iGym 2 (6-7, assessment required), Boys (5-8), Flexible Like Us (9-18)."
   },
   "level": "beginner",
   "schedule": {
     "season": "2026-27 season",
-    "note": "One or two classes a week; book a free trial first. The Burnaby studio opens January 1; boys' class and 9-18 flexibility class are here."
+    "note": "One or two classes a week; book a free trial first. The Burnaby studio opens January 1. Chiclets Mon-Fri 1:30-2:15pm or Sat/Sun 10-10:45am; iGym 1 Mon/Wed/Fri 3:30-4:30 or 4:30-5:30pm, Sat 12-1 or 2-3pm, Sun 1-2pm; iGym 2 Mon/Wed/Fri 5:30-7pm or Sun 10:45am-12:15pm; Boys Sat 3-4pm or Sun 9-10am; Flexible Like Us Mon 7-8pm or Sat 6-7pm."
   },
   "price": {
     "amount": 115,
     "currency": "CAD",
     "unit": "month",
-    "note": "From $115 a month (one class a week); two classes a week from $155."
+    "note": "One class a week $115-$180 a month depending on the class; two a week $200-$320. Plus a yearly registration fee ($100; $50 for the boys' class). Paying by the term saves up to $5 a month."
   },
   "registration": {
     "status": "open",
     "url": "https://planetvan.ca/",
-    "note": "Spots available in recreational classes."
+    "note": "Spots available in most classes; the Saturday Chiclets class has a waitlist."
   },
   "sourceURL": "https://planetvan.ca/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "Chiclets（3–4岁）、iGym 1（4–6岁）、iGym 2（6–7岁）、男孩班（5–8岁）、Flexible Like Us（9–18岁）。",
+      "eligibility.note": "Chiclets（3–4岁女孩）、iGym 1（4–6岁）、iGym 2（6–7岁，需评估）、男孩班（5–8岁）、Flexible Like Us（9–18岁）。",
       "schedule.season": "2026–27赛季",
-      "schedule.note": "每周一至两节；可先预约免费试课。本拿比场馆1月1日启用；男孩班和9–18岁柔韧班在此上课。",
-      "price.note": "每月$115起（每周一节）；每周两节$155起。",
-      "registration.note": "康乐班仍有名额。"
+      "schedule.note": "每周一至两节；可先预约免费试课。本拿比场馆1月1日启用。Chiclets周一至周五13:30–14:15或周六/周日10:00–10:45；iGym 1周一/三/五15:30–16:30或16:30–17:30，周六12:00–13:00或14:00–15:00，周日13:00–14:00；iGym 2周一/三/五17:30–19:00或周日10:45–12:15；男孩班周六15:00–16:00或周日9:00–10:00；Flexible Like Us周一19:00–20:00或周六18:00–19:00。",
+      "price.note": "每周一节每月$115–$180（视课程而定）；每周两节$200–$320。另付年度注册费（$100；男孩班$50）。按学期付款每月最多省$5。",
+      "registration.note": "大部分课程仍有名额；周六Chiclets班需候补。"
     },
     "zh-Hant": {
-      "eligibility.note": "Chiclets（3–4歲）、iGym 1（4–6歲）、iGym 2（6–7歲）、男孩班（5–8歲）、Flexible Like Us（9–18歲）。",
+      "eligibility.note": "Chiclets（3–4歲女孩）、iGym 1（4–6歲）、iGym 2（6–7歲，需評估）、男孩班（5–8歲）、Flexible Like Us（9–18歲）。",
       "schedule.season": "2026–27球季",
-      "schedule.note": "每週一至兩節；可先預約免費試堂。本拿比場館1月1日啟用；男孩班和9–18歲柔韌班在此上課。",
-      "price.note": "每月$115起（每週一節）；每週兩節$155起。",
-      "registration.note": "康樂班仍有名額。"
+      "schedule.note": "每週一至兩節；可先預約免費試堂。本拿比場館1月1日啟用。Chiclets週一至週五13:30–14:15或週六/週日10:00–10:45；iGym 1週一/三/五15:30–16:30或16:30–17:30，週六12:00–13:00或14:00–15:00，週日13:00–14:00；iGym 2週一/三/五17:30–19:00或週日10:45–12:15；男孩班週六15:00–16:00或週日9:00–10:00；Flexible Like Us週一19:00–20:00或週六18:00–19:00。",
+      "price.note": "每週一節每月$115–$180（視課程而定）；每週兩節$200–$320。另付年度註冊費（$100；男孩班$50）。按學期付款每月最多省$5。",
+      "registration.note": "大部分課程仍有名額；週六Chiclets班需候補。"
     }
   }
 }

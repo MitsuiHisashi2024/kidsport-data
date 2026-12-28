@@ -14,42 +14,64 @@
     "address": "428 Great Northern Way, Vancouver, BC"
   },
   "eligibility": {
-    "minAge": 3,
-    "maxAge": 18,
-    "note": "Chiclets (3-4), iGym 1 (4-6), iGym 2 (6-7), Boys (5-8), Flexible Like Us (9-18)."
+    "minAge": 4,
+    "maxAge": 7,
+    "note": "iGym 1 (4-6) and iGym 2 (6-7, assessment required) at this location. Chiclets, boys' and Flexible Like Us classes are at the Burnaby studio only."
   },
   "level": "beginner",
   "schedule": {
     "season": "2026-27 season",
-    "note": "One or two classes a week; book a free trial first."
+    "sessions": [
+      {
+        "weekday": "wed",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "weekday": "fri",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "weekday": "wed",
+        "start": "18:30",
+        "end": "20:00"
+      },
+      {
+        "weekday": "fri",
+        "start": "18:30",
+        "end": "20:00"
+      }
+    ],
+    "note": "iGym 1 Wednesday or Friday 5:30-6:30pm; iGym 2 Wednesday or Friday 6:30-8pm. One or two classes a week; book a free trial first."
   },
   "price": {
-    "amount": 115,
+    "amount": 155,
     "currency": "CAD",
     "unit": "month",
-    "note": "From $115 a month (one class a week); two classes a week from $155."
+    "note": "iGym 1: $155 a month for one class a week, $255 for two. iGym 2: $180 / $320. Plus $100 yearly registration. Paying by the term saves up to $5 a month."
   },
   "registration": {
     "status": "open",
     "url": "https://planetvan.ca/",
-    "note": "Spots available in recreational classes."
+    "note": "Spots available except Friday iGym 1, which has a waitlist."
   },
   "sourceURL": "https://planetvan.ca/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "Chiclets（3–4岁）、iGym 1（4–6岁）、iGym 2（6–7岁）、男孩班（5–8岁）、Flexible Like Us（9–18岁）。",
+      "eligibility.note": "本场地开设iGym 1（4–6岁）和iGym 2（6–7岁，需评估）。Chiclets、男孩班和Flexible Like Us只在本拿比场馆上课。",
       "schedule.season": "2026–27赛季",
-      "schedule.note": "每周一至两节；可先预约免费试课。",
-      "price.note": "每月$115起（每周一节）；每周两节$155起。",
-      "registration.note": "康乐班仍有名额。"
+      "schedule.note": "iGym 1周三或周五17:30–18:30；iGym 2周三或周五18:30–20:00。每周一至两节；可先预约免费试课。",
+      "price.note": "iGym 1：每周一节每月$155，两节$255。iGym 2：$180 / $320。另付每年$100注册费。按学期付款每月最多省$5。",
+      "registration.note": "仍有名额，周五iGym 1班需候补。"
     },
     "zh-Hant": {
-      "eligibility.note": "Chiclets（3–4歲）、iGym 1（4–6歲）、iGym 2（6–7歲）、男孩班（5–8歲）、Flexible Like Us（9–18歲）。",
+      "eligibility.note": "本場地開設iGym 1（4–6歲）和iGym 2（6–7歲，需評估）。Chiclets、男孩班和Flexible Like Us只在本拿比場館上課。",
       "schedule.season": "2026–27球季",
-      "schedule.note": "每週一至兩節；可先預約免費試堂。",
-      "price.note": "每月$115起（每週一節）；每週兩節$155起。",
-      "registration.note": "康樂班仍有名額。"
+      "schedule.note": "iGym 1週三或週五17:30–18:30；iGym 2週三或週五18:30–20:00。每週一至兩節；可先預約免費試堂。",
+      "price.note": "iGym 1：每週一節每月$155，兩節$255。iGym 2：$180 / $320。另付每年$100註冊費。按學期付款每月最多省$5。",
+      "registration.note": "仍有名額，週五iGym 1班需候補。"
     }
   }
 }

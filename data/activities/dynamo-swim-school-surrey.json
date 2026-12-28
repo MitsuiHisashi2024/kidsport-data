@@ -35,24 +35,32 @@
     ],
     "note": "Guildford Pool, weekend afternoons."
   },
+  "price": {
+    "amount": 145,
+    "currency": "CAD",
+    "unit": "month",
+    "note": "Seals 1-3: $165 a month for one day a week ($330 for two). Seals 4-7: $145 a month ($290 for two days)."
+  },
   "registration": {
     "status": "open",
     "url": "https://dynamoswimclub.net/",
     "note": "Registration is ongoing; call the club to join."
   },
   "sourceURL": "https://dynamoswimclub.net/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "学习四种泳姿、出发和转身；可升入竞技队。",
       "schedule.season": "2026–27赛季",
       "schedule.note": "Guildford泳池，周末下午。",
+      "price.note": "Seals 1–3：每周一天每月$165（每周两天$330）。Seals 4–7：每月$145（每周两天$290）。",
       "registration.note": "持续招生中；请致电俱乐部报名。"
     },
     "zh-Hant": {
       "eligibility.note": "學習四種泳式、出發和轉身；可升入競技隊。",
       "schedule.season": "2026–27球季",
       "schedule.note": "Guildford泳池，週末下午。",
+      "price.note": "Seals 1–3：每週一天每月$165（每週兩天$330）。Seals 4–7：每月$145（每週兩天$290）。",
       "registration.note": "持續招生中；請致電球會報名。"
     }
   }

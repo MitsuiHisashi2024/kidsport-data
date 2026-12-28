@@ -24,25 +24,33 @@
     "endDate": "2027-03-14",
     "note": "10-week winter set."
   },
-  "registration": {
-    "status": "open",
-    "url": "https://www.rmsctitans.com/pages/new-swimmer",
-    "note": "Book a free assessment at Maple Ridge Leisure Centre first."
+  "price": {
+    "amount": 227.7,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Per 10-week set, for 1, 2 or 3 days a week: Level 1 and Beginner $227.70 / $310.60 / $375; Levels 2-3 $248 / $350 / $420; Titans Prep $269.60 / $372.26 / $480."
   },
-  "sourceURL": "https://www.rmsctitans.com/pages/new-swimmer",
-  "lastVerified": "2026-12-26",
+  "registration": {
+    "status": "closed",
+    "url": "https://www.rmsctitans.com/program-info/titans-swim-school",
+    "note": "Winter registration closed December 18; all groups are closed. New swimmers book a free assessment at Maple Ridge Leisure Centre first."
+  },
+  "sourceURL": "https://www.rmsctitans.com/program-info/titans-swim-school",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "竞技前培训。以2027年3月2日计5–11岁。免费评估后分组。",
       "schedule.season": "2027年冬季",
       "schedule.note": "冬季10周课程。",
-      "registration.note": "请先在Maple Ridge Leisure Centre预约免费评估。"
+      "price.note": "每期10周，每周1、2或3天：Level 1和Beginner $227.70 / $310.60 / $375；Level 2–3 $248 / $350 / $420；Titans Prep $269.60 / $372.26 / $480。",
+      "registration.note": "冬季报名已于12月18日截止，所有组别均已关闭。新学员须先在Maple Ridge Leisure Centre预约免费评估。"
     },
     "zh-Hant": {
       "eligibility.note": "競技前培訓。以2027年3月2日計5–11歲。免費評估後分組。",
       "schedule.season": "2027年冬季",
       "schedule.note": "冬季10週課程。",
-      "registration.note": "請先在Maple Ridge Leisure Centre預約免費評估。"
+      "price.note": "每期10週，每週1、2或3天：Level 1和Beginner $227.70 / $310.60 / $375；Level 2–3 $248 / $350 / $420；Titans Prep $269.60 / $372.26 / $480。",
+      "registration.note": "冬季報名已於12月18日截止，所有組別均已關閉。新學員須先在Maple Ridge Leisure Centre預約免費評估。"
     }
   }
 }

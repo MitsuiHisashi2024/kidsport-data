@@ -19,7 +19,7 @@
   },
   "level": "all",
   "schedule": {
-    "season": "Fall"
+    "season": "Fall/Winter 2026-27 (Sep-Mar)"
   },
   "registration": {
     "status": "unknown",
@@ -27,14 +27,14 @@
     "note": "Also runs a Fall/Winter Academy and free Player Identification Sessions for U8-U18."
   },
   "sourceURL": "https://www.pocosoccer.com/fall-programs",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "schedule.season": "秋季",
+      "schedule.season": "2026–27秋冬季（9月至次年3月）",
       "registration.note": "另设秋冬季Academy训练营，并为U8–U18提供免费的球员选拔训练。"
     },
     "zh-Hant": {
-      "schedule.season": "秋季",
+      "schedule.season": "2026–27秋冬季（9月至翌年3月）",
       "registration.note": "另設秋冬季Academy訓練營，並為U8–U18提供免費的球員選拔訓練。"
     }
   }

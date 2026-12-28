@@ -1,7 +1,7 @@
 {
   "_source": "sdba",
   "id": "sdba-house-league",
-  "name": "Youth Basketball League (Grades 2-12)",
+  "name": "Youth Basketball League (Grades 1-12)",
   "provider": {
     "name": "South Delta Basketball Association",
     "type": "club",
@@ -10,36 +10,58 @@
   "sport": "basketball",
   "city": "delta",
   "eligibility": {
-    "minAge": 7,
+    "minAge": 6,
     "maxAge": 17,
-    "grades": "Grades 2-12",
-    "note": "Six age divisions for Ladner and Tsawwassen kids. Skills sessions for Grades 6-8 ($40 each) and Pro-D Day camps too."
+    "grades": "Grades 1-12",
+    "note": "Six divisions for Ladner and Tsawwassen kids: Grades 1-3 co-ed skills development, Grades 4-5 co-ed, Grades 6-7 boys, Grades 8-9 boys, Grades 10-12 co-ed and Grades 6-9 girls. Skills sessions for Grades 6-8 ($40 each) and Pro-D Day camps too."
   },
   "level": "all",
   "schedule": {
     "season": "2026-27 fall/winter",
-    "note": "Practices and games in Ladner and Tsawwassen."
+    "startDate": "2026-10-06",
+    "endDate": "2027-03-07",
+    "sessions": [
+      {
+        "weekday": "tue",
+        "start": "17:00",
+        "end": "18:30"
+      },
+      {
+        "weekday": "sat",
+        "start": "15:15",
+        "end": "17:15"
+      }
+    ],
+    "note": "October to March. Grades 1-3: Tuesdays 5:00-6:30pm at English Bluff Elementary, until March 2. Grades 4-12 boys and co-ed: Friday evening practice (between 5:00 and 9:30pm) and a Sunday game, until February 28. Girls 6-9: Friday evening practice at an elementary school and Saturdays 3:15-5:15pm at South Delta Rec Centre, until March 5. Year-end wind-up March 7. No sessions on statutory holidays."
+  },
+  "price": {
+    "amount": 380,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Grades 1-3 $380; Grades 4-9 boys and co-ed $480; Grades 6-9 girls $430; Grades 10-12 $455."
   },
   "registration": {
     "status": "open",
-    "url": "https://www.southdeltabasketball.org/",
+    "url": "https://www.southdeltabasketball.org/programs",
     "note": "Spots are limited."
   },
-  "sourceURL": "https://www.southdeltabasketball.org/",
-  "lastVerified": "2026-12-26",
+  "sourceURL": "https://www.southdeltabasketball.org/programs",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.grades": "2–12年级",
-      "eligibility.note": "为Ladner和Tsawwassen孩子设六个年龄组。另有6–8年级技术课（每次$40）和Pro-D日营地。",
+      "eligibility.grades": "1–12年级",
+      "eligibility.note": "为Ladner和Tsawwassen孩子设六个组别：1–3年级男女混合技术发展班、4–5年级男女混合、6–7年级男子、8–9年级男子、10–12年级男女混合和6–9年级女子。另有6–8年级技术课（每次$40）和Pro-D日营地。",
       "schedule.season": "2026–27秋冬季",
-      "schedule.note": "训练和比赛在Ladner和Tsawwassen。",
+      "schedule.note": "10月至3月。1–3年级：每周二17:00–18:30在English Bluff Elementary上课，至3月2日。4–12年级男子和混合组：每周五傍晚训练（17:00–21:30之间）和周日比赛，至2月28日。6–9年级女子：每周五傍晚在小学训练，周六15:15–17:15在South Delta Rec Centre，至3月5日。3月7日赛季结束活动。法定假日停课。",
+      "price.note": "1–3年级$380；4–9年级男子和混合组$480；6–9年级女子$430；10–12年级$455。",
       "registration.note": "名额有限。"
     },
     "zh-Hant": {
-      "eligibility.grades": "2–12年級",
-      "eligibility.note": "為Ladner和Tsawwassen孩子設六個年齡組。另有6–8年級技術課（每次$40）和Pro-D日營地。",
+      "eligibility.grades": "1–12年級",
+      "eligibility.note": "為Ladner和Tsawwassen孩子設六個組別：1–3年級男女混合技術發展班、4–5年級男女混合、6–7年級男子、8–9年級男子、10–12年級男女混合和6–9年級女子。另有6–8年級技術課（每次$40）和Pro-D日營地。",
       "schedule.season": "2026–27秋冬季",
-      "schedule.note": "練習和比賽在Ladner和Tsawwassen。",
+      "schedule.note": "10月至3月。1–3年級：每週二17:00–18:30在English Bluff Elementary上課，至3月2日。4–12年級男子和混合組：每週五傍晚練習（17:00–21:30之間）和週日比賽，至2月28日。6–9年級女子：每週五傍晚在小學練習，週六15:15–17:15在South Delta Rec Centre，至3月5日。3月7日球季結束活動。法定假日停課。",
+      "price.note": "1–3年級$380；4–9年級男子和混合組$480；6–9年級女子$430；10–12年級$455。",
       "registration.note": "名額有限。"
     }
   }

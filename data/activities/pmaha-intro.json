@@ -12,7 +12,7 @@
   "eligibility": {
     "minAge": 4,
     "maxAge": 18,
-    "residency": "Port Moody residents"
+    "residency": "Port Moody, Anmore and Belcarra residents"
   },
   "level": "beginner",
   "schedule": {
@@ -22,7 +22,7 @@
     "amount": 770,
     "currency": "CAD",
     "unit": "season",
-    "note": "Intro to Hockey $770."
+    "note": "Intro to Hockey $770. Other divisions $1,020-$1,220 at regular rates."
   },
   "registration": {
     "status": "waitlist",
@@ -30,18 +30,18 @@
     "note": "All new players are waitlisted; priority to returning players and siblings."
   },
   "sourceURL": "https://pmaha.com/registration/registration-fees/",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.residency": "仅限Port Moody居民",
+      "eligibility.residency": "仅限Port Moody、Anmore和Belcarra居民",
       "schedule.season": "2026–27赛季",
-      "price.note": "Intro to Hockey课程$770。",
+      "price.note": "Intro to Hockey课程$770。其他组别常规价$1,020–$1,220。",
       "registration.note": "所有新球员都会先进入候补名单；老球员及其兄弟姐妹优先。"
     },
     "zh-Hant": {
-      "eligibility.residency": "僅限Port Moody居民",
+      "eligibility.residency": "僅限Port Moody、Anmore和Belcarra居民",
       "schedule.season": "2026–27賽季",
-      "price.note": "Intro to Hockey課程$770。",
+      "price.note": "Intro to Hockey課程$770。其他組別一般價$1,020–$1,220。",
       "registration.note": "所有新球員都會先列入候補名單；舊球員及其兄弟姊妹優先。"
     }
   }

@@ -28,29 +28,29 @@
     "amount": 350,
     "currency": "CAD",
     "unit": "season",
-    "note": "Club fee $350 plus BC Athletics fee ($85-$131.25) and a $100 refundable uniform deposit."
+    "note": "Club fee $350 (e-transfer) plus BC Athletics fee ($85 for ages 9-13) and a $100 refundable uniform deposit."
   },
   "registration": {
     "status": "upcoming",
     "url": "https://www.coquitlamcheetahs.org/",
-    "note": "Register at the February AGM or the April parent information meeting."
+    "note": "Register at the late-February AGM or the early-April parent information meeting; exact dates are posted closer to the time."
   },
   "sourceURL": "https://www.coquitlamcheetahs.org/",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "需在当年满9岁。14岁及以上参加Athlete Development项目（$450）。",
       "schedule.season": "2027年春夏季（4月初至7月中下旬）",
       "schedule.note": "周一至周四晚上训练；具体时间3月公布。比赛在周末。",
-      "price.note": "俱乐部费用$350，另加BC Athletics会费（$85–$131.25）和$100可退队服押金。",
-      "registration.note": "可在2月的年度大会或4月的家长说明会上报名。"
+      "price.note": "俱乐部费用$350（e-transfer支付），另加BC Athletics会费（9–13岁$85）和$100可退队服押金。",
+      "registration.note": "可在2月下旬的年度大会或4月初的家长说明会上报名；具体日期届时公布。"
     },
     "zh-Hant": {
       "eligibility.note": "需在當年滿9歲。14歲及以上參加Athlete Development課程（$450）。",
       "schedule.season": "2027年春夏季（4月初至7月中下旬）",
       "schedule.note": "週一至週四晚上訓練；確實時間3月公佈。比賽在週末。",
-      "price.note": "俱樂部費用$350，另加BC Athletics會費（$85–$131.25）和$100可退還的隊服按金。",
-      "registration.note": "可在2月的週年大會或4月的家長說明會上報名。"
+      "price.note": "俱樂部費用$350（e-transfer付款），另加BC Athletics會費（9–13歲$85）和$100可退還的隊服按金。",
+      "registration.note": "可在2月下旬的週年大會或4月初的家長說明會上報名；確實日期屆時公佈。"
     }
   }
 }

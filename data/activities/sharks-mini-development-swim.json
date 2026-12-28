@@ -17,7 +17,7 @@
     "minAge": 5,
     "maxAge": 12,
     "divisions": ["Mini-Sharks (5-7)", "Development (6-12)"],
-    "note": "Tryout required. Mini-Sharks: swim 10 m and float on front and back. Development: swim one length and be comfortable in deep water."
+    "note": "Tryout required; spaces not guaranteed. Mini-Sharks (age 5 by season start): float on front and back, swim 10 m unaided and jump alone into water over their head, no life jacket. Development (age 6 by program start): at least Swimmer 4 level and swim 25 m freestyle and 25 m backstroke without stopping."
   },
   "level": "beginner",
   "schedule": {
@@ -31,16 +31,16 @@
     "note": "Summer tryout requests are accepted from January 1. Email the club to request a tryout."
   },
   "sourceURL": "https://www.coquitlamsharks.org/registration-schedule",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
-      "eligibility.note": "需参加试训。Mini-Sharks：能游10米，能仰浮和俯浮。Development：能游完一个泳池长度，在深水区不害怕。",
+      "eligibility.note": "需参加试训，名额不保证。Mini-Sharks（赛季开始时满5岁）：能俯浮和仰浮，不借助辅助游10米，并能独自跳入没过头顶的深水，不穿救生衣。Development（课程开始时满6岁）：至少达到Swimmer 4级别，能连续游25米自由泳和25米仰泳。",
       "schedule.season": "2027年夏季（5月至8月初）",
       "schedule.note": "Mini-Sharks约一个月共10节课；Development每周训练4–5次。",
       "registration.note": "夏季试训申请从1月1日开始接受。请发邮件给俱乐部申请试训。"
     },
     "zh-Hant": {
-      "eligibility.note": "需參加試訓。Mini-Sharks：能游10米，能仰浮和俯浮。Development：能游完一個泳池長度，在深水區不害怕。",
+      "eligibility.note": "需參加試訓，名額不保證。Mini-Sharks（賽季開始時滿5歲）：能俯浮和仰浮，不借助輔助游10米，並能獨自跳入沒過頭頂的深水，不穿救生衣。Development（課程開始時滿6歲）：至少達到Swimmer 4級別，能連續游25米自由式和25米背泳。",
       "schedule.season": "2027年夏季（5月至8月初）",
       "schedule.note": "Mini-Sharks約一個月共10堂課；Development每週訓練4–5次。",
       "registration.note": "夏季試訓申請由1月1日起接受。請以電子郵件聯絡俱樂部申請試訓。"
