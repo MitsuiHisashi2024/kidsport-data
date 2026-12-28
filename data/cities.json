@@ -154,8 +154,7 @@
       "neighbors": [
         "whiteRock",
         "delta",
-        "langleyCity",
-        "langleyTownship",
+        "langley",
         "newWestminster"
       ]
     },
@@ -169,22 +168,11 @@
       ]
     },
     {
-      "id": "langleyCity",
-      "name": "Langley (City)",
+      "id": "langley",
+      "name": "Langley",
       "region": "Surrey, White Rock & Langley",
       "schoolDistrict": "sd35",
       "neighbors": [
-        "langleyTownship",
-        "surrey"
-      ]
-    },
-    {
-      "id": "langleyTownship",
-      "name": "Langley (Township)",
-      "region": "Surrey, White Rock & Langley",
-      "schoolDistrict": "sd35",
-      "neighbors": [
-        "langleyCity",
         "surrey"
       ]
     },
