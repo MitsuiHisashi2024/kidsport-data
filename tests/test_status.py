@@ -38,6 +38,9 @@ class ClassifyTests(unittest.TestCase):
             "This camp is full day, 9am to 4pm": set(),
             "Payment is full price at checkout": set(),
             "Our clubhouse opens at 9am": set(),
+            # Venue notices, not the program (Mt Seymour, 2026-12-28).
+            "All lift tickets are sold out until 5.30pm this evening.": set(),
+            "Parking is full, please take the shuttle": set(),
         }
         for line, expected in cases.items():
             with self.subTest(line=line):

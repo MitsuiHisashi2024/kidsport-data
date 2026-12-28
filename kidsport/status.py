@@ -46,11 +46,18 @@ _PATTERNS: list[tuple[str, re.Pattern]] = [(status, re.compile(rx, re.IGNORECASE
 ]]
 
 
+# "All lift tickets are sold out until 5:30pm" is about the venue, not the program.
+_NOT_THE_PROGRAM = re.compile(r"\b(?:lift |day )?tickets?\b|\bpass(?:es)?\b|\bparking\b|\brentals?\b|\bmerch",
+                              re.IGNORECASE)
+
+
 def classify(line: str) -> set[str]:
     found = {status for status, pattern in _PATTERNS if pattern.search(line)}
     # "Registration opens Jan 1" also reads as "registration ... open"; the future wins.
     if "upcoming" in found:
         found.discard("open")
+    if "full" in found and _NOT_THE_PROGRAM.search(line):
+        found.discard("full")
     return found
 
 
