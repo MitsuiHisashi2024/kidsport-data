@@ -49,11 +49,11 @@
     "note": "A season pass is required and extra (child add-on $199, or $179 returning)."
   },
   "registration": {
-    "status": "unknown",
+    "status": "full",
     "url": "https://mtseymour.ca/winter/lessons/bear-cub-crew"
   },
   "sourceURL": "https://mtseymour.ca/winter/lessons/bear-cub-crew",
-  "lastVerified": "2026-12-26",
+  "lastVerified": "2026-12-28",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "能力等级3–5：孩子需已能独立转弯、控制滑行。",
