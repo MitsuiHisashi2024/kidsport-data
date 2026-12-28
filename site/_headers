@@ -6,3 +6,6 @@
   Content-Security-Policy: default-src 'none'
 /v1/*.json
   Content-Type: application/json; charset=utf-8
+/legal/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'

@@ -36,6 +36,7 @@ jobs:
           python scripts/verify.py dist/v1/activities.signed.json
           rm dist/v1/activities.json   # apps only ever get the signed envelope
           cp site/_headers dist/_headers
+          cp -R site/legal dist/legal   # privacy policy + support pages for the App Store
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
