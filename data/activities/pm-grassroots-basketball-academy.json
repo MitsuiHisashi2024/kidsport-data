@@ -1,0 +1,62 @@
+{
+  "_source": "pittmeadows-rec",
+  "id": "pm-grassroots-basketball-academy",
+  "name": "Grassroots Basketball Academy",
+  "provider": {
+    "name": "City of Pitt Meadows Recreation",
+    "type": "cityRec",
+    "website": "https://www.pittmeadows.ca/"
+  },
+  "sport": "basketball",
+  "city": "pittMeadows",
+  "eligibility": {
+    "minAge": 8,
+    "maxAge": 11,
+    "note": "Builds on basketball fundamentals: dribbling, passing, shooting, defence, footwork and teamwork."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-03-10",
+    "sessions": [
+      {
+        "weekday": "wed",
+        "start": "17:45",
+        "end": "18:45"
+      }
+    ],
+    "note": "10 sessions in the full gym at Pitt Meadows Recreation Centre, taught by Northside Attack. Program #16176."
+  },
+  "venue": {
+    "name": "Pitt Meadows Recreation Centre"
+  },
+  "price": {
+    "amount": 180,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "For all 10 sessions."
+  },
+  "registration": {
+    "status": "open",
+    "note": "Register with the City of Pitt Meadows using program #16176."
+  },
+  "sourceURL": "https://user-fk0ab4w.cld.bz/Winter-2027-Pitt-Meadows-Guide",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "巩固篮球基础：运球、传球、投篮、防守、脚步和团队配合。",
+      "schedule.season": "2027冬季",
+      "schedule.note": "共10节，在Pitt Meadows Recreation Centre全场体育馆，由Northside Attack执教。课程编号#16176。",
+      "price.note": "10节课总价。",
+      "registration.note": "请向City of Pitt Meadows报名，课程编号#16176。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "鞏固籃球基礎：運球、傳球、投籃、防守、腳步和團隊配合。",
+      "schedule.season": "2027冬季",
+      "schedule.note": "共10節，在Pitt Meadows Recreation Centre全場體育館，由Northside Attack執教。課程編號#16176。",
+      "price.note": "10節課總價。",
+      "registration.note": "請向City of Pitt Meadows報名，課程編號#16176。"
+    }
+  }
+}

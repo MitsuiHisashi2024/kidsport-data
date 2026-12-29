@@ -1,0 +1,57 @@
+{
+  "_source": "climb-base5",
+  "id": "climb-base5-performance4life",
+  "name": "Performance4Life Winter 2027 (10 Weeks)",
+  "provider": {
+    "name": "Climb Base5",
+    "type": "club",
+    "website": "https://climbbase5.com/",
+    "phone": "604-526-2402",
+    "email": "registration.coquitlam@climbbase5.com"
+  },
+  "sport": "climbing",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Climb Base5 Coquitlam",
+    "address": "98 Brigantine Dr, Coquitlam"
+  },
+  "eligibility": {
+    "minAge": 12,
+    "maxAge": 19,
+    "note": "Requires safe, confident top rope belaying (including loading a GriGri), and confidence climbing 5.10+ and bouldering V2. Non-certified teens can take Teen Intro first. Involves lead climbing; taught to teens 14+ with appropriate maturity."
+  },
+  "level": "competitive",
+  "schedule": {
+    "season": "Winter 2027 (10 weeks)",
+    "note": "Laid-back training focused on personal growth, not competition. Days, times and exact dates are not listed on the page."
+  },
+  "price": {
+    "amount": 650,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "$650 plus tax."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://climbbase5.com/program/",
+    "note": "Register online through the program page. Email registration.coquitlam@climbbase5.com if unsure about prerequisites."
+  },
+  "sourceURL": "https://climbbase5.com/program/",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "须能安全、自信地进行顶绳保护（包括装载GriGri），并有信心攀爬5.10+路线和V2抱石。未认证的青少年可先上Teen Intro。课程包含先锋攀登；面向14岁以上且足够成熟的青少年。",
+      "schedule.season": "2027年冬季（10周）",
+      "schedule.note": "轻松的训练氛围，注重个人成长而非竞赛。页面未列出上课日、时间和具体日期。",
+      "price.note": "$650，另加税。",
+      "registration.note": "通过课程页面在线报名。如不确定是否符合先修要求，请发邮件至registration.coquitlam@climbbase5.com。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "須能安全、自信地進行頂繩保護（包括裝載GriGri），並有信心攀爬5.10+路線和V2抱石。未認證的青少年可先上Teen Intro。課程包含先鋒攀登；適合14歲以上且足夠成熟的青少年。",
+      "schedule.season": "2027年冬季（10週）",
+      "schedule.note": "輕鬆的訓練氛圍，注重個人成長而非競賽。頁面未列出上課日、時間和具體日期。",
+      "price.note": "$650，另加稅。",
+      "registration.note": "透過課程頁面線上報名。如不確定是否符合先修要求，請電郵至registration.coquitlam@climbbase5.com。"
+    }
+  }
+}

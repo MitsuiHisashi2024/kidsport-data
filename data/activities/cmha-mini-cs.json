@@ -1,0 +1,53 @@
+{
+  "_source": "coquitlam-mha",
+  "id": "cmha-mini-cs",
+  "name": "Mini C's (First-Time Hockey, Phase 2)",
+  "provider": {
+    "name": "Coquitlam Minor Hockey Association",
+    "type": "club",
+    "website": "https://coquitlamminorhockey.org/"
+  },
+  "sport": "hockey",
+  "city": "coquitlam",
+  "eligibility": {
+    "minAge": 4,
+    "maxAge": 5,
+    "note": "For first-time hockey participants. Full set of fitted gear provided to first-time registrants."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27 Phase 2 (winter)",
+    "startDate": "2027-01-10",
+    "endDate": "2027-03-07",
+    "note": "One session per week on Sundays; no session on Feb 14, 2027. Time and venue not listed on the page."
+  },
+  "price": {
+    "amount": 335,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Phase 2 price $335. Full payment required to guarantee a spot."
+  },
+  "registration": {
+    "status": "upcoming",
+    "url": "https://coquitlamminorhockey.org/registration-new-player-born-in-canada/",
+    "note": "Phase 2 registration date is TBD. Spots are limited; paperwork must be submitted before registering."
+  },
+  "sourceURL": "https://coquitlamminorhockey.org/mini-cs-4-5-yrs/",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "适合首次接触冰球的孩子。首次报名者可获得一套合身的全套装备。",
+      "schedule.season": "2026-27赛季第二阶段（冬季）",
+      "schedule.note": "每周日一节；2027年2月14日不上课。页面未列出时间和场地。",
+      "price.note": "第二阶段费用$335。须全额付款以确保名额。",
+      "registration.note": "第二阶段报名日期待定。名额有限；报名前须先提交文件。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "適合首次接觸冰球的孩子。首次報名者可獲得一套合身的全套裝備。",
+      "schedule.season": "2026-27賽季第二階段（冬季）",
+      "schedule.note": "每週日一節；2027年2月14日不上課。頁面未列出時間和場地。",
+      "price.note": "第二階段費用$335。須全額付款以確保名額。",
+      "registration.note": "第二階段報名日期待定。名額有限；報名前須先提交文件。"
+    }
+  }
+}

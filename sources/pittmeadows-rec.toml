@@ -4,4 +4,6 @@ name = "City of Pitt Meadows Recreation"
 mode = "manual"
 linkDomains = ["pittmeadows.ca"]
 referenceDomains = ["user-fk0ab4w.cld.bz/Winter-2027-Pitt-Meadows-Guide"]  # the city's program guide flipbook
-pages = ["https://www.pittmeadows.ca/parks-recreation-and-culture/recreation-programs/programs-and-drop-ins/public-skating"]
+pages = ["https://www.pittmeadows.ca/parks-recreation-and-culture/recreation-programs/programs-and-drop-ins/public-skating",
+  "https://user-fk0ab4w.cld.bz/Winter-2027-Pitt-Meadows-Guide"
+]

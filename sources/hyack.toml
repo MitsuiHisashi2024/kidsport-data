@@ -3,4 +3,6 @@ id = "hyack"
 name = "Hyack Swim Club"
 mode = "manual"
 linkDomains = ["hyack.com"]
-pages = ["https://www.hyack.com/program-info"]
+pages = ["https://www.hyack.com/program-info",
+  "https://www.hyack.com/program-info/pre-competitive-groups-gr-gr2-ow-white"
+]

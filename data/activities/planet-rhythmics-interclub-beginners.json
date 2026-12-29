@@ -1,0 +1,63 @@
+{
+  "_source": "planet-rhythmics",
+  "id": "planet-rhythmics-interclub-beginners",
+  "name": "Interclub Beginners Rhythmic Gymnastics",
+  "provider": {
+    "name": "Club Planet Rhythmics",
+    "type": "club",
+    "website": "https://planetvan.ca/"
+  },
+  "sport": "gymnastics",
+  "city": "burnaby",
+  "venue": {
+    "name": "Planet Studio Burnaby",
+    "address": "202a-3430 Brighton Ave, Burnaby, BC"
+  },
+  "eligibility": {
+    "minAge": 7,
+    "maxAge": 12,
+    "birthYears": [2014, 2015, 2016, 2017, 2018, 2019],
+    "note": "For gymnasts new to rhythmic gymnastics who start at age 7 or older."
+  },
+  "level": "beginner",
+  "schedule": {
+    "sessions": [
+      {"weekday": "tue", "start": "15:30", "end": "16:30"},
+      {"weekday": "tue", "start": "16:30", "end": "17:30"},
+      {"weekday": "thu", "start": "15:30", "end": "16:30"},
+      {"weekday": "thu", "start": "16:30", "end": "17:30"},
+      {"weekday": "sat", "start": "09:00", "end": "10:00"},
+      {"weekday": "sat", "start": "11:00", "end": "12:00"},
+      {"weekday": "sun", "start": "12:00", "end": "13:00"},
+      {"weekday": "sun", "start": "14:00", "end": "15:00"}
+    ],
+    "note": "One or two 1-hour classes a week (two recommended); choose from the Burnaby class times shown. A Vancouver class also runs Mon and Wed 6-7pm at St. Francis Xavier School."
+  },
+  "price": {
+    "amount": 155,
+    "currency": "CAD",
+    "unit": "month",
+    "note": "$155 a month for one lesson a week, $255 for two. Plus a $100 yearly registration fee. Paying by the term saves up to $5 a month."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://planetvan.ca/programs/interclub-beginners",
+    "note": "Spots are listed for each class; join a class or drop in."
+  },
+  "sourceURL": "https://planetvan.ca/programs/interclub-beginners",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "适合刚接触艺术体操、7岁或以上开始学习的孩子。",
+      "schedule.note": "每周一至两节，每节1小时（建议两节）；可从所列本拿比课时中选择。温哥华圣方济各泽维尔学校另有周一和周三18:00–19:00的班。",
+      "price.note": "每周一节每月$155，两节$255。另付每年$100注册费。按学期付款每月最多省$5。",
+      "registration.note": "每个班都列有名额；可加入班级或试上一节。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "適合剛接觸藝術體操、7歲或以上開始學習的孩子。",
+      "schedule.note": "每週一至兩節，每節1小時（建議兩節）；可從所列本拿比課時中選擇。溫哥華聖方濟各澤維爾學校另有週一和週三18:00–19:00的班。",
+      "price.note": "每週一節每月$155，兩節$255。另付每年$100註冊費。按學期付款每月最多省$5。",
+      "registration.note": "每個班都列有名額；可加入班級或試上一節。"
+    }
+  }
+}

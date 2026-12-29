@@ -1,0 +1,71 @@
+{
+  "_source": "burnaby-fc",
+  "id": "bfc-spring-break-gk-camp",
+  "name": "Spring Break Goalkeeper Camp",
+  "format": "camp",
+  "provider": {
+    "name": "Burnaby FC",
+    "type": "club",
+    "website": "https://www.burnabyfc.com/"
+  },
+  "sport": "soccer",
+  "city": "burnaby",
+  "venue": {
+    "name": "Burnaby Lake West"
+  },
+  "eligibility": {
+    "birthYears": [
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016
+    ],
+    "note": "Week 1 for players born 2014-2016; week 2 for players born 2009-2013."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027",
+    "note": "Details coming soon; times to be announced."
+  },
+  "camp": {
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "unknown",
+        "note": "Born 2014-2016."
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-26",
+        "status": "unknown",
+        "note": "Born 2009-2013."
+      }
+    ]
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.burnabyfc.com/camps-2/",
+    "note": "The club page lists this camp as details coming soon; check it for updates."
+  },
+  "sourceURL": "https://www.burnabyfc.com/camps-2/",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "第1周适合2014–2016年出生的球员；第2周适合2009–2013年出生的球员。",
+      "schedule.season": "2027年春假",
+      "schedule.note": "详情即将公布；时间待公布。",
+      "registration.note": "俱乐部页面显示此营地详情即将公布，请留意更新。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "第1週適合2014–2016年出生的球員；第2週適合2009–2013年出生的球員。",
+      "schedule.season": "2027年春假",
+      "schedule.note": "詳情即將公佈；時間待公佈。",
+      "registration.note": "球會頁面顯示此營地詳情即將公佈，請留意更新。"
+    }
+  }
+}

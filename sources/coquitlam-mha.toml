@@ -4,5 +4,6 @@ name = "Coquitlam Minor Hockey Association"
 mode = "auto"  # auto: crawled daily + AI extraction; manual: change-monitored, edited by hand
 linkDomains = ["coquitlamminorhockey.org"]  # official domains allowed for website / registration links
 pages = [
-  "https://coquitlamminorhockey.org/registration_updates/"
+  "https://coquitlamminorhockey.org/registration_updates/",
+  "https://coquitlamminorhockey.org/mini-cs-4-5-yrs/"
 ]

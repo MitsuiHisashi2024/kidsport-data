@@ -1,0 +1,63 @@
+{
+  "_source": "wvfc",
+  "id": "wvfc-goalkeeping-camp",
+  "name": "Spring Break Goalkeeping Camp (U10-U16)",
+  "format": "camp",
+  "provider": {
+    "name": "West Vancouver FC",
+    "type": "club",
+    "website": "https://www.westvanfc.com/"
+  },
+  "sport": "soccer",
+  "city": "westVancouver",
+  "venue": {
+    "name": "Ambleside Park, D turf"
+  },
+  "eligibility": {
+    "minAge": 9,
+    "maxAge": 16,
+    "note": "Goalkeepers U10 to U16."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027"
+  },
+  "price": {
+    "amount": 180,
+    "currency": "CAD",
+    "unit": "week",
+    "note": "For the 4-day camp, Monday to Thursday."
+  },
+  "camp": {
+    "dayLength": "half",
+    "dailyStart": "09:00",
+    "dailyEnd": "12:00",
+    "weeks": [
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "upcoming",
+        "price": 180
+      }
+    ]
+  },
+  "registration": {
+    "status": "upcoming",
+    "opensOn": "2027-01-01",
+    "url": "https://www.westvanfc.com/camps"
+  },
+  "sourceURL": "https://www.westvanfc.com/camps",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "U10至U16守门员。",
+      "schedule.season": "2027年春假",
+      "price.note": "4天营（周一至周四）的价格。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "U10至U16守門員。",
+      "schedule.season": "2027年春假",
+      "price.note": "4天營（週一至週四）的價格。"
+    }
+  }
+}

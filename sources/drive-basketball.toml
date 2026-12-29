@@ -3,4 +3,7 @@ id = "drive-basketball"
 name = "DRIVE Basketball"
 mode = "manual"
 linkDomains = ["drivebasketball.com"]
-pages = ["https://drivebasketball.com/schedules/"]
+pages = ["https://drivebasketball.com/schedules/",
+  "https://members.drivebasketball.com/s/dbl-burnaby-winter-2027",
+  "https://members.drivebasketball.com/s/dbl-new-west-winter-2027"
+]

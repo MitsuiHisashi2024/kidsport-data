@@ -1,0 +1,79 @@
+{
+  "_source": "cmfsc",
+  "id": "cmfsc-sylvan-spring-break-camp",
+  "name": "Sylvan x CMFSC Spring Break Camp",
+  "format": "camp",
+  "provider": {
+    "name": "Coquitlam Metro-Ford Soccer Club",
+    "type": "club",
+    "website": "https://cmfsc.ca/"
+  },
+  "sport": "soccer",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Town Centre Park (soccer) and Sylvan Learning Coquitlam (classroom)",
+    "address": "1299 Pinetree Way and 3041 Anson Ave, Coquitlam, BC"
+  },
+  "eligibility": {
+    "birthYears": [
+      2014,
+      2015,
+      2016,
+      2017
+    ],
+    "note": "Born 2014-2017. Soccer camp with an education component; no invitation required."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Spring Break 2027",
+    "note": "Soccer 9:00-11:30am at Town Centre Park; classroom 12:00-2:30pm at Sylvan Learning Coquitlam. Families must drive children between the two sites."
+  },
+  "price": {
+    "amount": 239,
+    "currency": "CAD",
+    "unit": "week",
+    "note": "$299 for Mar 15-19; $239 for the 4-day Mar 22-25 week."
+  },
+  "camp": {
+    "dayLength": "full",
+    "dailyStart": "09:00",
+    "dailyEnd": "14:30",
+    "weeks": [
+      {
+        "startDate": "2027-03-15",
+        "endDate": "2027-03-19",
+        "status": "open",
+        "price": 299
+      },
+      {
+        "startDate": "2027-03-22",
+        "endDate": "2027-03-25",
+        "status": "open",
+        "price": 239
+      }
+    ]
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://cmfsc.ca/programs/camps",
+    "note": "Register through the club's Power Up system. The page gives no camp-specific opening date; general spring registration opened December 15, 2026."
+  },
+  "sourceURL": "https://cmfsc.ca/programs/camps",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "2014–2017年出生。带有教育环节的足球营；无需邀请。",
+      "schedule.season": "2027年春假",
+      "schedule.note": "足球9:00–11:30（Town Centre Park）；课堂12:00–2:30（Sylvan Learning Coquitlam）。家长须自行接送孩子往返两处场地。",
+      "price.note": "3月15–19日$299；3月22–25日（4天）$239。",
+      "registration.note": "通过俱乐部的Power Up系统报名。页面未列出此营的具体开放日期；春季总报名已于2026年12月15日开放。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "2014–2017年出生。附教育環節的足球營；無需邀請。",
+      "schedule.season": "2027年春假",
+      "schedule.note": "足球9:00–11:30（Town Centre Park）；課堂12:00–2:30（Sylvan Learning Coquitlam）。家長須自行接送孩子往返兩處場地。",
+      "price.note": "3月15–19日$299；3月22–25日（4天）$239。",
+      "registration.note": "透過球會的Power Up系統報名。頁面未列出此營的具體開放日期；春季總報名已於2026年12月15日開放。"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "_source": "climb-base5",
+  "id": "climb-base5-teen-intro",
+  "name": "Teen Intro (Belay Course)",
+  "provider": { "name": "Climb Base5", "type": "club", "website": "https://climbbase5.com/", "phone": "604-526-2402", "email": "registration.coquitlam@climbbase5.com" },
+  "sport": "climbing",
+  "city": "coquitlam",
+  "venue": { "name": "Climb Base5 Coquitlam", "address": "98 Brigantine Dr, Coquitlam" },
+  "eligibility": {
+    "minAge": 12,
+    "maxAge": 16,
+    "note": "Ages 12-16. Belay certification for use outside program times requires age 14+."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Scheduled dates",
+    "note": "One 2-hour guided session with a certified trainer. Dates and times are shown when booking. Needs at least 2 participants; confirmed about 3 days before, otherwise refunded or transferred."
+  },
+  "price": {
+    "amount": 69,
+    "currency": "CAD",
+    "unit": "session",
+    "note": "$69 plus tax."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://climbbase5.com/program/",
+    "note": "Register online through the program page. Covers safety, equipment, a climbing knot, verbal commands and top rope belaying; can serve as a prerequisite for Performance4Life."
+  },
+  "sourceURL": "https://climbbase5.com/program/",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "12至16岁。在课程时间之外使用保护（belay）认证须年满14岁。",
+      "schedule.season": "按排定日期",
+      "schedule.note": "一节2小时的持证教练指导课。日期和时间在预约时显示。至少需2人参加；约3天前确认是否开课，否则退款或转班。",
+      "price.note": "$69，另加税。",
+      "registration.note": "通过课程页面在线报名。内容包括安全知识、装备、攀岩绳结、口令和顶绳保护；可作为Performance4Life的先修课程。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "12至16歲。在課程時間之外使用保護（belay）認證須年滿14歲。",
+      "schedule.season": "按排定日期",
+      "schedule.note": "一節2小時的持證教練指導課。日期和時間在預約時顯示。至少需2人參加；約3天前確認是否開課，否則退款或轉班。",
+      "price.note": "$69，另加稅。",
+      "registration.note": "透過課程頁面線上報名。內容包括安全知識、裝備、攀石繩結、口令和頂繩保護；可作為Performance4Life的先修課程。"
+    }
+  }
+}

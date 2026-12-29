@@ -1,0 +1,51 @@
+{
+  "_source": "wrgym",
+  "id": "wrgym-preschool-club",
+  "name": "Preschool Gymnastics Club",
+  "provider": {
+    "name": "White Rock Gymnastics Athletics Society",
+    "type": "club",
+    "website": "https://www.whiterockgym.org/"
+  },
+  "sport": "gymnastics",
+  "city": "surrey",
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 5,
+    "note": "Independent participation is required."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "September to June",
+    "sessions": [
+      {"weekday": "fri", "start": "10:00", "end": "12:00"}
+    ],
+    "note": "Optional supervised free play 12-1pm (separate registration). The page doesn't say whether it runs at Mountain View or Ocean Side."
+  },
+  "price": {
+    "amount": 120,
+    "currency": "CAD",
+    "unit": "month",
+    "note": "$120 a month for the 2-hour program; $160 a month with the 1-hour free play add-on."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.whiterockgym.org/preschool-gymnastics-camp"
+  },
+  "sourceURL": "https://www.whiterockgym.org/preschool-gymnastics-camp",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "须能独立参加（无需家长陪同）。",
+      "schedule.season": "9月至6月",
+      "schedule.note": "可选的12:00–13:00看护自由玩耍时段（需另行报名）。页面未说明在Mountain View还是Ocean Side上课。",
+      "price.note": "2小时课程每月$120；加上1小时自由玩耍每月$160。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "須能獨立參加（無需家長陪同）。",
+      "schedule.season": "9月至6月",
+      "schedule.note": "可選的12:00–13:00看護自由玩耍時段（需另行報名）。頁面未說明在Mountain View還是Ocean Side上課。",
+      "price.note": "2小時課程每月$120；加上1小時自由玩耍每月$160。"
+    }
+  }
+}

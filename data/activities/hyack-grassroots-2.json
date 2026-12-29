@@ -1,0 +1,37 @@
+{
+  "_source": "hyack",
+  "id": "hyack-grassroots-2",
+  "name": "Grassroots 2 Pre-Competitive Swim",
+  "listingOnly": true,
+  "provider": {
+    "name": "Hyack Swim Club",
+    "type": "club",
+    "website": "https://www.hyack.com/",
+    "phone": "604-461-0550"
+  },
+  "sport": "swimming",
+  "city": "newWestminster",
+  "eligibility": {
+    "minAge": 7,
+    "maxAge": 9,
+    "note": "Reference prerequisites: Hyack Swim Academy Stage 3 completed, or Swimmer 8 / Ranger Patrol passed; able to swim multiple lengths. Swimmers are placed in a group after assessment."
+  },
+  "level": "beginner",
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.hyack.com/program-info/pre-competitive-groups-gr-gr2-ow-white",
+    "note": "Schedule, fees and registration details aren't listed on the program page; contact the club."
+  },
+  "sourceURL": "https://www.hyack.com/program-info/pre-competitive-groups-gr-gr2-ow-white",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "参考条件：已完成Hyack Swim Academy第3阶段，或已通过Swimmer 8 / Ranger Patrol；能连续游多个泳池长度。经评估后分组。",
+      "registration.note": "项目页面未列出时间表、费用和报名详情，请联系俱乐部。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "參考條件：已完成Hyack Swim Academy第3階段，或已通過Swimmer 8 / Ranger Patrol；能連續游多個泳池長度。經評估後分組。",
+      "registration.note": "項目頁面未列出時間表、費用和報名詳情，請聯絡球會。"
+    }
+  }
+}

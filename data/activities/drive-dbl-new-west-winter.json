@@ -1,0 +1,55 @@
+{
+  "_source": "drive-basketball",
+  "id": "drive-dbl-new-west-winter",
+  "name": "DRIVE Basketball League (DBL) Winter 2027 (New West)",
+  "provider": {
+    "name": "DRIVE Basketball",
+    "type": "club",
+    "website": "https://drivebasketball.com/",
+    "phone": "604-670-4340"
+  },
+  "sport": "basketball",
+  "city": "newWestminster",
+  "venue": {
+    "name": "Glenbrook Middle School",
+    "address": "701 Park Crescent, New Westminster, BC"
+  },
+  "eligibility": {
+    "minAge": 8,
+    "maxAge": 14
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-10",
+    "endDate": "2027-03-07",
+    "sessions": [
+      {"weekday": "sun", "start": "10:30", "end": "12:00"}
+    ],
+    "note": "9 sessions."
+  },
+  "price": {
+    "amount": 225,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "Optional DBL jersey $50. 15% off for additional registrations in the same household."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://members.drivebasketball.com/s/dbl-new-west-winter-2027"
+  },
+  "sourceURL": "https://members.drivebasketball.com/s/dbl-new-west-winter-2027",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年冬季",
+      "schedule.note": "共9节。",
+      "price.note": "可选购DBL球衣$50。同一家庭的其他报名减15%。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年冬季",
+      "schedule.note": "共9節。",
+      "price.note": "可選購DBL球衣$50。同一家庭的其他報名減15%。"
+    }
+  }
+}

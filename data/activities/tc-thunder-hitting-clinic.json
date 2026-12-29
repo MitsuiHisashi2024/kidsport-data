@@ -1,0 +1,60 @@
+{
+  "_source": "tc-thunder",
+  "id": "tc-thunder-hitting-clinic",
+  "name": "Winter Hitting Clinics (11U-18U)",
+  "provider": {
+    "name": "Tri-City Thunder Minor Baseball",
+    "type": "club",
+    "website": "https://www.tcthunder.ca/"
+  },
+  "sport": "baseball",
+  "city": "coquitlam",
+  "eligibility": {
+    "birthYears": [
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017
+    ],
+    "note": "Ages 11U-18U. Coached by Coach Matteo."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2026-27",
+    "note": "4-week sessions starting the last week of December. Days, times and venue are not listed on the page."
+  },
+  "price": {
+    "amount": 240,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "$240 for 4 weeks (Christmas special, $40 off this set only)."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://www.tcthunder.ca/register",
+    "note": "No closing date listed."
+  },
+  "sourceURL": "https://www.tcthunder.ca/register",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "11U–18U年龄组。由Coach Matteo执教。",
+      "schedule.season": "2026–27冬季",
+      "schedule.note": "每期4周，12月最后一周开始。页面未列出上课日、时间和场地。",
+      "price.note": "4周$240（圣诞特价，仅此一期立减$40）。",
+      "registration.note": "未列出截止日期。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "11U–18U年齡組。由Coach Matteo執教。",
+      "schedule.season": "2026–27冬季",
+      "schedule.note": "每期4週，12月最後一週開始。頁面未列出上課日、時間和場地。",
+      "price.note": "4週$240（聖誕特價，僅此一期減$40）。",
+      "registration.note": "未列出截止日期。"
+    }
+  }
+}

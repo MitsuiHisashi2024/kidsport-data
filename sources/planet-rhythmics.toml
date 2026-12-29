@@ -3,4 +3,6 @@ id = "planet-rhythmics"
 name = "Club Planet Rhythmics"
 mode = "manual"
 linkDomains = ["planetvan.ca"]
-pages = ["https://planetvan.ca/"]
+pages = ["https://planetvan.ca/",
+  "https://planetvan.ca/programs/interclub-beginners"
+]

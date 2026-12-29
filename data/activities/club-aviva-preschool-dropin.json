@@ -1,0 +1,60 @@
+{
+  "_source": "club-aviva",
+  "id": "club-aviva-preschool-dropin",
+  "name": "Preschooler Casual Class (Weekly Drop-In)",
+  "format": "dropIn",
+  "provider": {
+    "name": "Club Aviva",
+    "type": "club",
+    "website": "https://clubaviva.ca/"
+  },
+  "sport": "gymnastics",
+  "city": "coquitlam",
+  "venue": {
+    "name": "Club Aviva",
+    "address": "98 Brigantine Drive, Coquitlam, BC"
+  },
+  "eligibility": {
+    "minAge": 3,
+    "maxAge": 5,
+    "note": "Ages 3 to 5."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "Ongoing weekly",
+    "sessions": [
+      { "weekday": "wed", "start": "11:30", "end": "12:30" },
+      { "weekday": "fri", "start": "11:00", "end": "12:00" }
+    ],
+    "note": "Class is canceled if no participants arrive within 15 minutes of the start time."
+  },
+  "price": {
+    "amount": 15,
+    "currency": "CAD",
+    "unit": "session",
+    "note": "$15 per class. Annual memberships required after the first class: Gymnastics BC ($45/year) and Club Aviva ($25/year)."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://clubaviva.ca/drop-in-programs",
+    "note": "No pre-registration. Create an account online before your first visit, then drop in during class times."
+  },
+  "sourceURL": "https://clubaviva.ca/drop-in-programs",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "3至5岁。",
+      "schedule.season": "每周持续开课",
+      "schedule.note": "若开课后15分钟内无人到场，课程将取消。",
+      "price.note": "每节$15。首次上课后须办理年度会员：Gymnastics BC（$45/年）和Club Aviva（$25/年）。",
+      "registration.note": "无需预先报名。首次到场前请先在线创建账户，之后在上课时间直接前往即可。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "3至5歲。",
+      "schedule.season": "每週持續開課",
+      "schedule.note": "若開課後15分鐘內無人到場，課堂將取消。",
+      "price.note": "每堂$15。首次上課後須辦理年度會籍：Gymnastics BC（$45/年）和Club Aviva（$25/年）。",
+      "registration.note": "無需預先報名。首次到場前請先線上建立帳戶，之後在上課時間直接前往即可。"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_source": "sungod",
+  "id": "sungod-learn-to-compete-blue",
+  "name": "Learn to Compete Blue (11 & Under)",
+  "listingOnly": true,
+  "provider": {
+    "name": "Delta Sungod Swim Club",
+    "type": "club",
+    "website": "https://www.teamsungod.ca/",
+    "email": "headcoach@teamsungod.ca"
+  },
+  "sport": "swimming",
+  "city": "delta",
+  "eligibility": {
+    "maxAge": 11,
+    "note": "Learn to Compete seasonal group for swimmers 11 and under."
+  },
+  "level": "beginner",
+  "schedule": {
+    "season": "2026-27 season",
+    "startDate": "2026-09-21",
+    "endDate": "2027-07-31",
+    "note": "Two sessions a week, 5:30-6:45pm; weekdays aren't shown on the schedule page."
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.teamsungod.ca/training-schedule"
+  },
+  "sourceURL": "https://www.teamsungod.ca/training-schedule",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "适合11岁及以下队员的Learn to Compete赛季组。",
+      "schedule.season": "2026–27赛季",
+      "schedule.note": "每周两次，17:30–18:45；课表页面未显示具体星期。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "適合11歲及以下隊員的Learn to Compete球季組。",
+      "schedule.season": "2026–27球季",
+      "schedule.note": "每週兩次，17:30–18:45；課表頁面未顯示具體星期。"
+    }
+  }
+}

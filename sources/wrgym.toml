@@ -3,4 +3,7 @@ id = "wrgym"
 name = "White Rock Gymnastics Athletics Society"
 mode = "manual"
 linkDomains = ["whiterockgym.org"]
-pages = ["https://www.whiterockgym.org/"]
+pages = ["https://www.whiterockgym.org/",
+  "https://www.whiterockgym.org/preschool-gymnastics-camp",
+  "https://www.whiterockgym.org/camps"
+]

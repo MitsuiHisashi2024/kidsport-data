@@ -1,0 +1,55 @@
+{
+  "_source": "drive-basketball",
+  "id": "drive-dbl-burnaby-winter",
+  "name": "DRIVE Basketball League (DBL) Winter 2027 (Burnaby)",
+  "provider": {
+    "name": "DRIVE Basketball",
+    "type": "club",
+    "website": "https://drivebasketball.com/",
+    "phone": "604-670-4340"
+  },
+  "sport": "basketball",
+  "city": "burnaby",
+  "venue": {
+    "name": "Burnaby North Secondary (Sat) & Burnaby Central Secondary (Sun)"
+  },
+  "eligibility": {
+    "minAge": 8,
+    "maxAge": 14
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Winter 2027",
+    "startDate": "2027-01-09",
+    "endDate": "2027-03-14",
+    "sessions": [
+      {"weekday": "sat", "start": "12:00", "end": "13:30"},
+      {"weekday": "sun", "start": "12:00", "end": "13:30"}
+    ],
+    "note": "20 sessions. Saturday games at Burnaby North Secondary, Sunday games at Burnaby Central Secondary; choose one or both days."
+  },
+  "price": {
+    "amount": 270,
+    "currency": "CAD",
+    "unit": "season",
+    "note": "$270 for 1 day a week; $499 for 2 days a week (or 2 payments of $249.50). Optional DBL jersey $50. 15% off for additional registrations in the same household."
+  },
+  "registration": {
+    "status": "open",
+    "url": "https://members.drivebasketball.com/s/dbl-burnaby-winter-2027"
+  },
+  "sourceURL": "https://members.drivebasketball.com/s/dbl-burnaby-winter-2027",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "schedule.season": "2027年冬季",
+      "schedule.note": "共20节。周六比赛在Burnaby North Secondary，周日比赛在Burnaby Central Secondary；可选一天或两天。",
+      "price.note": "每周1天$270；每周2天$499（或分2次付，每次$249.50）。可选购DBL球衣$50。同一家庭的其他报名减15%。"
+    },
+    "zh-Hant": {
+      "schedule.season": "2027年冬季",
+      "schedule.note": "共20節。週六比賽在Burnaby North Secondary，週日比賽在Burnaby Central Secondary；可選一天或兩天。",
+      "price.note": "每週1天$270；每週2天$499（或分2次付，每次$249.50）。可選購DBL球衣$50。同一家庭的其他報名減15%。"
+    }
+  }
+}

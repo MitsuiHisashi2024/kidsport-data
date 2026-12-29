@@ -1,6 +1,8 @@
 # Climb Base5
 id = "climb-base5"
 name = "Climb Base5"
-mode = "manual"  # robots.txt disallows crawling; edited by hand
+mode = "manual"  # change-monitored, edited by hand (robots.txt allows all as of 2026-12-28)
 linkDomains = ["climbbase5.com"]
-pages = []
+pages = [
+  "https://climbbase5.com/program/"
+]

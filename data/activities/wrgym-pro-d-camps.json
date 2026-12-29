@@ -1,0 +1,83 @@
+{
+  "_source": "wrgym",
+  "id": "wrgym-pro-d-camps",
+  "name": "Pro D Day Camps",
+  "format": "camp",
+  "provider": {
+    "name": "White Rock Gymnastics Athletics Society",
+    "type": "club",
+    "website": "https://www.whiterockgym.org/"
+  },
+  "sport": "gymnastics",
+  "city": "surrey",
+  "venue": {
+    "name": "WRGYM Mountain View",
+    "address": "#114-15272 Croydon Drive"
+  },
+  "eligibility": {
+    "minAge": 5,
+    "note": "Must be 5 by the first day of camp."
+  },
+  "level": "all",
+  "schedule": {
+    "season": "Pro D Days 2027",
+    "note": "Single-day camps: Feb 12 The Amazing Race, May 7 Under the Big Top (circus), May 21 High Flyers (trampoline & tumbling)."
+  },
+  "price": {
+    "amount": 65,
+    "currency": "CAD",
+    "unit": "day",
+    "note": "$65 + GST per day, plus a $55 GBC insurance fee for new members."
+  },
+  "camp": {
+    "dayLength": "full",
+    "dailyStart": "08:30",
+    "dailyEnd": "14:30",
+    "weeks": [
+      {
+        "startDate": "2027-02-12",
+        "endDate": "2027-02-12",
+        "status": "unknown",
+        "price": 65,
+        "note": "The Amazing Race."
+      },
+      {
+        "startDate": "2027-05-07",
+        "endDate": "2027-05-07",
+        "status": "unknown",
+        "price": 65,
+        "note": "Under the Big Top (circus camp)."
+      },
+      {
+        "startDate": "2027-05-21",
+        "endDate": "2027-05-21",
+        "status": "unknown",
+        "price": 65,
+        "note": "High Flyers (trampoline & tumbling camp)."
+      }
+    ]
+  },
+  "registration": {
+    "status": "unknown",
+    "url": "https://www.whiterockgym.org/camps",
+    "note": "Payment is due in full at registration; spots are first-come, first-served."
+  },
+  "sourceURL": "https://www.whiterockgym.org/camps",
+  "lastVerified": "2026-12-28",
+  "localized": {
+    "zh-Hans": {
+      "eligibility.note": "营地第一天须已满5岁。",
+      "schedule.season": "2027年专业发展日",
+      "schedule.note": "单日营：2月12日 The Amazing Race，5月7日 Under the Big Top（马戏），5月21日 High Flyers（蹦床与翻滚）。",
+      "price.note": "每天$65 + GST，新会员另付$55 GBC保险费。",
+      "registration.note": "报名时须全额付款；先到先得。"
+    },
+    "zh-Hant": {
+      "eligibility.note": "營地第一天須已滿5歲。",
+      "schedule.season": "2027年專業發展日",
+      "schedule.note": "單日營：2月12日 The Amazing Race，5月7日 Under the Big Top（馬戲），5月21日 High Flyers（彈床與翻滾）。",
+      "price.note": "每天$65 + GST，新會員另付$55 GBC保險費。",
+      "registration.note": "報名時須全額付款；先到先得。"
+    }
+  }
+}
