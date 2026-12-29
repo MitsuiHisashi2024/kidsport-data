@@ -1,3 +1,44 @@
 {
-  "pages": []
+  "pages": [
+    {
+      "date": "2026-12-29",
+      "source": "cypress",
+      "url": "https://www.cypressmountain.com/downhill-lessons/child-youth"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "grouse",
+      "url": "https://www.grousemountain.com/ski-wee"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "mt-seymour",
+      "url": "https://mtseymour.ca/winter/lessons/bear-cub-crew"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "nvrc",
+      "url": "https://www.nvrc.ca/programs-memberships/find-program/skate-1-6-12yrs-3"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "nvrc",
+      "url": "https://www.nvrc.ca/programs-memberships/find-program/swimmer-4-6-12yrs"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "port-moody-rec",
+      "url": "https://vankidscalendar.ca/port-moody/sports"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "port-moody-rec",
+      "url": "https://www.portmoody.ca/parks-recreation-and-environment/recreation/early-years-recreation/"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "sungod",
+      "url": "https://www.teamsungod.ca/training-schedule"
+    }
+  ]
 }
