@@ -12,8 +12,6 @@ Day Lift Tickets
 (https://www.grousemountain.com/products/lift-tickets)
 Night Lift Tickets
 (https://www.grousemountain.com/products/night-lift-tickets)
-Early Bird Pass
-(https://www.grousemountain.com/earlybird)
 3 Day+ Pass
 (https://www.grousemountain.com/products/3-day-plus-pass)
 Mountain Admission Tickets & Passes
@@ -76,6 +74,8 @@ Sliding Zone (closed)
 (https://www.grousemountain.com/sliding-zone)
 The Grouse Grind
 (https://www.grousemountain.com/grousegrind)
+BCMC Trail
+(https://www.grousemountain.com/BCMC)
 Add Activities to Your Day
 (https://www.grousemountain.com/winter-activities)
 Winter Fondue & Snowshoe Fondue
@@ -86,16 +86,14 @@ Mountain Zipline Tours
 (https://www.grousemountain.com/zipline)
 Grouse Gravity Coaster (closed)
 (https://www.grousemountain.com/gravity-coaster)
-BCMC Trail
-(https://www.grousemountain.com/BCMC)
 Blue Grouse Gondola
 (https://www.grousemountain.com/gondola)
 Red Skyride
 (https://www.grousemountain.com/skyride)
-Early Bird Pass
-Adult Passes start at $469 with an additional 10% off for families. Choose from Unlimited or Weekday Passes, with perks including retail and dining discounts and winter activity access.
+6-Pack Pass
+Make the most of every season with the All Season 6-Pack! Enjoy six flexible ticket redemptions to mix and match between Ski/Ride Day Lift Tickets, Bike Park Day Tickets and Mountain Admission Tickets.
 Buy Now
-(https://www.grousemountain.com/early-bird)
+(https://www.grousemountain.com/6packpass)
 Groups & Private Events
 (https://www.grousemountain.com/groups-events)
 Private Events
@@ -126,10 +124,10 @@ School Group Ski & Snowboard Lessons
 (https://www.grousemountain.com/school-group-lessons)
 Summer Adventure Day Camps
 (https://www.grousemountain.com/camps)
-Early Bird Pass
-Adult Passes start at $469 with an additional 10% off for families. Choose from Unlimited or Weekday Passes, with perks including retail and dining discounts and winter activity access.
+6-Pack Pass
+Make the most of every season with the All Season 6-Pack! Enjoy six flexible ticket redemptions to mix and match between Ski/Ride Day Lift Tickets, Bike Park Day Tickets and Mountain Admission Tickets.
 Buy Now
-(https://www.grousemountain.com/early-bird)
+(https://www.grousemountain.com/6packpass)
 The Mountain
 (https://www.grousemountain.com/)
 Frequently Asked Questions
@@ -238,10 +236,10 @@ All Mountain Masters (ages 10-14)
 (https://www.grousemountain.com/products/all-mountain-masters-snowboard)
 Adult Elevation Sessions (19+)
 (https://www.grousemountain.com/products/adult-clinic-snowboard)
-Discovery Day Lessons (ages 7+)
-(https://www.grousemountain.com/day-lessons-snowboard)
 Private Lessons (ages 3+)
 (https://www.grousemountain.com/privatelessons)
+Discovery Day Lessons (ages 7+)
+(https://www.grousemountain.com/day-lessons-snowboard)
 Ski & Snowboard Rentals
 (https://www.grousemountain.com/rentals)
 CSIA Instructor Certification
