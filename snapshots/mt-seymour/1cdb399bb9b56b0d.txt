@@ -18,7 +18,6 @@ Season Pass Reservations (https://mtseymour.ca/tickets-passes/season-pass-reserv
 Guest Login (https://mtseymour.secure-cdn.na2.accessoticketing.com/profile-login/signin)
 Mountain Safety
 (https://mtseymour.ca/the-mountain/mountain-safety)
-Mystery Peak Express is now open!
 Explore
 Our Story (https://mtseymour.ca/about-us/our-story)
 Employment (https://mtseymour.ca/about-us/employment)
@@ -73,10 +72,10 @@ Snowshoeing (https://mtseymour.ca/groups/snowshoeing)
 Tobogganing & Tubing (https://mtseymour.ca/groups/tobogganing-tubing)
 Group Spaces (https://mtseymour.ca/groups/group-spaces)
 Santa at Seymour Takeover (https://mtseymour.ca/groups/santa-at-seymour-takeover)
-Overcast
-1°C
+Sunny
+-1°C
 Temperature
-1
+4
 cm
 24hr Snowfall
 Today's
