@@ -1,35 +1,36 @@
-(https://www.grousemountain.com/ski-wee)
-New Year's Eve Update: Mountain Admission Tickets and Ski/Ride Night Lift Tickets are sold out for December 31, 2026. Ski/Ride Day Lift Tickets (https://www.grousemountain.com/products/lift-tickets) are still available while quantities last.
-For today's schedule of activities and dining options, please visit Today on Grouse. (https://www.grousemountain.com/current_conditions#activities)
 (https://www.grousemountain.com/)
 Safety & Risk Awareness
 (https://www.grousemountain.com/safety-risk-awareness)
 Tickets & Passes
 (https://www.grousemountain.com/tickets-passes-winter)
-Ski / Ride Tickets & Passes
-(https://www.grousemountain.com/ski-ride-tickets-passes)
-Day Lift Tickets
-(https://www.grousemountain.com/products/lift-tickets)
-Night Lift Tickets
-(https://www.grousemountain.com/products/night-lift-tickets)
-3 Day+ Pass
-(https://www.grousemountain.com/products/3-day-plus-pass)
 Mountain Admission Tickets & Passes
 (https://www.grousemountain.com/general-admission-membership)
-Mountain Admission Tickets
-(https://www.grousemountain.com/general-admission-membership)
-Download Tickets
-(https://www.grousemountain.com/general-admission-membership/download-ticket)
 Fiver Download Passes
 (https://www.grousemountain.com/products/fiver-download-pass/)
 Annual Passes
 (https://www.grousemountain.com/annualpass)
+Mountain Admission Tickets
+(https://www.grousemountain.com/general-admission-membership)
+Download Tickets
+(https://www.grousemountain.com/general-admission-membership/download-ticket)
+Ski / Ride Tickets & Passes
+(https://www.grousemountain.com/ski-ride-tickets-passes)
+3 Day+ Pass
+(https://www.grousemountain.com/products/3-day-plus-pass)
+Day Lift Tickets
+(https://www.grousemountain.com/products/lift-tickets)
+Night Lift Tickets
+(https://www.grousemountain.com/products/night-lift-tickets)
+Winter Season Pass
+(https://www.grousemountain.com/products/winter-pass/)
 All Season 6-Pack Pass
 (https://www.grousemountain.com/6packpass)
 Corporate Pass Program
 (https://www.grousemountain.com/corporate-pass)
 Mountain Interchange Program
 (https://www.grousemountain.com/mountain-interchange)
+Parking Passes
+(https://www.grousemountain.com/general-admission-membership/annual-parking-pass)
 Digital Passes
 (https://www.grousemountain.com/digitalpasses)
 Gift Cards
@@ -38,8 +39,6 @@ Guest Services
 (https://www.grousemountain.com/contact)
 Call Centre / Contact Us
 (https://www.grousemountain.com/contact)
-Parking Passes
-(https://www.grousemountain.com/general-admission-membership/annual-parking-pass)
 Renew Your Pass
 (https://www.grousemountain.com/renewals)
 6-Pack Pass
@@ -60,32 +59,28 @@ Other Mountaintop Activities
 (https://www.grousemountain.com/winter-activities)
 The Peak of Christmas
 (https://www.grousemountain.com/peak-of-christmas)
+Kids Tree Canopy Adventure
+(https://www.grousemountain.com/mountain-ropes-adventure/kids-tree-canopy-adventure)
 Skating Pond
 (https://www.grousemountain.com/skatingpond)
 Light Walk
 (https://www.grousemountain.com/light-walk)
-Kids Tree Canopy Adventure
-(https://www.grousemountain.com/mountain-ropes-adventure/kids-tree-canopy-adventure)
 Snowshoeing
 (https://www.grousemountain.com/snowshoe)
 Theatre in the Sky
 (https://www.grousemountain.com/theatre-in-the-sky)
-Sliding Zone (closed)
+Sliding Zone
 (https://www.grousemountain.com/sliding-zone)
-The Grouse Grind
-(https://www.grousemountain.com/grousegrind)
-BCMC Trail
-(https://www.grousemountain.com/BCMC)
 Add Activities to Your Day
 (https://www.grousemountain.com/winter-activities)
 Winter Fondue & Snowshoe Fondue
 (https://www.grousemountain.com/altitudes-bistro/winter-fondue-snowshoe-fondue)
-Breakfast with Santa
-(https://www.grousemountain.com/bws)
 Mountain Zipline Tours
 (https://www.grousemountain.com/zipline)
-Grouse Gravity Coaster (closed)
-(https://www.grousemountain.com/gravity-coaster)
+The Grouse Grind
+(https://www.grousemountain.com/grousegrind)
+BCMC Trail
+(https://www.grousemountain.com/BCMC)
 Blue Grouse Gondola
 (https://www.grousemountain.com/gondola)
 Red Skyride
@@ -206,6 +201,24 @@ Get Offer
 (https://www.grousemountain.com/gift-cards)
 Lessons & Rentals
 (https://www.grousemountain.com/lessons-rentals)
+Snowboard Lessons
+(https://www.grousemountain.com/ski-snowboard-lessons)
+Zone Camps (ages 6-12)
+(https://www.grousemountain.com/products/snowboard-camp-child-7-12)
+Zone Camps (ages 13-18)
+(https://www.grousemountain.com/products/snowboard-camp-youth-13-18)
+Zone Club (ages 7-12)
+(https://www.grousemountain.com/products/zone-club-board-85037a8a-ce13-44a4-b0a8-b880c36023e5)
+All Mountain Masters (ages 10-14)
+(https://www.grousemountain.com/products/all-mountain-masters-snowboard)
+Adult Elevation Sessions (19+)
+(https://www.grousemountain.com/products/adult-clinic-snowboard)
+Private Lessons (ages 3+)
+(https://www.grousemountain.com/privatelessons)
+Discovery Day Lessons (ages 7+)
+(https://www.grousemountain.com/day-lessons-snowboard)
+Ski & Snowboard Rentals
+(https://www.grousemountain.com/rentals)
 Ski Lessons
 (https://www.grousemountain.com/ski-snowboard-lessons)
 Ski Wee (ages 3-6)
@@ -224,24 +237,6 @@ Discovery Day Lessons
 (https://www.grousemountain.com/day-lessons-ski)
 Private Lessons (ages 3+)
 (https://www.grousemountain.com/privatelessons)
-Snowboard Lessons
-(https://www.grousemountain.com/ski-snowboard-lessons)
-Zone Camps (ages 6-12)
-(https://www.grousemountain.com/products/snowboard-camp-child-7-12)
-Zone Club (ages 7-12)
-(https://www.grousemountain.com/products/zone-club-board-85037a8a-ce13-44a4-b0a8-b880c36023e5)
-Zone Camps (ages 13-18)
-(https://www.grousemountain.com/products/snowboard-camp-youth-13-18)
-All Mountain Masters (ages 10-14)
-(https://www.grousemountain.com/products/all-mountain-masters-snowboard)
-Adult Elevation Sessions (19+)
-(https://www.grousemountain.com/products/adult-clinic-snowboard)
-Private Lessons (ages 3+)
-(https://www.grousemountain.com/privatelessons)
-Discovery Day Lessons (ages 7+)
-(https://www.grousemountain.com/day-lessons-snowboard)
-Ski & Snowboard Rentals
-(https://www.grousemountain.com/rentals)
 CSIA Instructor Certification
 (https://www.grousemountain.com/products/csia-instructor-certification)
 Avalanche Skills Training
@@ -249,7 +244,6 @@ Avalanche Skills Training
 CIBC Grouse Snow School
 20% off programs for a limited time only! From first turns to building confidence on the slopes, our ski and snowboard programs offer something for every age and ability. For kids, choose from half- and full-day programs during Winter Break, Spring Break, weekends and after school.
 Book Now
-Grouse Grind Stats (https://www.grousemountain.com/grind_stats?trail=1)
 Today on Grouse
 (https://www.grousemountain.com/current_conditions)
 Webcams (https://www.grousemountain.com/web-cams)

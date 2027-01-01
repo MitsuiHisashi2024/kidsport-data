@@ -18,12 +18,12 @@
     "startDate": "2027-01-04"
   },
   "registration": {
-    "status": "open",
+    "status": "upcoming",
     "url": "https://www.tcyba.org/rookie-team-info",
     "note": "Up to 20 players per team. Equipment pickup Sunday, Jan 3, 2027, 4-5 pm at Sentinel Storage, 2544 Barnet Hwy, Coquitlam."
   },
   "sourceURL": "https://www.tcyba.org/",
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2027-01-01",
   "localized": {
     "zh-Hans": {
       "eligibility.note": "男女均可，幼儿园至3年级。无需篮球基础。",
