@@ -91,9 +91,9 @@ Tue, Jan 5 (All day)
 No Classes (https://clubaviva.ca/event/2027/01/no-classes)
 Tue, Jan 19 (All day) to Wed, Jan 20 (All day)
 Calendar
-December (https://clubaviva.ca/calendar/month/2026-12)
-« (https://clubaviva.ca/drop-in-programs?mini=2026-11)
-» (https://clubaviva.ca/drop-in-programs?mini=2027-01)
+January (https://clubaviva.ca/calendar/month/2027-01)
+« (https://clubaviva.ca/drop-in-programs?mini=2026-12)
+» (https://clubaviva.ca/drop-in-programs?mini=2027-02)
 S
 M
 T
@@ -101,11 +101,11 @@ W
 T
 F
 S
-1
-2
-3
+1 (https://clubaviva.ca/calendar/day/2027-01-01)
+2 (https://clubaviva.ca/calendar/day/2027-01-02)
+3 (https://clubaviva.ca/calendar/day/2027-01-03)
 4
-5
+5 (https://clubaviva.ca/calendar/day/2027-01-05)
 6
 7
 8
@@ -115,23 +115,23 @@ S
 12
 13
 14
-15 (https://clubaviva.ca/calendar/day/2026-12-15)
+15
 16
 17
 18
-19
-20
-21
-22
-23
-24 (https://clubaviva.ca/calendar/day/2026-12-24)
-25 (https://clubaviva.ca/calendar/day/2026-12-25)
-26 (https://clubaviva.ca/calendar/day/2026-12-26)
-27 (https://clubaviva.ca/calendar/day/2026-12-27)
-28 (https://clubaviva.ca/calendar/day/2026-12-28)
-29 (https://clubaviva.ca/calendar/day/2026-12-29)
-30 (https://clubaviva.ca/calendar/day/2026-12-30)
-31 (https://clubaviva.ca/calendar/day/2026-12-31)
+19 (https://clubaviva.ca/calendar/day/2027-01-19)
+20 (https://clubaviva.ca/calendar/day/2027-01-20)
+21 (https://clubaviva.ca/calendar/day/2027-01-21)
+22 (https://clubaviva.ca/calendar/day/2027-01-22)
+23 (https://clubaviva.ca/calendar/day/2027-01-23)
+24 (https://clubaviva.ca/calendar/day/2027-01-24)
+25 (https://clubaviva.ca/calendar/day/2027-01-25)
+26 (https://clubaviva.ca/calendar/day/2027-01-26)
+27 (https://clubaviva.ca/calendar/day/2027-01-27)
+28 (https://clubaviva.ca/calendar/day/2027-01-28)
+29 (https://clubaviva.ca/calendar/day/2027-01-29)
+30 (https://clubaviva.ca/calendar/day/2027-01-30)
+31 (https://clubaviva.ca/calendar/day/2027-01-31)
 Contact Info
 98 Brigantine Drive, Coquitlam
 (604) 526-4464
@@ -143,6 +143,6 @@ Contact Us (https://clubaviva.ca/contact)
 Drop-In Programs (https://clubaviva.ca/drop-in-programs)
 Hours of Operation (https://clubaviva.ca/hours-of-operation)
 Location (https://clubaviva.ca/location)
-Copyright © 2007-2026 Club Aviva Recreation Ltd. (https://clubaviva.ca/contact) • All Rights Reserved • Powered by Drupal
+Copyright © 2007-2027 Club Aviva Recreation Ltd. (https://clubaviva.ca/contact) • All Rights Reserved • Powered by Drupal
 Many photos by Media North Digital (https://www.facebook.com/medianorthdigital)
 Ported to Drupal by Drupalizing a Project of More than Themes. Designed by Site5 WordPress Themes.
